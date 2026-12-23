@@ -1,0 +1,321 @@
+{
+ "e17-aston-villa-leeds": {
+  "ana": "DA1.5",
+  "yed": "KDA5.5",
+  "sur": "DA0.5",
+  "ne": "Leeds dışarıda başka bir takım. Sekiz deplasmanda 7 gol attı ama dördü tek maçta, Chelsea'ye geldi. Kalan yedi deplasmanın hiçbirinde iki gol bulamadı. Calvert-Lewin'in 10 lig golünün yalnız biri deplasmanda.",
+  "bo": "Villa'nın orta sahası da eksik. Son iç saha maçında Palace'tan üç gol yediler, savunma her hafta kapalı değil.",
+  "hb": [
+   "Leeds'te Ampadu cezalı, Stach şüpheli",
+   "Villa'da João Gomes cezalı, Onana ve Goretzka yok"
+  ],
+  "ky": [
+   [
+    "Premier League kadro haberleri",
+    "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17"
+   ],
+   [
+    "Opta önizleme",
+    "https://theanalyst.com/articles/aston-villa-vs-leeds-united-prediction-premier-league-preview-12-2026"
+   ]
+  ],
+  "yazan": "Claude"
+ },
+ "e17-everton-sunderland": {
+  "ana": "K1",
+  "yed": "DA1.5",
+  "sur": "DA0.5",
+  "ne": "Sunderland son üç deplasmanda 4 korner kullandı, 33 korner verdi. Son maçta doğal santrforsuz bir 3-1-4-2 denediler. İleride top tutan olmayınca savunma çıkamıyor, rakip dalga dalga geliyor.",
+  "bo": "Everton evinde korner üstünlüğünü yedi maçın yalnız üçünde kurdu. Erken gol bulursa oyunu bırakabilir.",
+  "hb": [
+   "Sunderland'de Brobbey'in sakatlığı nüksetti, Xhaka yok",
+   "Everton'da Garner cezalı, Nørgaard uzun süreli sakat"
+  ],
+  "ky": [
+   [
+    "Premier League kadro haberleri",
+    "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17"
+   ],
+   [
+    "Maç önü raporu",
+    "https://og.com/learn/everton-vs-sunderland-prediction-dec-26-2026"
+   ]
+  ],
+  "yazan": "Claude"
+ },
+ "e17-fulham-brighton": {
+  "ana": "EA1.5",
+  "yed": "KA10.5",
+  "sur": "EA0.5",
+  "ne": "Brighton 16 maçta 11 gol yedi, sekiz deplasmanın beşinde kalesini kapattı. Fulham son beş iç saha maçında birden fazla gol atamadı. Üstüne sol bek Robinson cezalı, King ve Bobb sakat; üretim iyice azaldı.",
+  "bo": "Brighton'da Dunk yok. Deplasmanda bir kez 4 gol yediler, erken gol maçı açar.",
+  "hb": [
+   "Fulham'da Robinson ve Charles cezalı, King, Bobb ve Sessegnon sakat",
+   "Brighton'da Dunk uzun süre yok"
+  ],
+  "ky": [
+   [
+    "Premier League kadro haberleri",
+    "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17"
+   ],
+   [
+    "Maç önü raporu",
+    "https://og.com/learn/fulham-vs-brighton-prediction"
+   ]
+  ],
+  "yazan": "Claude"
+ },
+ "e17-ipswich-brentford": {
+  "ana": "X2&U1.5",
+  "yed": "CEU1.5",
+  "sur": "IM22",
+  "ne": "Ipswich on maçtır kazanamıyor ve 20 Aralık'ta O'Neil ile yollar ayrıldı. Evindeki yedi maçın hepsinde en az iki gol çıktı. Brentford'un yedi deplasmanında da öyle ve yalnız birini kaybetti.",
+  "bo": "Yeni teknik adam tepkisi. Brentford kalesinde de Kelleher yerine Valdimarsson var.",
+  "hb": [
+   "Ipswich teknik direktör değişikliğiyle çıkıyor",
+   "Brentford'da kaleci Kelleher cezalı",
+   "Hakem Brooks maç başına 5 kart çıkarıyor"
+  ],
+  "ky": [
+   [
+    "Premier League kadro haberleri",
+    "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17"
+   ],
+   [
+    "Hakem istatistikleri",
+    "https://statz.ai/referees/premier-league"
+   ],
+   [
+    "Ipswich sezon sayfası",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ipswich_Town_F.C._season"
+   ]
+  ],
+  "yazan": "Claude"
+ },
+ "e17-tottenham-bournemouth": {
+  "ana": "A3.5",
+  "yed": "KEU3.5",
+  "sur": "IMXX",
+  "ne": "İki takım da pozisyona giriyor, bitiremiyor. Spurs son iki maçta 39 şutla tek gol buldu. Bournemouth son dört lig maçında 2 gol attı. Spurs'ün 16 maçının yalnız dördü 2,5 üstü bitti.",
+  "bo": "Duran top. Spurs son üç maçta 5 gol yedi, ikisi kafayla. Bournemouth da havadan yaşayan bir takım.",
+  "hb": [
+   "Spurs'te Simons ve Odobert yok, Williams-Barnett dönebilir",
+   "Bournemouth'ta altı oyuncu kart sınırında"
+  ],
+  "ky": [
+   [
+    "Premier League kadro haberleri",
+    "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17"
+   ],
+   [
+    "Maç önü raporu",
+    "https://og.com/learn/tottenham-vs-bournemouth-prediction-december-26-2026"
+   ]
+  ],
+  "yazan": "Claude"
+ },
+ "e17-hull-liverpool": {
+  "ana": "KDU4.5",
+  "yed": "X2&U1.5",
+  "sur": "DU2.5",
+  "ne": "Hull topu bırakan bir takım, ligin en düşük topa sahip olma oranı onlarda. 5-3-2 ile ceza sahasını kapatıp rakibi kanada itiyorlar. Bu da korner demek: maç başına 6,6 korner veriyorlar. Liverpool son altı maçta 8,8 ortalamaya çıktı.",
+  "bo": "Liverpool erken öne geçerse vites düşürür. Hull evinde sekiz maçtır yenilmiyor.",
+  "hb": [
+   "Hull'da golcü McBurnie yok, Coyle sarsıntı protokolünde",
+   "Liverpool'da Araujo cezalı, Van Dijk şüpheli"
+  ],
+  "ky": [
+   [
+    "Premier League kadro haberleri",
+    "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17"
+   ],
+   [
+    "Maç önü raporu",
+    "https://og.com/learn/hull-city-vs-liverpool-prediction"
+   ]
+  ],
+  "yazan": "Claude"
+ },
+ "e17-newcastle-manchester-city": {
+  "ana": "CU4.5",
+  "yed": "Y2DU",
+  "sur": "DU2.5",
+  "ne": "Newcastle'ın evindeki sekiz maçın sekizinde de en az beş kart çıktı. Hakem Attwell maç başına 5 kartla ligin en sertlerinden. Sağ bekte devşirme Miley oynarsa karşısında Doku olacak; Doku dokuz ilk 11'de 18 faul aldı.",
+  "bo": "Haaland dinlenir, City topu tutup tempoyu düşürürse maç sakin geçebilir.",
+  "hb": [
+   "Newcastle'da Wissa cezalı, Livramento sakat, Burn şüpheli",
+   "Burn, Nico González ve Ramsey kart sınırında"
+  ],
+  "ky": [
+   [
+    "Maç günü notları",
+    "https://betting.betfair.com/football/premier-league/premier-league-boxing-day-tipsheet-bets-for-saturday-december-26-from-mark-stinchcombe-including-19-2-acca-221226-1329.html"
+   ],
+   [
+    "Hakem istatistikleri",
+    "https://statz.ai/referees/premier-league"
+   ],
+   [
+    "Opta önizleme",
+    "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026"
+   ]
+  ],
+  "yazan": "Claude"
+ },
+ "e17-coventry-chelsea": {
+  "ana": "KEA5.5",
+  "yed": "X2&U1.5",
+  "sur": "DU2.5",
+  "ne": "Lampard'ın Bournemouth'taki gibi kapanması bekleniyor. Coventry zaten evindeki son altı maçta en fazla 4 korner kullanabildi. Önde top tutamayınca korner de gelmiyor.",
+  "bo": "Erken geriye düşerlerse yüklenmek zorunda kalırlar. Chelsea de deplasmanda yedi maçta 14 gol yedi.",
+  "hb": [
+   "Chelsea'de Colwill cezalı, Palmer ve João Pedro dönüyor",
+   "Coventry'de Rudoni şüpheli"
+  ],
+  "ky": [
+   [
+    "Premier League kadro haberleri",
+    "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17"
+   ]
+  ],
+  "yazan": "Claude"
+ },
+ "e17-manchester-united-nottingham-forest": {
+  "ana": "KDA4.5",
+  "yed": "CDU1.5",
+  "sur": "Y2KG",
+  "ne": "Forest geride bekleyip geçişle çıkan bir takım, son altı maçta 3 korner ortalamasında. United ise maç başına 19 şut atıyor. Oyunun büyük kısmı Forest yarı alanında geçer.",
+  "bo": "Forest geriye düşerse yüklenir ve bu sınır delinir. Fark küçük, bu yüzden güven düşük.",
+  "hb": [
+   "United'da De Ligt ve Martínez şüpheli, Mbeumo aksıyordu",
+   "Forest'ta Murillo cezadan dönebilir, Wood yok"
+  ],
+  "ky": [
+   [
+    "Premier League kadro haberleri",
+    "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17"
+   ],
+   [
+    "Rotowire önizleme",
+    "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
+   ]
+  ],
+  "yazan": "Claude"
+ },
+ "e17-crystal-palace-arsenal": {
+  "ana": "X2&U1.5",
+  "yed": "K2",
+  "sur": "DU2.5",
+  "ne": "Palace'ın iki santrforu da yok: Mateta ve Strand Larsen sakat. Evindeki yedi maçın hepsinde en az iki gol çıktı ve maç başına 18,6 şut yiyorlar. Arsenal bu sezon ligde bir kez kaybetti.",
+  "bo": "Arsenal üst üste sekiz maçtır gol yiyor ve deplasmanda kısır, sekiz maçta 9 gol. 1-0 bitme ihtimali tek ciddi risk.",
+  "hb": [
+   "Palace'ta Mateta ve Strand Larsen yok, Nketiah ileride",
+   "Arsenal'de Saka'nın dönüşü belirsiz"
+  ],
+  "ky": [
+   [
+    "Premier League kadro haberleri",
+    "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17"
+   ],
+   [
+    "Palace resmi sitesi",
+    "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+   ],
+   [
+    "Maç önü raporu",
+    "https://og.com/learn/crystal-palace-vs-arsenal-prediction-dec-27-2026"
+   ]
+  ],
+  "yazan": "Claude"
+ },
+ "t17-gaziantep-galatasaray": {
+  "ana": "2&U1.5",
+  "yed": "Y2DU",
+  "sur": "DU2.5",
+  "ne": "Gaziantep evinde sekiz maçtır kazanamıyor, 5 attı 16 yedi. Sezonda 13 kez ilk golü yedi ve o maçların hiçbirini çeviremedi. Galatasaray ilk golü attığı 14 maçta yenilmedi.",
+  "bo": "Devre arası. 25 günlük boşluk ve transferler dengeyi değiştirebilir. Galatasaray deplasmanda Trabzon'dan 4 yedi.",
+  "hb": [],
+  "ky": [],
+  "yazan": "Claude"
+ },
+ "t17-rizespor-genclerbirligi": {
+  "ana": "K1",
+  "yed": "EU1.5",
+  "sur": "1&KG",
+  "ne": "Rize evinde maç başına 6,3 korner kullanıyor. Gençlerbirliği deplasmanda 3 gol atıp 19 yedi ve son dört deplasmanda en fazla 3 korner kullandı. Oyun Gençler yarı alanında kalır.",
+  "bo": "Gençlerbirliği önde başlarsa Rize'nin baskısı aceleye döner. Rize evinde üç maçta hiç gol atamadı.",
+  "hb": [],
+  "ky": [],
+  "yazan": "Claude"
+ },
+ "t17-corum-fk-konyaspor": {
+  "ana": "KDA4.5",
+  "yed": "A3.5",
+  "sur": "X2&KG",
+  "ne": "Konyaspor bu sezon yedi deplasmanın yedisinde de en fazla 4 korner kullandı. Dışarıda 5 gol atabilen, hücumda az kalan bir takım. Çorum evinde 5,9 korner kullanıp yalnız 3 veriyor.",
+  "bo": "Çorum geri düşünce dağılıyor; Konya önde rahat oynarsa korner sayısı artabilir.",
+  "hb": [],
+  "ky": [],
+  "yazan": "Claude"
+ },
+ "t17-fenerbahce-amedspor": {
+  "ana": "1X&U2.5",
+  "yed": "IYEU",
+  "sur": "Y2U2.5",
+  "ne": "Fenerbahçe'nin evindeki yedi maçın yedisi de en az üç golle bitti. Amedspor da kapanan bir takım değil: 38 gol attı, Orban 16'da. İki tarafın oyunu da maçı açar.",
+  "bo": "Fenerbahçe evinde iki kez 2-1 kaybetti. Amedspor öne geçerse kontrada çok tehlikeli.",
+  "hb": [],
+  "ky": [],
+  "yazan": "Claude"
+ },
+ "t17-kocaelispor-kasimpasa": {
+  "ana": "KDA4.5",
+  "yed": "CU3.5",
+  "sur": "IMXX",
+  "ne": "Kasımpaşa deplasmanda sekiz maçın altısında 3 korneri geçemedi. Az topla oynayıp geçişle gol arıyorlar ve bu onlara yetiyor, dışarıda 16 puan aldılar. Yani korner için risk almaları gerekmiyor.",
+  "bo": "Kocaelispor öne geçerse Kasımpaşa açılmak zorunda kalır.",
+  "hb": [],
+  "ky": [],
+  "yazan": "Claude"
+ },
+ "t17-alanyaspor-basaksehir": {
+  "ana": "EA1.5",
+  "yed": "KDU3.5",
+  "sur": "2&A3.5",
+  "ne": "Alanyaspor yedi iç saha maçında 6 gol attı, yalnız birinde iki gol bulabildi. 11 şut ortalamasıyla ligin az üreten takımlarından. İlk golü attığı yedi maçın beşinde sıradaki golü yedi, ikinciye gidemiyor.",
+  "bo": "Başakşehir'in deplasman savunması. Dışarıda 13 gol yediler, beşi tek maçta.",
+  "hb": [],
+  "ky": [],
+  "yazan": "Claude"
+ },
+ "t17-erzurumspor-trabzonspor": {
+  "ana": "EA1.5",
+  "yed": "X2&U1.5",
+  "sur": "DU2.5",
+  "ne": "Erzurumspor evinde sekiz maçın altısında en fazla bir gol attı ve 16 maçta 13 golde. İlk golü yediği dokuz maçın yalnız ikisinde karşılık verebildi. Trabzon'un golcüsü Salah 11 golde.",
+  "bo": "Trabzonspor deplasmanda evindeki kadar sağlam değil: içeride 2, dışarıda 10 gol yedi.",
+  "hb": [],
+  "ky": [],
+  "yazan": "Claude"
+ },
+ "t17-goztepe-besiktas": {
+  "ana": "X2&U1.5",
+  "yed": "Y2DU",
+  "sur": "DU2.5",
+  "ne": "Beşiktaş'ın son üç deplasmanı en az dört gol gördü ve hiçbirini kaybetmedi. Göztepe evinde yedi maçta 7 puan alabildi. Beşiktaş 40 golünün 13'ünü son çeyrekte attı, yorulan rakibi affetmiyor.",
+  "bo": "Göztepe deplasmanda daha iyi ama evinde de Beşiktaş'ı kontrayla vurabilir. Beşiktaş dışarıda üç kez yenildi.",
+  "hb": [],
+  "ky": [],
+  "yazan": "Claude"
+ },
+ "t17-eyupspor-samsunspor": {
+  "ana": "EA1.5",
+  "yed": "KEA5.5",
+  "sur": "IM22",
+  "ne": "Eyüpspor 16 maçta 4 gol attı, sekiz iç saha maçının yalnız birinde iki gol bulabildi. 13 maçta devreye geride girdi ve hepsini kaybetti.",
+  "bo": "Devre arası. Ara transferde kadro değişebilir. Samsunspor da 37 gol yemiş bir savunma.",
+  "hb": [],
+  "ky": [],
+  "yazan": "Claude"
+ }
+}
