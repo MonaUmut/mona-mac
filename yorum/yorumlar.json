@@ -317,5 +317,31 @@
   "hb": [],
   "ky": [],
   "yazan": "Claude"
+ },
+ "e18-hull-leeds": {
+  "ana": "KEA5.5",
+  "yed": "IYEY",
+  "sur": "Y2A0.5",
+  "ne": "Hull evinde maç başına 11 şut çekerken rakiplerine 15,8 şut veriyor. Leeds beklerini öne çıkardığında Hull’un en iyi çıkış yolu bence o beklerin arkasına erken pas atmak. Hull bu boşluğu bulursa savunma yerleşmeden şuta gidebilir, bulamazsa kanatta üst üste orta yapacak kadar ileride kalması zor. Hull’un sekiz iç saha maçının beşinde, Leeds’in sekiz deplasmanının altısında tutan Hull 5,5 korner altını seçiyorum.",
+  "bo": "Leeds erken öne geçip ceza sahasına çekilirse Hull beklerini de hücuma katar. O zaman çizgiden kesilen ortalar savunmaya çarpıp korner sayısını hızla artırabilir.",
+  "hb": [
+   "Farke, Hull hazırlıklarına 27 Aralık’ta başlayacaklarını ve 28 Aralık’ta Hull’a gideceklerini söyledi.",
+   "Farke’ye göre Stach kaburgasına darbe aldı. Hull maçına yetişip yetişmeyeceği henüz belli değil."
+  ],
+  "ky": [
+   [
+    "Leeds United | Farke’nin Hull hazırlık programı",
+    "https://www.leedsunited.com/en/news/inside-leeds-uniteds-festive-schedule-farke-lays-bare-christmas-reality-for-staff-and-players"
+   ],
+   [
+    "Leeds United | Stach’ın sakatlığı",
+    "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash"
+   ],
+   [
+    "Hull City | Leeds maçı bilet duyurusu",
+    "https://www.wearehullcity.co.uk/news/2026/november/30/sold-out-leeds-united-h/"
+   ]
+  ],
+  "yazan": "Codex"
  }
 }
