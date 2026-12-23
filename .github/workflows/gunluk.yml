@@ -31,5 +31,17 @@ jobs:
           git pull --rebase origin main && git push
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
+      - run: sleep 15
       - id: yayin
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.yayin.outcome == 'failure'
+        run: sleep 60
+      - id: yayin2
+        if: steps.yayin.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.yayin2.outcome == 'failure'
+        run: sleep 180
+      - if: steps.yayin2.outcome == 'failure'
         uses: actions/deploy-pages@v4
