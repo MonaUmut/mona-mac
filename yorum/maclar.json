@@ -84,7 +84,7 @@
    {
     "kod": "CEU1.5",
     "ad": "Aston Villa 1,5 kart üstü",
-    "olasilik": 0.58,
+    "olasilik": 0.57,
     "lig_ortalamasi": 0.56,
     "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
    },
@@ -2477,18 +2477,18 @@
     "ev_ve_deplasman_tekrari": "2/8 ev, 5/7 deplasman"
    },
    {
-    "kod": "KA10.5",
-    "ad": "10,5 korner altı",
-    "olasilik": 0.58,
-    "lig_ortalamasi": 0.53,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 5/7 deplasman"
-   },
-   {
     "kod": "CEU1.5",
     "ad": "Tottenham 1,5 kart üstü",
-    "olasilik": 0.61,
+    "olasilik": 0.6,
     "lig_ortalamasi": 0.56,
     "ev_ve_deplasman_tekrari": "2/8 ev, 4/7 deplasman"
+   },
+   {
+    "kod": "KA10.5",
+    "ad": "10,5 korner altı",
+    "olasilik": 0.57,
+    "lig_ortalamasi": 0.53,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 5/7 deplasman"
    },
    {
     "kod": "KA11.5",
@@ -2582,18 +2582,18 @@
     "ev_ve_deplasman_tekrari": "6/8 ev, 3/7 deplasman"
    },
    {
-    "kod": "IYU0.5",
-    "ad": "İlk yarı 0,5 gol üstü",
-    "olasilik": 0.74,
-    "lig_ortalamasi": 0.74,
-    "ev_ve_deplasman_tekrari": "6/8 ev, 7/7 deplasman"
-   },
-   {
     "kod": "KDU2.5",
     "ad": "Bournemouth 2,5 korner üstü",
     "olasilik": 0.77,
     "lig_ortalamasi": 0.77,
     "ev_ve_deplasman_tekrari": "5/8 ev, 6/7 deplasman"
+   },
+   {
+    "kod": "IYU0.5",
+    "ad": "İlk yarı 0,5 gol üstü",
+    "olasilik": 0.74,
+    "lig_ortalamasi": 0.74,
+    "ev_ve_deplasman_tekrari": "6/8 ev, 7/7 deplasman"
    }
   ],
   "surpriz_adaylari": [
@@ -2647,18 +2647,18 @@
     "ev_ve_deplasman_tekrari": "2/8 ev, 1/7 deplasman"
    },
    {
-    "kod": "KDA2.5",
-    "ad": "Bournemouth 2,5 korner altı",
-    "olasilik": 0.23,
-    "lig_ortalamasi": 0.23,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 1/7 deplasman"
-   },
-   {
     "kod": "IYA0.5",
     "ad": "İlk yarı 0,5 gol altı",
     "olasilik": 0.26,
     "lig_ortalamasi": 0.26,
     "ev_ve_deplasman_tekrari": "2/8 ev, 0/7 deplasman"
+   },
+   {
+    "kod": "KDA2.5",
+    "ad": "Bournemouth 2,5 korner altı",
+    "olasilik": 0.23,
+    "lig_ortalamasi": 0.23,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 1/7 deplasman"
    },
    {
     "kod": "X2&KG",
@@ -3094,7 +3094,7 @@
    {
     "kod": "KDU5.5",
     "ad": "Liverpool 5,5 korner üstü",
-    "olasilik": 0.58,
+    "olasilik": 0.59,
     "lig_ortalamasi": 0.33,
     "ev_ve_deplasman_tekrari": "4/8 ev, 4/7 deplasman"
    },
@@ -3169,18 +3169,18 @@
     "ev_ve_deplasman_tekrari": "5/8 ev, 2/7 deplasman"
    },
    {
-    "kod": "U2.5",
-    "ad": "2,5 gol üstü",
-    "olasilik": 0.6,
-    "lig_ortalamasi": 0.58,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 4/7 deplasman"
-   },
-   {
     "kod": "KU8.5",
     "ad": "8,5 korner üstü",
     "olasilik": 0.71,
     "lig_ortalamasi": 0.69,
     "ev_ve_deplasman_tekrari": "5/8 ev, 4/7 deplasman"
+   },
+   {
+    "kod": "U2.5",
+    "ad": "2,5 gol üstü",
+    "olasilik": 0.6,
+    "lig_ortalamasi": 0.58,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 4/7 deplasman"
    },
    {
     "kod": "G2Y",
@@ -4408,18 +4408,18 @@
     "ev_ve_deplasman_tekrari": "3/8 ev, 4/7 deplasman"
    },
    {
-    "kod": "KA11.5",
-    "ad": "11,5 korner altı",
-    "olasilik": 0.67,
-    "lig_ortalamasi": 0.66,
-    "ev_ve_deplasman_tekrari": "8/8 ev, 4/7 deplasman"
-   },
-   {
     "kod": "CEA2.5",
     "ad": "Coventry 2,5 kart altı",
     "olasilik": 0.72,
     "lig_ortalamasi": 0.71,
     "ev_ve_deplasman_tekrari": "8/8 ev, 5/7 deplasman"
+   },
+   {
+    "kod": "KA11.5",
+    "ad": "11,5 korner altı",
+    "olasilik": 0.67,
+    "lig_ortalamasi": 0.66,
+    "ev_ve_deplasman_tekrari": "8/8 ev, 4/7 deplasman"
    }
   ],
   "surpriz_adaylari": [
@@ -5635,11 +5635,11 @@
     "ev_ve_deplasman_tekrari": "5/7 ev, 7/8 deplasman"
    },
    {
-    "kod": "A3.5",
-    "ad": "3,5 gol altı",
-    "olasilik": 0.64,
-    "lig_ortalamasi": 0.65,
-    "ev_ve_deplasman_tekrari": "2/7 ev, 7/8 deplasman"
+    "kod": "KU7.5",
+    "ad": "7,5 korner üstü",
+    "olasilik": 0.77,
+    "lig_ortalamasi": 0.78,
+    "ev_ve_deplasman_tekrari": "7/7 ev, 4/8 deplasman"
    }
   ],
   "surpriz_adaylari": [
@@ -5674,7 +5674,7 @@
    {
     "kod": "CA2.5",
     "ad": "2,5 kart altı",
-    "olasilik": 0.29,
+    "olasilik": 0.28,
     "lig_ortalamasi": 0.23,
     "ev_ve_deplasman_tekrari": "0/7 ev, 1/8 deplasman"
    },
@@ -6105,7 +6105,7 @@
   "mac": "Hull - Leeds",
   "saat_tr": "2026-12-29 22:30",
   "hakem": null,
-  "yorum_var": false,
+  "yorum_var": true,
   "beklenen": {
    "gol": [
     0.86,
@@ -7333,7 +7333,7 @@
    ],
    "korner": [
     4.1,
-    5.9
+    6.0
    ],
    "kart": [
     2.3,
@@ -7363,7 +7363,7 @@
    {
     "kod": "KDU4.5",
     "ad": "Manchester City 4,5 korner üstü",
-    "olasilik": 0.64,
+    "olasilik": 0.65,
     "lig_ortalamasi": 0.45,
     "ev_ve_deplasman_tekrari": "3/7 ev, 5/7 deplasman"
    },
@@ -7452,18 +7452,18 @@
     "ev_ve_deplasman_tekrari": "3/7 ev, 5/7 deplasman"
    },
    {
-    "kod": "KA11.5",
-    "ad": "11,5 korner altı",
-    "olasilik": 0.66,
-    "lig_ortalamasi": 0.66,
-    "ev_ve_deplasman_tekrari": "4/7 ev, 6/7 deplasman"
-   },
-   {
     "kod": "G2Y",
     "ad": "İki yarıda da gol olur",
     "olasilik": 0.62,
     "lig_ortalamasi": 0.62,
     "ev_ve_deplasman_tekrari": "2/7 ev, 5/7 deplasman"
+   },
+   {
+    "kod": "KA11.5",
+    "ad": "11,5 korner altı",
+    "olasilik": 0.66,
+    "lig_ortalamasi": 0.66,
+    "ev_ve_deplasman_tekrari": "4/7 ev, 6/7 deplasman"
    },
    {
     "kod": "KGV",
@@ -8636,7 +8636,7 @@
    {
     "kod": "CA4.5",
     "ad": "4,5 kart altı",
-    "olasilik": 0.59,
+    "olasilik": 0.6,
     "lig_ortalamasi": 0.59,
     "ev_ve_deplasman_tekrari": "3/7 ev, 3/7 deplasman"
    },
@@ -9215,18 +9215,18 @@
     "ev_ve_deplasman_tekrari": "5/7 ev, 6/8 deplasman"
    },
    {
-    "kod": "KA11.5",
-    "ad": "11,5 korner altı",
-    "olasilik": 0.73,
-    "lig_ortalamasi": 0.66,
-    "ev_ve_deplasman_tekrari": "5/7 ev, 7/8 deplasman"
-   },
-   {
     "kod": "KDU3.5",
     "ad": "Arsenal 3,5 korner üstü",
     "olasilik": 0.7,
     "lig_ortalamasi": 0.62,
     "ev_ve_deplasman_tekrari": "2/7 ev, 4/8 deplasman"
+   },
+   {
+    "kod": "KA11.5",
+    "ad": "11,5 korner altı",
+    "olasilik": 0.73,
+    "lig_ortalamasi": 0.66,
+    "ev_ve_deplasman_tekrari": "5/7 ev, 7/8 deplasman"
    },
    {
     "kod": "Y2DU",
@@ -10418,18 +10418,18 @@
     "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    },
    {
-    "kod": "K1",
-    "ad": "En çok korner: Newcastle",
-    "olasilik": 0.6,
-    "lig_ortalamasi": 0.54,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
-   },
-   {
     "kod": "CEU1.5",
     "ad": "Newcastle 1,5 kart üstü",
     "olasilik": 0.61,
     "lig_ortalamasi": 0.56,
     "ev_ve_deplasman_tekrari": "7/8 ev, 5/8 deplasman"
+   },
+   {
+    "kod": "K1",
+    "ad": "En çok korner: Newcastle",
+    "olasilik": 0.6,
+    "lig_ortalamasi": 0.54,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
    },
    {
     "kod": "KEU4.5",
@@ -11076,18 +11076,18 @@
     "ev_ve_deplasman_tekrari": "5/8 ev, 4/7 deplasman"
    },
    {
-    "kod": "KEA6.5",
-    "ad": "Aston Villa 6,5 korner altı",
-    "olasilik": 0.66,
-    "lig_ortalamasi": 0.64,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 6/7 deplasman"
-   },
-   {
     "kod": "KU8.5",
     "ad": "8,5 korner üstü",
     "olasilik": 0.71,
     "lig_ortalamasi": 0.69,
     "ev_ve_deplasman_tekrari": "5/8 ev, 4/7 deplasman"
+   },
+   {
+    "kod": "KEA6.5",
+    "ad": "Aston Villa 6,5 korner altı",
+    "olasilik": 0.66,
+    "lig_ortalamasi": 0.64,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 6/7 deplasman"
    },
    {
     "kod": "KU9.5",
