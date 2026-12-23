@@ -1,0 +1,35 @@
+name: Gunluk guncelleme
+on:
+  schedule:
+    - cron: '17 3 * * *'   # 06.17 Turkiye
+    - cron: '17 9 * * *'   # 12.17 Turkiye
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['yorum/yorumlar.json','yorum/hakemler.json','motor/**','site/index.html','.github/workflows/gunluk.yml']
+permissions: {contents: write, pages: write, id-token: write}
+concurrency: {group: gunluk, cancel-in-progress: false}
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: {name: github-pages, url: '${{ steps.yayin.outputs.page_url }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13', cache: pip}
+      - uses: actions/cache@v4
+        with: {path: veri/Matches.csv, key: arsiv-25882a58}
+      - run: pip install -r requirements.txt
+      - run: python motor/calistir.py
+      - name: Sonuclari kaydet
+        run: |
+          git config user.name "mona-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site yorum/maclar.json
+          git diff --cached --quiet || git commit -m "Gunluk guncelleme"
+          git pull --rebase origin main && git push
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - id: yayin
+        uses: actions/deploy-pages@v4
