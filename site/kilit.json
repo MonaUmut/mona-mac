@@ -11,7 +11,7 @@
 0.693,
 0.266
 ],
-"z": "2026-12-25T10:22Z"
+"z": "2026-12-25T16:37Z"
 },
 "e17-everton-sunderland": {
 "m": "Everton - Sunderland",
@@ -25,7 +25,7 @@
 0.721,
 0.343
 ],
-"z": "2026-12-25T10:22Z"
+"z": "2026-12-25T16:37Z"
 },
 "e17-fulham-brighton": {
 "m": "Fulham - Brighton",
@@ -39,7 +39,7 @@
 0.587,
 0.321
 ],
-"z": "2026-12-25T10:22Z"
+"z": "2026-12-25T16:37Z"
 },
 "e17-ipswich-brentford": {
 "m": "Ipswich - Brentford",
@@ -53,7 +53,7 @@
 0.681,
 0.304
 ],
-"z": "2026-12-25T10:22Z"
+"z": "2026-12-25T16:37Z"
 },
 "e17-tottenham-bournemouth": {
 "m": "Tottenham - Bournemouth",
@@ -67,6 +67,34 @@
 0.733,
 0.142
 ],
-"z": "2026-12-25T10:22Z"
+"z": "2026-12-25T16:37Z"
+},
+"e17-hull-liverpool": {
+"m": "Hull - Liverpool",
+"ad": "Liverpool 4,5 korner üstü",
+"t": "2026-12-26T20:30",
+"ana": "KDU4.5",
+"yed": "X2&U1.5",
+"sur": "DU2.5",
+"p": [
+0.713,
+0.675,
+0.316
+],
+"z": "2026-12-25T16:37Z"
+},
+"e17-newcastle-manchester-city": {
+"m": "Newcastle - Manchester City",
+"ad": "4,5 kart üstü",
+"t": "2026-12-26T23:00",
+"ana": "CU4.5",
+"yed": "Y2DU",
+"sur": "DU2.5",
+"p": [
+0.575,
+0.637,
+0.259
+],
+"z": "2026-12-25T16:37Z"
 }
 }
