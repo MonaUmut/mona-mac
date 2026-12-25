@@ -6104,7 +6104,7 @@
   "id": "e18-hull-leeds",
   "mac": "Hull - Leeds",
   "saat_tr": "2026-12-29 22:30",
-  "hakem": null,
+  "hakem": "Tom Bramall",
   "yorum_var": true,
   "beklenen": {
    "gol": [
@@ -6716,7 +6716,7 @@
   "id": "e18-tottenham-brighton",
   "mac": "Tottenham - Brighton",
   "saat_tr": "2026-12-29 22:30",
-  "hakem": null,
+  "hakem": "Jarred Gillett",
   "yorum_var": true,
   "beklenen": {
    "gol": [
@@ -6728,22 +6728,36 @@
     4.5
    ],
    "kart": [
-    2.0,
-    2.6
+    2.2,
+    2.8
    ]
   },
   "motor_onerisi": {
-   "ana": "KEA6.5",
-   "yed": "EA1.5",
+   "ana": "CU3.5",
+   "yed": "KEA6.5",
    "sur": "2&A3.5"
   },
   "ana_ve_yedek_adaylari": [
+   {
+    "kod": "CU3.5",
+    "ad": "3,5 kart üstü",
+    "olasilik": 0.69,
+    "lig_ortalamasi": 0.6,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
+   },
    {
     "kod": "KEA6.5",
     "ad": "Tottenham 6,5 korner altı",
     "olasilik": 0.7,
     "lig_ortalamasi": 0.64,
     "ev_ve_deplasman_tekrari": "4/8 ev, 6/8 deplasman"
+   },
+   {
+    "kod": "CEU1.5",
+    "ad": "Tottenham 1,5 kart üstü",
+    "olasilik": 0.63,
+    "lig_ortalamasi": 0.56,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 1/8 deplasman"
    },
    {
     "kod": "EA1.5",
@@ -6772,20 +6786,6 @@
     "olasilik": 0.58,
     "lig_ortalamasi": 0.53,
     "ev_ve_deplasman_tekrari": "4/8 ev, 6/8 deplasman"
-   },
-   {
-    "kod": "CU3.5",
-    "ad": "3,5 kart üstü",
-    "olasilik": 0.63,
-    "lig_ortalamasi": 0.6,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
-   },
-   {
-    "kod": "CEU1.5",
-    "ad": "Tottenham 1,5 kart üstü",
-    "olasilik": 0.58,
-    "lig_ortalamasi": 0.56,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 1/8 deplasman"
    },
    {
     "kod": "A3.5",
@@ -6844,13 +6844,6 @@
     "ev_ve_deplasman_tekrari": "6/8 ev, 2/8 deplasman"
    },
    {
-    "kod": "CEA2.5",
-    "ad": "Tottenham 2,5 kart altı",
-    "olasilik": 0.7,
-    "lig_ortalamasi": 0.71,
-    "ev_ve_deplasman_tekrari": "7/8 ev, 8/8 deplasman"
-   },
-   {
     "kod": "DA1.5",
     "ad": "Brighton 1,5 gol altı",
     "olasilik": 0.6,
@@ -6863,9 +6856,30 @@
     "olasilik": 0.77,
     "lig_ortalamasi": 0.78,
     "ev_ve_deplasman_tekrari": "6/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "KEU3.5",
+    "ad": "Tottenham 3,5 korner üstü",
+    "olasilik": 0.72,
+    "lig_ortalamasi": 0.73,
+    "ev_ve_deplasman_tekrari": "7/8 ev, 6/8 deplasman"
    }
   ],
   "surpriz_adaylari": [
+   {
+    "kod": "CU5.5",
+    "ad": "5,5 kart üstü",
+    "olasilik": 0.33,
+    "lig_ortalamasi": 0.24,
+    "ev_ve_deplasman_tekrari": "0/8 ev, 0/8 deplasman"
+   },
+   {
+    "kod": "CEU2.5",
+    "ad": "Tottenham 2,5 kart üstü",
+    "olasilik": 0.34,
+    "lig_ortalamasi": 0.29,
+    "ev_ve_deplasman_tekrari": "1/8 ev, 0/8 deplasman"
+   },
    {
     "kod": "KA8.5",
     "ad": "8,5 korner altı",
@@ -6879,13 +6893,6 @@
     "olasilik": 0.26,
     "lig_ortalamasi": 0.22,
     "ev_ve_deplasman_tekrari": "2/8 ev, 1/8 deplasman"
-   },
-   {
-    "kod": "CU5.5",
-    "ad": "5,5 kart üstü",
-    "olasilik": 0.28,
-    "lig_ortalamasi": 0.24,
-    "ev_ve_deplasman_tekrari": "0/8 ev, 0/8 deplasman"
    },
    {
     "kod": "2&A3.5",
@@ -6928,13 +6935,6 @@
     "olasilik": 0.19,
     "lig_ortalamasi": 0.17,
     "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
-   },
-   {
-    "kod": "IY2",
-    "ad": "İlk yarı sonucu 2",
-    "olasilik": 0.27,
-    "lig_ortalamasi": 0.26,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
    }
   ],
   "ev": {
@@ -7324,7 +7324,7 @@
   "id": "e18-everton-manchester-city",
   "mac": "Everton - Manchester City",
   "saat_tr": "2026-12-29 23:15",
-  "hakem": null,
+  "hakem": "Chris Kavanagh",
   "yorum_var": true,
   "beklenen": {
    "gol": [
@@ -7336,8 +7336,8 @@
     5.9
    ],
    "kart": [
-    2.3,
-    1.8
+    2.5,
+    1.9
    ]
   },
   "motor_onerisi": {
@@ -7396,11 +7396,11 @@
     "ev_ve_deplasman_tekrari": "3/7 ev, 3/7 deplasman"
    },
    {
-    "kod": "CDA2.5",
-    "ad": "Manchester City 2,5 kart altı",
-    "olasilik": 0.71,
-    "lig_ortalamasi": 0.59,
-    "ev_ve_deplasman_tekrari": "5/7 ev, 4/7 deplasman"
+    "kod": "CEU1.5",
+    "ad": "Everton 1,5 kart üstü",
+    "olasilik": 0.69,
+    "lig_ortalamasi": 0.56,
+    "ev_ve_deplasman_tekrari": "4/7 ev, 4/7 deplasman"
    },
    {
     "kod": "IYDU",
@@ -7424,18 +7424,18 @@
     "ev_ve_deplasman_tekrari": "4/7 ev, 6/7 deplasman"
    },
    {
-    "kod": "CEU1.5",
-    "ad": "Everton 1,5 kart üstü",
-    "olasilik": 0.64,
-    "lig_ortalamasi": 0.56,
-    "ev_ve_deplasman_tekrari": "4/7 ev, 4/7 deplasman"
-   },
-   {
-    "kod": "CA4.5",
-    "ad": "4,5 kart altı",
-    "olasilik": 0.59,
+    "kod": "CDA2.5",
+    "ad": "Manchester City 2,5 kart altı",
+    "olasilik": 0.66,
     "lig_ortalamasi": 0.59,
     "ev_ve_deplasman_tekrari": "5/7 ev, 4/7 deplasman"
+   },
+   {
+    "kod": "CU3.5",
+    "ad": "3,5 kart üstü",
+    "olasilik": 0.61,
+    "lig_ortalamasi": 0.6,
+    "ev_ve_deplasman_tekrari": "3/7 ev, 5/7 deplasman"
    },
    {
     "kod": "IYU0.5",
@@ -7524,11 +7524,11 @@
     "ev_ve_deplasman_tekrari": "1/7 ev, 2/7 deplasman"
    },
    {
-    "kod": "CEU2.5",
-    "ad": "Everton 2,5 kart üstü",
-    "olasilik": 0.35,
-    "lig_ortalamasi": 0.29,
-    "ev_ve_deplasman_tekrari": "2/7 ev, 4/7 deplasman"
+    "kod": "CU5.5",
+    "ad": "5,5 kart üstü",
+    "olasilik": 0.25,
+    "lig_ortalamasi": 0.24,
+    "ev_ve_deplasman_tekrari": "2/7 ev, 2/7 deplasman"
    },
    {
     "kod": "U4.5",

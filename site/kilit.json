@@ -11,6 +11,62 @@
 0.693,
 0.266
 ],
-"z": "2026-12-25T07:03Z"
+"z": "2026-12-25T10:22Z"
+},
+"e17-everton-sunderland": {
+"m": "Everton - Sunderland",
+"ad": "En çok korner: Everton",
+"t": "2026-12-26T18:00",
+"ana": "K1",
+"yed": "DA1.5",
+"sur": "DA0.5",
+"p": [
+0.658,
+0.721,
+0.343
+],
+"z": "2026-12-25T10:22Z"
+},
+"e17-fulham-brighton": {
+"m": "Fulham - Brighton",
+"ad": "Fulham 1,5 gol altı",
+"t": "2026-12-26T18:00",
+"ana": "EA1.5",
+"yed": "KA10.5",
+"sur": "EA0.5",
+"p": [
+0.67,
+0.587,
+0.321
+],
+"z": "2026-12-25T10:22Z"
+},
+"e17-ipswich-brentford": {
+"m": "Ipswich - Brentford",
+"ad": "Brentford kaybetmez, 1,5 gol üstü",
+"t": "2026-12-26T18:00",
+"ana": "X2&U1.5",
+"yed": "CEU1.5",
+"sur": "IM22",
+"p": [
+0.614,
+0.681,
+0.304
+],
+"z": "2026-12-25T10:22Z"
+},
+"e17-tottenham-bournemouth": {
+"m": "Tottenham - Bournemouth",
+"ad": "3,5 gol altı",
+"t": "2026-12-26T18:00",
+"ana": "A3.5",
+"yed": "KEU3.5",
+"sur": "IMXX",
+"p": [
+0.662,
+0.733,
+0.142
+],
+"z": "2026-12-25T10:22Z"
 }
 }
