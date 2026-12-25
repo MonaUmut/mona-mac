@@ -206,10 +206,10 @@
   "ana": "X2&U1.5",
   "yed": "K2",
   "sur": "DU2.5",
-  "ne": "Palace'ın iki santrforu da yok: Mateta ve Strand Larsen sakat. Evindeki yedi maçın hepsinde en az iki gol çıktı ve maç başına 18,6 şut yiyorlar. Arsenal bu sezon ligde bir kez kaybetti.",
+  "ne": "Mateta yok, Strand Larsen yetişemezse Nketiah'nın stoperler arasında tek başına top tutması zor. Palace çıkarken topu çabuk kaybederse Arsenal aynı hücumu tekrar tekrar kurabilir. Palace'ın evindeki yedi maçın hepsinde en az iki gol çıktı, ben yine iki golü ve Arsenal'in kaybetmemesini birlikte alıyorum.",
   "bo": "Arsenal üst üste sekiz maçtır gol yiyor ve deplasmanda kısır, sekiz maçta 9 gol. 1-0 bitme ihtimali tek ciddi risk.",
   "hb": [
-   "Palace'ta Mateta ve Strand Larsen yok, Nketiah ileride",
+   "Mateta yok. Frank, Strand Larsen'in yetişmesinden umutlu ama oyuncu çarşamba günü henüz takımla çalışmamıştı.",
    "Arsenal'de Saka'nın dönüşü belirsiz"
   ],
   "ky": [
@@ -226,7 +226,7 @@
     "https://og.com/learn/crystal-palace-vs-arsenal-prediction-dec-27-2026"
    ]
   ],
-  "yazan": "Claude"
+  "yazan": "Codex"
  },
  "t17-gaziantep-galatasaray": {
   "ana": "2&U1.5",
@@ -340,6 +340,68 @@
    [
     "Hull City | Leeds maçı bilet duyurusu",
     "https://www.wearehullcity.co.uk/news/2026/november/30/sold-out-leeds-united-h/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e18-tottenham-brighton": {
+  "ana": "IYA1.5",
+  "yed": "KDA5.5",
+  "sur": "KA8.5",
+  "ne": "Brighton önde baskıya çıktığında Tottenham'ın ilk pası nereye oynadığına bakarım. Bergvall ya da Kulusevski top almaya geriye gelirse baskıdan çıkmak kolaylaşır ama santrforun yanına koşacak oyuncu azalır. Tottenham'ın evindeki sekiz maçın tamamında, Brighton'ın sekiz deplasmanının altısında devreye en fazla bir golle girildi. İlk yarıda 1,5 altı seçiyorum.",
+  "bo": "Brighton baskıda topu kapıp erken gol bulursa Tottenham beklerini öne göndermek zorunda kalabilir. O zaman Minteh'in önüne bırakılacak bir top bile ikinci gole yeter.",
+  "hb": [
+   "De Zerbi, Williams-Barnett'ı kanatta düşündüğünü, merkezde Bergvall veya Kulusevski'yi kullanabileceğini söyledi.",
+   "Brighton'da Dunk'ın Tottenham maçını kaçırması bekleniyor.",
+   "Hakem Jarred Gillett, maç başına 4,80 kart."
+  ],
+  "ky": [
+   [
+    "Tottenham",
+    "https://www.tottenhamhotspur.com/news/1272070/spurs-vs-bournemouth-every-word-of-robertos-pre-match-press-conference"
+   ],
+   [
+    "Brighton and Hove News",
+    "https://www.brightonandhovenews.org/2026/12/23/brighton-and-hove-albion-boss-gives-key-injury-updates/"
+   ],
+   [
+    "Premier League hakem atamaları",
+    "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials"
+   ],
+   [
+    "Balonario kart ortalamaları",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e18-everton-manchester-city": {
+  "ana": "KEA5.5",
+  "yed": "X2&U1.5",
+  "sur": "CEU2.5",
+  "ne": "Garner dönerse Everton'ın ilk pasla City baskısını aşıp kanada çıkma şansı artar. Ama City bekleri geri dönmeden ortayı yapmakla topu çizgide tutup üst üste korner kazanmak ayrı işler. Everton evindeki yedi maçın altısında altı kornere ulaşamadı, City de yedi deplasmanın dördünde rakibini bu sınırın altında tuttu. Everton 5,5 korner altı oynarım.",
+  "bo": "City öne geçip kanatları Everton'a bırakırsa Grealish'in bekiyle kuracağı ikili oyunlar peş peşe bloklanan ortalar getirebilir.",
+  "hb": [
+   "Garner'ın cezası Sunderland maçıyla bitiyor, City karşısında oynayabilir.",
+   "City'de Kovačić'in yeni yıldan önce dönmesi beklenmiyor.",
+   "Hakem Chris Kavanagh, maç başına 4,73 kart."
+  ],
+  "ky": [
+   [
+    "Everton",
+    "https://www.evertonfc.com/news/2026/december/24/garner-misses-out-as-everton-team-news-revealed-for-sunderland-clash/"
+   ],
+   [
+    "Manchester City",
+    "https://live.mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620"
+   ],
+   [
+    "Premier League hakem atamaları",
+    "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials"
+   ],
+   [
+    "Balonario kart ortalamaları",
+    "https://balonario.com/en/referees/premier-league/"
    ]
   ],
   "yazan": "Codex"
