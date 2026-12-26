@@ -1,11 +1,14 @@
 # Mona maç tercihleri: yorumcu kılavuzu
 
-Bu depo her gün kendi kendine çalışır: veriyi indirir, 145 bahis seçeneğinin olasılığını hesaplar, siteyi yeniler. Senin işin **maç yorumlarını yazmak ve yurt dışı oranlarını toplamak**. Sayıları motor üretir, sen değiştirmezsin.
+Bu depo her gün kendi kendine çalışır: veriyi indirir, 145 bahis seçeneğinin olasılığını hesaplar, siteyi yeniler. Senin işin **maç yorumlarını yazmak, yurt dışı oranlarını toplamak ve maçtan önce ilk 11'leri kontrol etmek**. Sayıları motor üretir, sen değiştirmezsin.
+
+**Ölçümüz tek: tercih tutsun.** Yüksek oran, değer, kazanç aranmaz. Aynı maçta iki seçenek varsa tutma ihtimali yüksek olan seçilir.
 
 ## Dokunabileceğin dosyalar
 - `yorum/yorumlar.json`: maç yorumları
 - `yorum/hakemler.json`: `"maç id": ["Hakem adı", maç başına kart ortalaması]`
 - `yorum/oranlar.json`: yurt dışı oranları (aşağıda "Yurt dışı oranları")
+- `yorum/kadro.json`: ilk 11 kontrolü (aşağıda "Görev: ilk 11 kontrolü")
 
 Başka dosyaya dokunma. `site/` ve `yorum/maclar.json` otomatik üretilir.
 
@@ -20,10 +23,24 @@ Başka dosyaya dokunma. `site/` ve `yorum/maclar.json` otomatik üretilir.
 8. Tercihleri seç ve yorumu yaz.
 9. `python motor/dogrula.py` çalıştır. Hata varsa düzelt.
 10. 4. adımda değişen `site/` dosyalarını ve `yorum/maclar.json` dosyasını geri al: `git checkout -- site yorum/maclar.json`
-11. `yorum/` altındaki üç dosyayı **tek commit** ile `main` dalına push et. Ayrı ayrı push etme. Site birkaç dakika içinde yenilenir.
+11. `yorum/` altında değiştirdiğin dosyaları **tek commit** ile `main` dalına push et. Ayrı ayrı push etme. Site birkaç dakika içinde yenilenir.
+
+## Görev: "ilk 11 kontrolü"
+İlk 11'ler maçtan yaklaşık 75 dakika (Premier Lig) ya da 60 dakika (Süper Lig) önce açıklanır.
+1. `git pull` yap, `yorum/maclar.json` içinden **önümüzdeki 100 dakika içinde** başlayacak maçları al (`saat_tr` Türkiye saatidir). Böyle maç yoksa hiçbir şey yapmadan bitir, başka işe girme.
+2. Her maçın açıklanan ilk 11'ini iki kaynaktan bul (kulüp sitesi ya da hesabı, premierleague.com, BBC, Sky). Henüz açıklanmamışsa o maçı atla. Muhtemel 11'i açıklanmış 11 gibi yazma.
+3. Yorumdaki gerekçeyi ilk 11 ile karşılaştır: gerekçede adı geçen oyuncular sahada mı, beklenmeyen bir eksik ya da diziliş var mı?
+4. Gerekçe ayaktaysa tercihe dokunma, `kadro.json` dosyasına `"gecerli"` yaz.
+5. Gerekçe çöktüyse aday listesinden yeni `ana` seç, `ne` ve `bo` alanlarını ilk 11'e göre yeniden yaz, `kadro.json` dosyasına `"degisti"` yaz. Yalnız bir oyuncu değişti diye tercih değiştirme; tercihin dayandığı şey bozulduysa değiştir.
+6. `python motor/dogrula.py` çalıştır, `yorum/` dosyalarını tek commit ile `main` dalına push et. Maç başladıktan sonra hiçbir şeyi değiştirme.
+
+```json
+"e17-crystal-palace-arsenal": {"durum": "gecerli", "not": "Palace önde Nketiah ile çıkıyor, Saliba 11'de. Tercih aynı."}
+```
+`not` 20-300 karakter, tek iki cümle, doğal dille.
 
 ## Yurt dışı oranları
-iddaa oranları yurt dışından yaklaşık %9 düşüktür. Bir tercihin iyi olup olmadığını yurt dışı oranı söyler; iddaa oranını toplama.
+Yurt dışı oranı değer aramak için değil, motorun tutma ihtimalini daha doğru hesaplaması için toplanır. iddaa oranını toplama.
 
 - Kaynak: sportsgambler.com maç sayfaları korner oranlarını yayımlar (`.../betting-tips/football/<ev>-vs-<dep>-prediction-lineups-odds-YYYY-AA-GG/`). Orada yoksa adı belli bir bahisçinin oranını veren başka bir sayfa kullan.
 - Premier Lig gol oranları kendiliğinden gelir. Premier Lig için **korner**, varsa kart oranlarını topla.
@@ -53,12 +70,12 @@ iddaa oranları yurt dışından yaklaşık %9 düşüktür. Bir tercihin iyi ol
 Oynanmış maçların kaydını silme.
 
 ## Tercih nasıl seçilir
-- `ana` ve `yed`: `ana_ve_yedek_adaylari` listesinden. İkisi farklı türden olsun (biri korner ise öteki gol, kart gibi). Liste yalnız iddaa'da satılan seçenekleri içerir ve değere göre sıralıdır.
+- `ana` ve `yed`: `ana_ve_yedek_adaylari` listesinden. İkisi farklı türden olsun (biri korner ise öteki gol, kart gibi). Liste yalnız iddaa'da satılan seçenekleri içerir.
 - `sur`: `surpriz_adaylari` listesinden.
 - Listede olmayan kod kullanma. Düz maç sonucu ana tercih olamaz. Takım kornerinde yalnız `takim_korneri_cizgisi` alanındaki çizgi geçerlidir.
-- Sayılara birlikte bak: `olasilik`, `basabas`, `yurt_disi`, `iddaa_normali`. `yurt_disi` `basabas` değerine ne kadar yakın ya da üstündeyse o kadar iyi.
-- `iddaa_normali` 1,25 altındaysa ana tercih yapma, oynamaya değmez. Başka aday yoksa olur.
-- `ev_ve_deplasman_tekrari` alanına bak. Olasılık yüksek ama iki takımın kendi maçlarında tekrar etmiyorsa başka aday seç.
+- `ana` için `olasilik` en az 0,64 olsun ya da `motor_onerisi.ana` olasılığının en çok 0,03 altında kalsın. Doğrulayıcı bunu denetler.
+- Olasılıklar birbirine yakınsa (0,04 içinde) `ev_ve_deplasman_tekrari` daha yüksek olanı seç.
+- `iddaa_normali` 1,08 altındaysa iddaa'da neredeyse hiç kazandırmaz. Yakın başka aday varsa onu seç.
 - Okuyan kişi güçlü takımı zaten biliyor. İki aday birbirine yakınsa korner, kart, yarı, takım golü ve kombine gibi göz önünde olmayanı seç.
 - Her maçta mutlaka bir ana tercih ver.
 
