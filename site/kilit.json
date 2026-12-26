@@ -98,67 +98,78 @@
 "z": "2026-12-26T13:28Z"
 },
 "e17-coventry-chelsea": {
+"k": 3,
 "m": "Coventry - Chelsea",
-"ad": "Coventry 5,5 korner altı",
+"ad": "İlk yarı 0,5 gol üstü",
 "t": "2026-12-27T17:00",
-"ana": "KEA5.5",
-"yed": "X2&U1.5",
-"sur": "DU2.5",
+"ana": "IYU0.5",
+"yed": "DYK",
+"sur": "2&U2.5",
 "p": [
-0.716,
-0.64,
-0.285
-],
-"z": "2026-12-26T13:28Z"
-},
-"e17-manchester-united-nottingham-forest": {
-"k": 2,
-"m": "Manchester United - Nottingham Forest",
-"ad": "En çok kart: Nottingham Forest",
-"t": "2026-12-27T19:30",
-"ana": "C2",
-"yed": "KDA4.5",
-"sur": "Y22",
-"p": [
-0.561,
-0.58,
-0.306
+0.769,
+0.691,
+0.381
 ],
 "o": [
-null,
-1.6,
-3.34
-],
-"i": [
-1.46,
-1.45,
-3.11
-],
-"z": "2026-12-26T23:54Z"
-},
-"e17-crystal-palace-arsenal": {
-"k": 2,
-"m": "Crystal Palace - Arsenal",
-"ad": "Arsenal 5,5 korner üstü",
-"t": "2026-12-27T22:00",
-"ana": "KDU5.5",
-"yed": "DU1.5",
-"sur": "2&KG",
-"p": [
-0.566,
-0.62,
-0.265
-],
-"o": [
-1.68,
+1.25,
 null,
 null
 ],
 "i": [
-1.52,
-1.37,
-3.11
+1.17,
+1.23,
+2.16
 ],
-"z": "2026-12-26T23:54Z"
+"z": "2026-12-26T23:56Z"
+},
+"e17-manchester-united-nottingham-forest": {
+"k": 3,
+"m": "Manchester United - Nottingham Forest",
+"ad": "Karşılıklı gol var",
+"t": "2026-12-27T19:30",
+"ana": "KGV",
+"yed": "KDA4.5",
+"sur": "IYU1.5",
+"p": [
+0.604,
+0.597,
+0.386
+],
+"o": [
+1.5,
+1.6,
+2.35
+],
+"i": [
+1.37,
+1.45,
+2.19
+],
+"z": "2026-12-26T23:56Z"
+},
+"e17-crystal-palace-arsenal": {
+"k": 3,
+"m": "Crystal Palace - Arsenal",
+"ad": "Crystal Palace 1,5 gol altı",
+"t": "2026-12-27T22:00",
+"ana": "EA1.5",
+"yed": "DYK",
+"sur": "2&A3.5",
+"p": [
+0.789,
+0.769,
+0.397
+],
+"o": [
+null,
+null,
+null
+],
+"i": [
+1.08,
+1.11,
+2.07
+],
+"z": "2026-12-26T23:56Z"
 }
 }
