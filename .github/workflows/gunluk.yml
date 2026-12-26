@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['yorum/yorumlar.json','yorum/hakemler.json','yorum/oranlar.json','motor/**','site/index.html','.github/workflows/gunluk.yml']
+    paths: ['yorum/yorumlar.json','yorum/hakemler.json','yorum/oranlar.json','yorum/kadro.json','motor/**','site/index.html','.github/workflows/gunluk.yml']
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: gunluk, cancel-in-progress: false}
 jobs:
