@@ -163,32 +163,42 @@
   "yazan": "Claude"
  },
  "e17-coventry-chelsea": {
-  "ana": "KEA5.5",
-  "yed": "X2&U1.5",
-  "sur": "DU2.5",
-  "ne": "Lampard'ın Bournemouth'taki gibi kapanması bekleniyor. Coventry zaten evindeki son altı maçta en fazla 4 korner kullanabildi. Önde top tutamayınca korner de gelmiyor.",
-  "bo": "Erken geriye düşerlerse yüklenmek zorunda kalırlar. Chelsea de deplasmanda yedi maçta 14 gol yedi.",
+  "ana": "IYU0.5",
+  "yed": "DYK",
+  "sur": "2&U2.5",
+  "ne": "Chelsea savunmayı yine değiştiriyor: Colwill cezalı, James ve Hato sakat. Önde ise Palmer'ın yanına João Pedro dönüyor. Yani hem atacak adam var hem arkada boşluk. Coventry'nin evindeki sekiz maçın altısında, Chelsea'nin yedi deplasmanının beşinde ilk yarıda gol çıktı.",
+  "bo": "Lampard çizgiyi iyice geriye çekerse Chelsea ilk yarım saati top çevirerek geçirebilir.",
   "hb": [
-   "Chelsea'de Colwill cezalı, Palmer ve João Pedro dönüyor",
-   "Coventry'de Rudoni şüpheli"
+   "Chelsea'de Colwill cezalı, James ve Hato sakat",
+   "João Pedro ekimden beri ilk kez 11'de başlayabilir",
+   "Coventry'de Rudoni oynamaya yakın, Eccles, Awoniyi ve Wright yok"
   ],
   "ky": [
    [
     "Premier League kadro haberleri",
     "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17"
+   ],
+   [
+    "Sports Mole",
+    "https://www.sportsmole.co.uk/football/chelsea/predicted-lineups/jp-morgan-reunite-how-chelsea-could-line-up-against-coventry_611812.html"
+   ],
+   [
+    "Sports Illustrated",
+    "https://www.si.com/soccer/coventry-vs-chelsea-predicted-lineups-premier-league-12-27-26"
    ]
   ],
   "yazan": "Claude"
  },
  "e17-manchester-united-nottingham-forest": {
-  "ana": "C2",
+  "ana": "KGV",
   "yed": "KDA4.5",
-  "sur": "Y22",
-  "ne": "Oyunun büyük kısmı Forest yarı alanında geçer. United maç başına 19 şut atıyor, Forest da geride bekleyip durdurmaya çalışıyor. Deplasmanda maç başına 2,5 kart görüyorlar, United evinde 2,1. Hakem Madley bu sezon yönettiği iki Forest maçında 7 ve 5 sarı çıkardı.",
-  "bo": "Kart sayısı eşit biterse bu tercih kaybeder. United geriye düşerse sinir onlara geçer, bu sezon yedi maçta devreyi geride kapattılar.",
+  "sur": "IYU1.5",
+  "ne": "Yoro yok, Martínez ile De Ligt şüpheli. Stoperde Maguire ile Shaw kalırsa Delap'ın arkaya koşusunu ilk topta karşılamak zorundalar. United evinde yedi maçta 13 gol attı, 16 yedi. Forest da sekiz deplasmanın altısında hem attı hem yedi.",
+  "bo": "Bugünün en zayıf tercihi bu. Šeško yok, Mbeumo şüpheli ve United evinde üç maçta hiç gol atamadı.",
   "hb": [
-   "United'da De Ligt ve Martínez şüpheli, Mbeumo aksıyordu",
-   "Forest'ta Murillo cezadan dönebilir, Wood yok"
+   "United'da Yoro, Šeško, Baleba ve Ugarte yok",
+   "De Ligt, Martínez ve Mbeumo şüpheli",
+   "Forest'ta Wood yok, Dominguez antrenmana döndü"
   ],
   "ky": [
    [
@@ -200,21 +210,22 @@
     "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
    ],
    [
-    "Scores24 maç önü",
-    "https://scores24.live/en/soccer/m-26-12-2026-manchester-united-nottingham-forest-prediction"
+    "TNT Sports",
+    "https://www.tntsports.co.uk/betting/tips/manchester-united-vs-nottingham-forest-prediction-tips-and-odds-premier-league-27-12-26/"
    ]
   ],
   "yazan": "Claude"
  },
  "e17-crystal-palace-arsenal": {
-  "ana": "KDU5.5",
-  "yed": "DU1.5",
-  "sur": "2&KG",
-  "ne": "Palace rakiplerine maç başına 7,5 korner veriyor. Mateta yok, Strand Larsen yetişemezse Nketiah'nın stoperler arasında tek başına top tutması zor. Palace çıkarken topu çabuk kaybederse Arsenal aynı hücumu tekrar tekrar kurar, korner de oradan gelir.",
-  "bo": "Arsenal deplasmanda sekiz maçın yalnız ikisinde 6 korneri buldu. Erken öne geçerse tempoyu düşürür.",
+  "ana": "EA1.5",
+  "yed": "DYK",
+  "sur": "2&A3.5",
+  "ne": "Mateta, Strand Larsen ve Sarr yok. Önde Nketiah kalıyor; Saliba'ya sırtını dayayıp uzun top saklamak onun oyunu değil. O top geri gelince Palace ikinci dalgayı kuramaz. Arsenal sekiz deplasmanın altısında en fazla bir gol yedi.",
+  "bo": "Palace evinde yedi maçın dördünde en az iki gol attı. Arsenal de son üç deplasmanından berabere döndü.",
   "hb": [
-   "Mateta yok. Frank, Strand Larsen için umutlu konuştu ama VG ve Racing Post, Arsenal maçını kaçıracağını yazdı.",
-   "Arsenal'de Saka'nın dönüşü belirsiz"
+   "Palace'ta Mateta, Strand Larsen, Sarr, Chilwell ve Timber yok",
+   "Mitchell şüpheli",
+   "Arsenal'de Saka antrenmana döndü ama oynaması beklenmiyor"
   ],
   "ky": [
    [
@@ -226,116 +237,108 @@
     "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
    ],
    [
-    "Maç önü raporu",
-    "https://og.com/learn/crystal-palace-vs-arsenal-prediction-dec-27-2026"
-   ],
-   [
-    "Racing Post",
-    "https://www.racingpost.com/sport/football-tips/premier-league/crystal-palace-vs-arsenal-predictions-team-news-odds-betting-tips-bet-builder-aG4Bp1T2KLO4/"
-   ],
-   [
-    "VG",
-    "https://www.vg.no/sport/i/M51kq5/ankelsmell-setter-strand-larsen-utenfor-mot-arsenal-mateta-ogsaa-uaktuell"
+    "ESPN",
+    "https://www.espn.com/soccer/story/_/id/50877726/crystal-palace-vs-arsenal-team-news-injury-updates"
    ]
   ],
-  "yazan": "Codex"
+  "yazan": "Claude"
  },
  "t17-gaziantep-galatasaray": {
-  "ana": "2&U1.5",
-  "yed": "IYEY",
-  "sur": "IMX2",
-  "ne": "Gaziantep evinde sekiz maçtır kazanamıyor, 5 attı 16 yedi. Sezonda 13 kez ilk golü yedi ve o maçların hiçbirini çeviremedi. Galatasaray ilk golü attığı 14 maçta yenilmedi.",
+  "ana": "DYK",
+  "yed": "EA1.5",
+  "sur": "2&A3.5",
+  "ne": "Gaziantep evinde sekiz maçtır kazanamıyor, 5 attı 16 yedi. Sekiz maçın yedisinde en az bir devreyi rakibine verdi. Galatasaray maçı koparmasa bile iki yarıdan birini önde kapatması yetiyor.",
   "bo": "Devre arası. 25 günlük boşluk ve transferler dengeyi değiştirebilir. Galatasaray deplasmanda Trabzon'dan 4 yedi.",
   "hb": [],
   "ky": [],
   "yazan": "Claude"
  },
  "t17-rizespor-genclerbirligi": {
-  "ana": "K1",
-  "yed": "EU1.5",
+  "ana": "IYU0.5",
+  "yed": "EYK",
   "sur": "1&KG",
-  "ne": "Rize evinde maç başına 6,3 korner kullanıyor. Gençlerbirliği deplasmanda 3 gol atıp 19 yedi ve son dört deplasmanda en fazla 3 korner kullandı. Oyun Gençler yarı alanında kalır.",
-  "bo": "Gençlerbirliği önde başlarsa Rize'nin baskısı aceleye döner. Rize evinde üç maçta hiç gol atamadı.",
+  "ne": "Gençlerbirliği deplasmanda 3 gol atıp 19 yedi. Oyun Rize'nin istediği yerde, rakip yarı alanda başlar. İki takımın bu sahalardaki yedişer maçının altısında ilk yarıda gol vardı.",
+  "bo": "Rize evinde üç maçta hiç gol atamadı. Gençlerbirliği ilk yarım saati kapanarak geçirirse devre golsüz bitebilir.",
   "hb": [],
   "ky": [],
   "yazan": "Claude"
  },
  "t17-corum-fk-konyaspor": {
-  "ana": "KA9.5",
-  "yed": "DA1.5",
-  "sur": "2&A3.5",
-  "ne": "Konyaspor bu sezon yedi deplasmanın yedisinde de en fazla 4 korner kullandı. Dışarıda 5 gol atabilen, hücumda az kalan bir takım. Çorum evinde 5,9 korner kullanıp yalnız 3 veriyor. İki taraf birlikte 10 korneri zor bulur.",
-  "bo": "Çorum geri düşünce dağılıyor; Konya önde rahat oynarsa korner sayısı artabilir.",
+  "ana": "KA10.5",
+  "yed": "A3.5",
+  "sur": "KA7.5",
+  "ne": "Konyaspor yedi deplasmanın yedisinde de en fazla 4 korner kullandı. Hücumda az adamla kalıyor, topu kanatta tutup orta kovalamıyor. Çorum evinde 5,9 korner kullanıp yalnız 3 veriyor. Bu 14 maçın 13'ü 10 korneri geçmedi.",
+  "bo": "Çorum geri düşünce dağılıyor. Konya önde rahat oynarsa korner sayısı artabilir.",
   "hb": [],
   "ky": [],
   "yazan": "Claude"
  },
  "t17-fenerbahce-amedspor": {
-  "ana": "1&U2.5",
-  "yed": "IYEU",
+  "ana": "EU1.5",
+  "yed": "U2.5",
   "sur": "U4.5",
-  "ne": "Fenerbahçe'nin evindeki yedi maçın yedisi de en az üç golle bitti, beşini kazandı. Amedspor da kapanan bir takım değil: 38 gol attı, Orban 16'da. İki tarafın oyunu da maçı açar, açık maçta Fenerbahçe'nin eli daha güçlü.",
+  "ne": "Fenerbahçe evinde yedi maçta 23 gol attı, beşinde en az üç tane buldu. Amedspor da kapanan bir takım değil; öne çıktıkça arkasını Fenerbahçe'ye bırakıyor. İki gol için maçın kopması gerekmiyor.",
   "bo": "Fenerbahçe evinde iki kez 2-1 kaybetti. Amedspor öne geçerse kontrada çok tehlikeli.",
   "hb": [],
   "ky": [],
   "yazan": "Claude"
  },
  "t17-kocaelispor-kasimpasa": {
-  "ana": "KDA3.5",
-  "yed": "C2",
-  "sur": "IMXX",
-  "ne": "Kasımpaşa deplasmanda sekiz maçın altısında 3 korneri geçemedi. Az topla oynayıp geçişle gol arıyorlar ve bu onlara yetiyor, dışarıda 16 puan aldılar. Yani korner için risk almaları gerekmiyor.",
-  "bo": "Kocaelispor öne geçerse Kasımpaşa açılmak zorunda kalır.",
+  "ana": "A3.5",
+  "yed": "KA10.5",
+  "sur": "I2A",
+  "ne": "Kocaelispor'un evindeki yedi maçın altısı üç golü geçmedi. Kasımpaşa dışarıda topu bırakıp geçişle oynuyor, bu düzenle 16 puan topladı. İki tarafın da maçı erken açması için sebep yok.",
+  "bo": "Kocaelispor erken öne geçerse Kasımpaşa beklemeyi bırakır, o zaman arkası da açılır.",
   "hb": [],
   "ky": [],
   "yazan": "Claude"
  },
  "t17-alanyaspor-basaksehir": {
-  "ana": "EA1.5",
-  "yed": "KU8.5",
-  "sur": "2&A3.5",
-  "ne": "Alanyaspor yedi iç saha maçında 6 gol attı, yalnız birinde iki gol bulabildi. 11 şut ortalamasıyla ligin az üreten takımlarından. İlk golü attığı yedi maçın beşinde sıradaki golü yedi, ikinciye gidemiyor.",
+  "ana": "A3.5",
+  "yed": "EA1.5",
+  "sur": "2&U1.5",
+  "ne": "Alanyaspor yedi iç saha maçında 6 gol attı, yalnız birinde iki gol bulabildi. İlk golü attığında da ikinciye gidemiyor. Dört gol için Başakşehir'in tek başına üç atması gerekir. Alanya'nın evindeki yedi maçın altısı üç golü geçmedi.",
   "bo": "Başakşehir'in deplasman savunması. Dışarıda 13 gol yediler, beşi tek maçta.",
   "hb": [],
   "ky": [],
   "yazan": "Claude"
  },
  "t17-erzurumspor-trabzonspor": {
-  "ana": "EA1.5",
-  "yed": "DYK",
+  "ana": "IYU0.5",
+  "yed": "EA1.5",
   "sur": "DU2.5",
-  "ne": "Erzurumspor evinde sekiz maçın altısında en fazla bir gol attı ve 16 maçta 13 golde. İlk golü yediği dokuz maçın yalnız ikisinde karşılık verebildi. Trabzon'un golcüsü Salah 11 golde.",
-  "bo": "Trabzonspor deplasmanda evindeki kadar sağlam değil: içeride 2, dışarıda 10 gol yedi.",
+  "ne": "Trabzonspor'un sekiz deplasmanının yedisinde ilk yarıda gol çıktı. Erzurumspor'un evindeki sekiz maçın altısı da öyle. Trabzon'un golcüsü Salah 11 golde, Erzurum da geri düşünce maçı kapatamıyor.",
+  "bo": "Devre arasından dönüş maçları ağır başlayabilir. Erzurum ilk yarıda hiç çıkmazsa devre 0-0 biter.",
   "hb": [],
   "ky": [],
   "yazan": "Claude"
  },
  "t17-goztepe-besiktas": {
-  "ana": "DYK",
-  "yed": "U2.5",
-  "sur": "DU2.5",
-  "ne": "Beşiktaş yedi deplasmanın beşinde en az bir yarıyı kazandı. Göztepe de evindeki yedi maçın beşinde bir yarıyı rakibine kaptırdı. Beşiktaş 40 golünün 13'ünü son çeyrekte attı, ilk yarı kilitli geçse bile ikinci bir şansı var.",
-  "bo": "Göztepe evinde kontrayla vurup iki yarıyı da başa baş götürebilir. Beşiktaş dışarıda üç kez yenildi.",
+  "ana": "IYU0.5",
+  "yed": "DYK",
+  "sur": "2&U2.5",
+  "ne": "Göztepe evinde beklemiyor, kontraya çıkarken savunması da açılıyor. Evindeki yedi maçın beşinde ilk yarıda gol vardı, Beşiktaş'ın yedi deplasmanının beşinde de öyle. Golün hangi taraftan geleceğini bilmem gerekmiyor.",
+  "bo": "Beşiktaş 40 golünün 13'ünü son çeyrekte attı. Golün devreden sonraya kalması bu yüzden mümkün.",
   "hb": [],
   "ky": [],
   "yazan": "Claude"
  },
  "t17-eyupspor-samsunspor": {
-  "ana": "EA1.5",
-  "yed": "DYK",
-  "sur": "IM22",
-  "ne": "Eyüpspor 16 maçta 4 gol attı, sekiz iç saha maçının yalnız birinde iki gol bulabildi. 13 maçta devreye geride girdi ve hepsini kaybetti.",
-  "bo": "Devre arası. Ara transferde kadro değişebilir. Samsunspor da 37 gol yemiş bir savunma.",
+  "ana": "DU0.5",
+  "yed": "EA1.5",
+  "sur": "2&U1.5",
+  "ne": "Eyüpspor evindeki sekiz maçın sekizinde de gol yedi, toplam 20. On üç maçta devreye geride girdi ve hepsini kaybetti. Samsunspor'un kazanmasını şart koşmuyorum, bir gol atması yetiyor.",
+  "bo": "Devre arası. Ara transferde savunma değişebilir. Samsunspor da sekiz deplasmanın ikisinde gol atamadı.",
   "hb": [],
   "ky": [],
   "yazan": "Claude"
  },
  "e18-hull-leeds": {
-  "ana": "IYEY",
-  "yed": "KA10.5",
-  "sur": "IMX2",
-  "ne": "Golcü McBurnie üç dört hafta yok, önde top tutacak adam eksik. Hull topu rakibe bırakıp beşli savunmayla bekleyen bir takım, ilk yarıda risk alması için sebep yok. Evindeki sekiz maçın dördünde ilk yarıda gol atamadı, Leeds de sekiz deplasmanın beşinde ilk yarıyı gol yemeden geçti.",
-  "bo": "Leeds beklerini öne çıkarırsa arkası boş kalır. Hull o boşluğa erken pas atarsa ilk yarıda gol bulabilir.",
+  "ana": "A3.5",
+  "yed": "EA1.5",
+  "sur": "2&A3.5",
+  "ne": "McBurnie üç dört hafta yok, Hull'ın önde top tutacak adamı eksik. Topu Leeds'e bırakıp beşli savunmayla bekleyecekler. Leeds de kapalı savunmayı açmakta zorlanıyor: dokuz deplasmanda 7 gol, dördü tek maçta. Leeds'in dışarıdaki dokuz maçının sekizi üç golü geçmedi.",
+  "bo": "Leeds beklerini öne çıkarırsa arkası boş kalır. Hull o boşluktan erken gol bulursa maç açılır.",
   "hb": [
    "Hull'da McBurnie uyluk sakatlığı nedeniyle üç dört hafta yok",
    "Farke, Hull hazırlıklarına 27 Aralık’ta başlayacaklarını ve 28 Aralık’ta Hull’a gideceklerini söyledi.",
@@ -362,11 +365,11 @@
   "yazan": "Claude"
  },
  "e18-tottenham-brighton": {
-  "ana": "IYA1.5",
-  "yed": "KA10.5",
-  "sur": "2&A3.5",
-  "ne": "Brighton önde baskıya çıktığında Tottenham'ın ilk pası nereye oynadığına bakarım. Bergvall ya da Kulusevski top almaya geriye gelirse baskıdan çıkmak kolaylaşır ama santrforun yanına koşacak oyuncu azalır. Tottenham'ın evindeki sekiz maçın tamamında, Brighton'ın sekiz deplasmanının altısında devreye en fazla bir golle girildi. İlk yarıda 1,5 altı seçiyorum.",
-  "bo": "Brighton baskıda topu kapıp erken gol bulursa Tottenham beklerini öne göndermek zorunda kalabilir. O zaman Minteh'in önüne bırakılacak bir top bile ikinci gole yeter.",
+  "ana": "KA11.5",
+  "yed": "DU0.5",
+  "sur": "2&U1.5",
+  "ne": "Brighton önde basınca Tottenham'ın ilk pası kısa kalır, oyun kanat çizgisine geç ulaşır. Bergvall ya da Kulusevski top almaya geri geldikçe ileride orta kovalayacak adam da azalır. Brighton'ın sekiz deplasmanının yedisi 11 korneri geçmedi.",
+  "bo": "Tottenham evinde bir maçta tek başına 19 korner kullandı. Brighton öne geçip kapanırsa benzer bir baskı gelebilir.",
   "hb": [
    "De Zerbi, Williams-Barnett'ı kanatta düşündüğünü, merkezde Bergvall veya Kulusevski'yi kullanabileceğini söyledi.",
    "Brighton'da Dunk'ın Tottenham maçını kaçırması bekleniyor.",
@@ -390,14 +393,14 @@
     "https://balonario.com/en/referees/premier-league/"
    ]
   ],
-  "yazan": "Codex"
+  "yazan": "Claude"
  },
  "e18-everton-manchester-city": {
-  "ana": "K2",
-  "yed": "CU3.5",
-  "sur": "2&KG",
-  "ne": "Garner dönerse Everton'ın ilk pasla City baskısını aşıp kanada çıkma şansı artar. Ama City bekleri geri dönmeden ortayı yapmakla topu çizgide tutup üst üste korner kazanmak ayrı işler. City yedi deplasmanın beşinde rakibinden çok korner kullandı, Everton evinde bunu yedi maçın üçünde yapabildi.",
-  "bo": "City öne geçip kanatları Everton'a bırakırsa Grealish'in bekiyle kuracağı ikili oyunlar peş peşe bloklanan ortalar getirebilir.",
+  "ana": "EA1.5",
+  "yed": "DYK",
+  "sur": "2&U2.5",
+  "ne": "Everton'ın City baskısından çıkışı Garner'ın ilk pasına bağlı. O pas gelmezse top Grealish'e sırtı dönükken gelir ve City onu iki kişiyle kapatır. City sekiz deplasmanın beşinde en fazla bir gol yedi. Everton'dan iki gol beklemiyorum.",
+  "bo": "Everton, Sunderland maçından önce evindeki yedi maçın dördünde en az iki gol atmıştı. City öne geçip geri yaslanırsa Grealish'in kanadı açılır.",
   "hb": [
    "Garner'ın cezası Sunderland maçıyla bitiyor, City karşısında oynayabilir.",
    "City'de Kovačić'in yeni yıldan önce dönmesi beklenmiyor.",
@@ -421,12 +424,12 @@
     "https://balonario.com/en/referees/premier-league/"
    ]
   ],
-  "yazan": "Codex, Claude"
+  "yazan": "Claude"
  },
  "e18-coventry-brentford": {
   "ana": "DYK",
-  "yed": "KA10.5",
-  "sur": "2&KG",
+  "yed": "CA4.5",
+  "sur": "2&U1.5",
   "ne": "Van Ewijk ileri çıktığında arkasına Anthony kaçarsa Coventry'nin sağ stoperi çizgiye açılmak zorunda kalır. O zaman Thiago'yu karşılamak için ceza sahasında bir savunmacı eksilir. Coventry ilk yarılarda 15 gol yedi, Brentford 14 attı. Brentford'un en az bir yarıyı kazanması bana yeter.",
   "bo": "Hamer baskıyı tek pasla kırıp Rudoni'yi yüzü kaleye dönük bulursa bu kez Anthony kendi bekine yardıma koşar.",
   "hb": [
@@ -455,13 +458,13 @@
  },
  "e18-crystal-palace-bournemouth": {
   "ana": "DYK",
-  "yed": "K2",
-  "sur": "2&U2.5",
+  "yed": "CA4.5",
+  "sur": "2&U1.5",
   "ne": "Palace'ın sağında Mingueza öne çıktığında Tavernier'in koşusunu kim takip edecek? Stoper çıkarsa Evanilson araya kaçabilir, çıkmazsa Tavernier ceza sahasına kadar top sürer. Bournemouth dışarıdaki 7 maçın 5'inde bir devreyi kazandı, Palace evinde aynı sıklıkta en az bir devreyi kaybetti. Ben de Bournemouth'un bir yarıyı kazanmasını bekliyorum.",
   "bo": "Pino topu saklayıp Palace'ı yerleştirirse Bournemouth'un kanatları kendi yarı sahasından çıkmakta zorlanır.",
   "hb": [
    "Mateta, Arsenal maçında yok. Bournemouth'a yetişip yetişmeyeceği henüz belli değil.",
-   "Kitchen'ın ligdeki kart ortalaması tek maçtan geliyor."
+   "Kitchen kartı az çıkaran bir hakem, son on maçında ortalaması 3,3 sarı."
   ],
   "ky": [
    [
@@ -484,11 +487,11 @@
   "yazan": "Codex"
  },
  "e18-fulham-arsenal": {
-  "ana": "IYEY",
-  "yed": "KA10.5",
-  "sur": "D2Y",
-  "ne": "Fulham'ın soldan Muniz'e orta yapması kadar, seken topu Iwobi'nin nerede alacağı da önemli. Rice o bölgeyi kapatırsa Fulham hücumu yeniden kurmak için geriye dönmek zorunda. Arsenal deplasmanda 8 maçın 6'sında devreye gol yemeden girdi. Fulham'ın ilk yarıda gol bulamaması tarafındayım.",
-  "bo": "Castagne arka direkte boş kalırsa Muniz'e giden ortanın kaleyi bulması bile gerekmez. Tek bir kafa indirmesi yeter.",
+  "ana": "EA1.5",
+  "yed": "KA11.5",
+  "sur": "EA0.5",
+  "ne": "Fulham'ın soldan Muniz'e orta yapması kadar seken topu Iwobi'nin nerede alacağı da önemli. Rice o bölgeyi kapatırsa Fulham hücumu yeniden kurmak için geri dönmek zorunda. Fulham evindeki son altı maçta bir golü geçemedi, Brighton'a karşı da hiç atamadı.",
+  "bo": "Castagne arka direkte boş kalırsa Muniz'e giden ortanın kaleyi bulması gerekmez. Bir kafa indirmesi ikinci golü getirebilir.",
   "hb": [
    "Robinson ve Shea Charles, Brighton karşısında cezalı. Arsenal maçı için kadro henüz netleşmedi."
   ],
@@ -510,14 +513,14 @@
     "https://balonario.com/en/referees/premier-league/"
    ]
   ],
-  "yazan": "Codex"
+  "yazan": "Claude"
  },
  "e18-manchester-united-sunderland": {
-  "ana": "CU3.5",
-  "yed": "EU1.5",
+  "ana": "DA1.5",
+  "yed": "CU3.5",
   "sur": "1&A3.5",
-  "ne": "Mainoo öne çıktığında Sunderland'in ilk pası Angulo'ya ulaşırsa United orta sahası kendi kalesine doğru koşarak müdahale etmek zorunda kalır. Ters tarafta Rashford'ın savunma arkasına koşuları aynı riski Sunderland'e yükler. United'ın evindeki 7 maçın 5'inde en az 4 kart çıktı, Attwell'le de 3,5 üstünü seçiyorum.",
-  "bo": "Sunderland geriye çekilip United'ı ortalara razı ederse orta sahadaki fauller azalır. Erken bir ev sahibi golü de tempoyu düşürebilir.",
+  "ne": "Sunderland dışarıda topu ileride tutamıyor, savunmadan çıkan pas hemen geri geliyor. Everton maçından önce sekiz deplasmanda 8 gol attı, üçü tek maçta. Birden fazla gol bulduğu tek deplasman da oydu.",
+  "bo": "United evinde yedi maçta 16 gol yedi. Mainoo öne çıkınca arkası boş kalırsa Angulo o koridoru kullanabilir.",
   "hb": [
    "Le Bris, Brobbey'nin iyileşme sürecinde yeniden sorun yaşadığını açıkladı."
   ],
@@ -539,14 +542,14 @@
     "https://balonario.com/en/referees/premier-league/"
    ]
   ],
-  "yazan": "Codex"
+  "yazan": "Claude"
  },
  "e18-newcastle-nottingham-forest": {
-  "ana": "KA10.5",
-  "yed": "CU3.5",
-  "sur": "CU5.5",
-  "ne": "Murphy çizgide kalırsa Forest, Netz'in yanına bir stoper kaydırıp Newcastle'ı geriye oynamaya zorlayabilir. Forest'ın çıkışta Delap'a uzun oynaması da iki takımın art arda korner kullanacağı süreyi kısaltır. Newcastle'ın evindeki 8 maçın 6'sı, Forest'ın dışarıdaki 8 maçın 7'si 10 korneri aşmadı. Tercihim 10,5 altı.",
-  "bo": "Forest erken öne geçip ceza sahasına gömülürse Barnes ve Murphy dönüşümlü olarak savunmanın üstüne gider. Bloklanan ortalar tek başına çizgiyi aşırabilir.",
+  "ana": "CU3.5",
+  "yed": "KA11.5",
+  "sur": "I2A",
+  "ne": "Netz, Murphy'ye karşı bire bir kalacak, Forest da öne çıkan stoperin arkasını faulle kapatmak zorunda. Newcastle'ın evinde City maçına kadar oynanan sekiz maçın hepsinde en az beş kart çıktı. Forest'ın sekiz deplasmanının yedisinde de dört kart görüldü.",
+  "bo": "City karşısında bu seri bozuldu, maç tek kartla bitti. Erken bir Newcastle golü de tempoyu düşürebilir.",
   "hb": [
    "Glasner, Wood'un dönüşü için ocak başındaki Fulham maçını işaret etti.",
    "Jaissle, Manchester City maçı öncesinde Burn'ün durumunun belirsiz olduğunu söyledi."
@@ -569,14 +572,14 @@
     "https://balonario.com/en/referees/premier-league/"
    ]
   ],
-  "yazan": "Codex"
+  "yazan": "Claude"
  },
  "e18-aston-villa-liverpool": {
-  "ana": "IYA1.5",
-  "yed": "KU9.5",
-  "sur": "CU5.5",
-  "ne": "Kamara, Isak'ın ayağına gelen pası takip edip stoperleri yerinde tutabilirse Gakpo'nun içeriye koşacağı boşluk daralır. Villa'nın evindeki 8 maçın 6'sında, Liverpool'un deplasmandaki 7 maçının 5'inde devrede en fazla bir gol vardı. İlk yarı 1,5 altı için yurt dışındaki 1,73 de başa baş sınırım olan 1,71'in üzerinde.",
-  "bo": "Villa'nın iki beki aynı anda çıkarken top kaybı gelirse Liverpool ilk pasla kanadı boş bulur. Erken gol Villa'yı daha da öne iter.",
+  "ana": "CU3.5",
+  "yed": "IYU0.5",
+  "sur": "D2Y",
+  "ne": "Kamara, Isak'ın ayağına gelen pası arkadan takip edecek. Villa'nın bekleri çıkarken kaybedilen topta Gakpo'nun koşusunu durdurmanın yolu da çoğu zaman faul. Leeds maçından önce Villa'nın evindeki sekiz maçın sekizinde en az dört kart çıktı, Liverpool'un yedi deplasmanının beşinde de öyle.",
+  "bo": "Hakem Madley sert bir isim değil, maç başına 4 kart civarında. Erken gelen gol maçı sakinleştirebilir.",
   "hb": [
    "Emery, Lindelöf'ün Leeds maçından sonra takıma katılabileceğini söyledi.",
    "Liverpool'da Van Dijk'ın diz sorunu nedeniyle Hull maçında oynayacağı belirsiz."
@@ -599,14 +602,14 @@
     "https://balonario.com/en/referees/premier-league/"
    ]
   ],
-  "yazan": "Codex"
+  "yazan": "Claude"
  },
  "e18-ipswich-chelsea": {
-  "ana": "KEA4.5",
-  "yed": "IYDU",
-  "sur": "2&KG",
-  "ne": "Ipswich'in solda Davis'i çizgiye gönderebilmesi için önce Estêvão'yu geriye itmesi lazım. Davis çıkamazsa Enciso topu içeride alıp Flemming'e daha doğrudan oynamak zorunda kalır. Ipswich evinde maç başına 2,9 korner kullanıyor ve 7 maçın 6'sında 5'e ulaşamadı. Ev sahibi 4,5 korner altını seçiyorum.",
-  "bo": "Chelsea öne geçip kanatları bırakırsa Davis rahatça bindirir. Flemming'i arayan ortalar savunmadan sekmeye başladığında bu çizgi düşük kalır.",
+  "ana": "DYK",
+  "yed": "EA1.5",
+  "sur": "2&U2.5",
+  "ne": "Ipswich'in solda Davis'i çizgiye gönderebilmesi için önce Estêvão'yu geriye itmesi lazım. Davis çıkamazsa Enciso topu içeride alır, Ipswich de Flemming'e uzun oynamaya mahkûm kalır. Maçı kazanmasını şart koşmuyorum, Chelsea'nin bir devreyi önde kapatması yetiyor.",
+  "bo": "Chelsea yedi deplasmanın yalnız üçünde bir devreyi kazandı. Ipswich de Brentford'a karşı evinde gol yemedi.",
   "hb": [
    "Ipswich, Brentford maçı öncesinde Gary O'Neil ile yollarını ayırdı.",
    "Colwill'in tek maçlık cezası Coventry karşılaşmasını kapsıyor."
@@ -629,6 +632,6 @@
     "https://balonario.com/en/referees/premier-league/"
    ]
   ],
-  "yazan": "Codex"
+  "yazan": "Claude"
  }
 }
