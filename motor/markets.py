@@ -28,6 +28,8 @@ for c,m in(('1',R==0),('2',R==2),('1X',R<2),('X2',R>0)):
     add(f'{c}&U1.5','kmb',f'{q} ve 1,5 üst',m&(T>1.5));add(f'{c}&U2.5','kmb',f'{q} ve 2,5 üst',m&(T>2.5));add(f'{c}&A3.5','kmb',f'{q} ve 3,5 alt',m&(T<3.5));add(f'{c}&KG','kmb',f'{q} ve karşılıklı gol',m&KG)
 add('G23','aralik','Toplam gol 2-3',(T>1)&(T<4));add('E2Y','iki','{E} iki yarıda da gol atar',(h1>0)&(h2>0));add('D2Y','iki','{D} iki yarıda da gol atar',(a1>0)&(a2>0))
 add('G2Y','iki','İki yarıda da gol olur',(T1>0)&(T2>0))
+for c,t,i in(('E','{E}',0),('D','{D}',2)):add(c+'YK','yk',t+' en az bir yarıyı kazanır',(R1==i)|(R2==i))
+add('I2A','i2a','İki yarıda da 1,5 gol altı',(T1<2)&(T2<2))
 GK=list(GM);MASK=np.array([GM[k][2] for k in GK]).T.astype(np.float32)
 SH=(.4405,.4365);MH=np.array([1.146,1.081,.975,.964,.987]);MA=np.array([1.033,.976,.952,1.062,1.106])
 lg=gammaln(np.arange(K)+1);po=lambda l:np.exp(-l[...,None]+np.log(l[...,None])*np.arange(K)-lg)
@@ -54,7 +56,7 @@ def addc(p,g,nm,ls,le,ld):
     for l in le:CM[f'{p}EU{l}']=(g+'t',f'{{E}} {f(l)} {nm} üstü',x>l);CM[f'{p}EA{l}']=(g+'t',f'{{E}} {f(l)} {nm} altı',x<l)
     for l in ld:CM[f'{p}DU{l}']=(g+'t',f'{{D}} {f(l)} {nm} üstü',y>l);CM[f'{p}DA{l}']=(g+'t',f'{{D}} {f(l)} {nm} altı',y<l)
     CM[p+'1']=(g+'c',f'En çok {nm}: {{E}}',x>y);CM[p+'2']=(g+'c',f'En çok {nm}: {{D}}',x<y)
-addc('K','korner','korner',(7.5,8.5,9.5,10.5,11.5),(3.5,4.5,5.5,6.5),(2.5,3.5,4.5,5.5));addc('C','kart','kart',(2.5,3.5,4.5,5.5),(.5,1.5,2.5),(.5,1.5,2.5))
+addc('K','korner','korner',(7.5,8.5,9.5,10.5,11.5),(3.5,4.5,5.5,6.5),(2.5,3.5,4.5,5.5,6.5));addc('C','kart','kart',(2.5,3.5,4.5,5.5),(.5,1.5,2.5),(.5,1.5,2.5))
 CK=[k for k in CM if k[0]=='K'];YK=[k for k in CM if k[0]=='C'];MK=np.array([CM[k][2] for k in CK]).T.astype(np.float32);MY=np.array([CM[k][2] for k in YK]).T.astype(np.float32)
 def nb(m,phi):
     if phi<=1.001:
