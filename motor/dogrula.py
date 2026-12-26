@@ -2,6 +2,9 @@
 import json,sys,re,pathlib
 from pick import ALL,OKM,SAT,GR
 import yurtdisi
+def donuk(k):
+    """Kural 26 Aralik 2026'da degismeden once kilitlenen maclar oldugu gibi kalir"""
+    return 'k' not in k and k['t']<='2026-12-27T17:00'
 def hata(i,n,eski=False):
     """eski: kural degismeden once kilitlenmis mac, iddaa satis kurali aranmaz"""
     h=[];t=dict(zip(ALL,OKM));sat=dict(zip(ALL,SAT))
@@ -21,7 +24,7 @@ if __name__=='__main__':
     KOK=pathlib.Path(__file__).resolve().parent.parent;K=KOK/'yorum';rd=lambda p:json.load(open(p,encoding='utf8')) if p.exists() else {}
     y=rd(K/'yorumlar.json');m={x['id']:x for x in rd(K/'maclar.json')};o=rd(K/'oranlar.json');kl=rd(KOK/'site/kilit.json');n=0
     for i,v in y.items():
-        eski=i in kl and 'k' not in kl[i];e=hata(i,v,eski)
+        eski=i in kl and donuk(kl[i]);e=hata(i,v,eski)
         for q in e:print(i,'->',q);n+=1
         if i in m and not e and not eski:
             tk=dict(zip('ED',m[i].get('takim_korneri_cizgisi',[None,None])))

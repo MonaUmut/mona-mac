@@ -58,7 +58,7 @@ kilit=oku(SITE/'kilit.json',{});M=[];bilgi=[]
 for i,x in X.iterrows():
     h,a=nm(x.HomeTeam),nm(x.AwayTeam);H,G_=FC[x.L][x.rh],FC[x.L][x.ra];tm=x.time if isinstance(x.time,str) else '20:00'
     dt=pd.Timestamp(f'{x.MatchDate.date()} {tm}',tz='Europe/Paris').tz_convert('Europe/Istanbul').tz_localize(None);kala=(dt-pd.Timedelta(hours=3)-pd.Timestamp(simdi)).total_seconds()/3600
-    n=yorum.get(x.id);don=x.id in kilit and (kala<=0 or 'k' not in kilit[x.id]);ht=dogrula.hata(x.id,n,don) if n else ['yok'];n=None if ht else n
+    n=yorum.get(x.id);don=x.id in kilit and (kala<=0 or dogrula.donuk(kilit[x.id]));ht=dogrula.hata(x.id,n,don) if n else ['yok'];n=None if ht else n
     if n and not don and not(all(.1<=P[i,A.index(n[c])]<=.9 for c in('ana','yed','sur')) and SM[i,A.index(n['ana'])]):n=None
     if don:ana,yed,sur=[kilit[x.id][c] for c in('ana','yed','sur')]
     elif n:ana,yed,sur=n['ana'],n['yed'],n['sur']
