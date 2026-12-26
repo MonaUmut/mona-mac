@@ -13,7 +13,7 @@
  ],
  "e17-ipswich-brentford": [
   "John Brooks",
-  5.0
+  5
  ],
  "e17-tottenham-bournemouth": [
   "Sam Barrott",
@@ -25,7 +25,7 @@
  ],
  "e17-newcastle-manchester-city": [
   "Stuart Attwell",
-  5.0
+  5
  ],
  "e17-coventry-chelsea": [
   "Farai Hallam",
@@ -41,7 +41,7 @@
  ],
  "e18-hull-leeds": [
   "Tom Bramall",
-  4.0
+  4
  ],
  "e18-tottenham-brighton": [
   "Jarred Gillett",
@@ -50,5 +50,33 @@
  "e18-everton-manchester-city": [
   "Chris Kavanagh",
   4.73
+ ],
+ "e18-coventry-brentford": [
+  "Josh Smith",
+  5
+ ],
+ "e18-crystal-palace-bournemouth": [
+  "Andrew Kitchen",
+  2
+ ],
+ "e18-fulham-arsenal": [
+  "Craig Pawson",
+  3.75
+ ],
+ "e18-manchester-united-sunderland": [
+  "Stuart Attwell",
+  6
+ ],
+ "e18-newcastle-nottingham-forest": [
+  "Simon Hooper",
+  5.83
+ ],
+ "e18-aston-villa-liverpool": [
+  "Andy Madley",
+  4.1
+ ],
+ "e18-ipswich-chelsea": [
+  "Darren England",
+  3.89
  ]
 }
