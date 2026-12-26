@@ -112,31 +112,53 @@
 "z": "2026-12-26T13:28Z"
 },
 "e17-manchester-united-nottingham-forest": {
+"k": 2,
 "m": "Manchester United - Nottingham Forest",
-"ad": "Nottingham Forest 4,5 korner altı",
+"ad": "En çok kart: Nottingham Forest",
 "t": "2026-12-27T19:30",
-"ana": "KDA4.5",
-"yed": "CDU1.5",
-"sur": "Y2KG",
+"ana": "C2",
+"yed": "KDA4.5",
+"sur": "Y22",
 "p": [
-0.589,
-0.755,
-0.294
+0.561,
+0.58,
+0.306
 ],
-"z": "2026-12-26T13:28Z"
+"o": [
+null,
+1.6,
+3.34
+],
+"i": [
+1.46,
+1.45,
+3.11
+],
+"z": "2026-12-26T13:32Z"
 },
 "e17-crystal-palace-arsenal": {
+"k": 2,
 "m": "Crystal Palace - Arsenal",
-"ad": "Arsenal kaybetmez, 1,5 gol üstü",
+"ad": "Arsenal 5,5 korner üstü",
 "t": "2026-12-27T22:00",
-"ana": "X2&U1.5",
-"yed": "K2",
-"sur": "DU2.5",
+"ana": "KDU5.5",
+"yed": "DU1.5",
+"sur": "2&KG",
 "p": [
-0.706,
-0.704,
-0.345
+0.566,
+0.62,
+0.265
 ],
-"z": "2026-12-26T13:28Z"
+"o": [
+1.68,
+null,
+null
+],
+"i": [
+1.52,
+1.37,
+3.11
+],
+"z": "2026-12-26T13:32Z"
 }
 }
