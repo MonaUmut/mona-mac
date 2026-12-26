@@ -48,7 +48,7 @@ def hesapla(simdi,hakem,yd={}):
             if nm=='oran' and k[0]=='g':continue
             u=m&np.isfinite(y)&(F.pH.notna().values if nm=='oran' else True)
             Q[nm,k]=np.mean([G(loss='poisson',learning_rate=.035,max_iter=350,max_leaf_nodes=15,min_samples_leaf=400,l2_regularization=20,random_state=s).fit(F.loc[u,C],y[u]).predict(FX[C]) for s in(0,1)],0)
-    X['hk']=[(hakem.get(i) or [''])[0] for i in X.id];rf=np.array([(np.clip(hakem[i][1],2,7)/4)**.5 if i in hakem else 1. for i in X.id])
+    X['hk']=[(hakem.get(i) or [''])[0] for i in X.id];rf=np.array([(np.clip(hakem[i][1],3.2,5)/4)**.5 if i in hakem else 1. for i in X.id])
     for nm in('oran','oransiz'):
         for k in('yh','ya'):Q[nm,k]=Q[nm,k]*rf
     ds=KAL['dagilim'];R={};ng,nk=len(GK),len(GK)+len(CK)
@@ -84,10 +84,17 @@ def hesapla(simdi,hakem,yd={}):
     if not np.isfinite(p).all() or p.min()<0 or p.max()>1:raise SystemExit('Olasilik hatasi, yayin durduruldu')
     BR=np.array([KAL['taban'][t] for t in L]);return X,p,BR,med
 from ortak import kimlik,nm as nm_
-def sec(P2,p,BR,X,OD,lo=.58,hi=.72):
-    """Ana, yedek, surpriz. Olcu: lig ortalamasindan ayrisma + yurt disi oranina gore deger. Yalniz iddaa'da satilanlar."""
-    lift=lgt(p)-lgt(BR);S=np.array([satis(*c) for c in zip(X.ce,X.cd)]);dg=np.where(np.isfinite(OD),P2*OD,YD.PAY)
-    puan=lift+5*np.clip(dg-YD.PAY,-.08,.08);q=np.where(OKM&S&HEP&(p>=lo)&(p<=hi),puan,-9);m=q.argmax(1);f=fam[m]
-    q2=np.where(fam[None,:]==f[:,None],-9,q);y=q2.argmax(1)
-    q3=np.where(OKM&S&(p>=.17)&(p<=.38)&np.isin(fam,['İY/MS','kombine','handikap','takım golü','yarı'])&(fam[None,:]!=f[:,None]),puan,-9)
+def guven(p,BR,X):
+    """Korner ve kartta motor kendine fazla guveniyordu (%65 deyip %60 tutturuyordu): lig ortalamasina dogru cek. Yurt disi orani olan macta yarisi kadar."""
+    p=p.copy()
+    for f,k in KAL['guven'].items():
+        j=np.where(fam==f)[0];kk=np.where(X.yd.values>0,(1+k)/2,k)[:,None];p[:,j]=sig(lgt(BR[:,j])+kk*(lgt(p[:,j])-lgt(BR[:,j])))
+    return p
+UST=.78
+def sec(p,BR,X):
+    """Ana ve yedek: en cok tutmasi beklenen, ama her macta tutan seyler degil bu maca ozgu olan. Yalniz iddaa'da satilanlar."""
+    lift=lgt(p)-lgt(BR);S=np.array([satis(*c) for c in zip(X.ce,X.cd)]);puan=3*lgt(p)+np.minimum(lift,1);v=OKM&S&HEP&(p<=UST)
+    q=np.where(v&(lift>=.15)&(p>=.55),puan,-9);bos=q.max(1)==-9;q[bos]=np.where(v[bos],lgt(p[bos]),-9);m=q.argmax(1);f=fam[m]
+    q2=np.where(v&(lift>=.1)&(fam[None,:]!=f[:,None]),puan,-9);y=q2.argmax(1)
+    q3=np.where(OKM&S&(p>=.28)&(p<=.42)&np.isin(fam,['İY/MS','kombine','handikap','takım golü','yarı'])&(fam[None,:]!=f[:,None]),lift,-9)
     return m,y,q3.argmax(1),lift,puan,S
