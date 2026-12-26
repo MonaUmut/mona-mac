@@ -3,10 +3,11 @@ on:
   schedule:
     - cron: '17 3 * * *'   # 06.17 Turkiye
     - cron: '17 9 * * *'   # 12.17 Turkiye
+    - cron: '43 20 * * *'  # 23.43 Turkiye. GitHub turlari saatlerce geciktirebildigi icin gunde uc deneme var
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['yorum/yorumlar.json','yorum/hakemler.json','motor/**','site/index.html','.github/workflows/gunluk.yml']
+    paths: ['yorum/yorumlar.json','yorum/hakemler.json','yorum/oranlar.json','motor/**','site/index.html','.github/workflows/gunluk.yml']
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: gunluk, cancel-in-progress: false}
 jobs:
@@ -16,6 +17,7 @@ jobs:
     environment: {name: github-pages, url: '${{ steps.yayin.outputs.page_url }}'}
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}  # sirada bekleyen tur en guncel dosyalarla baslasin
       - uses: actions/setup-python@v5
         with: {python-version: '3.13', cache: pip}
       - uses: actions/cache@v4
@@ -28,7 +30,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site yorum/maclar.json
           git diff --cached --quiet || git commit -m "Gunluk guncelleme"
-          git pull --rebase origin main && git push
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true; sleep 5
+          done
+          exit 1
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
       - run: sleep 15
