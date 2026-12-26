@@ -8537,8 +8537,8 @@
   "id": "e18-coventry-brentford",
   "mac": "Coventry - Brentford",
   "saat_tr": "2026-12-30 22:30",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Josh Smith",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    4.5,
@@ -8554,8 +8554,8 @@
     5.3
    ],
    "kart": [
-    1.7,
-    1.8
+    2.0,
+    2.0
    ]
   },
   "motor_onerisi": {
@@ -8583,16 +8583,6 @@
     "yurt_disi": null,
     "iddaa_normali": 1.37,
     "ev_ve_deplasman_tekrari": "4/8 ev, 4/7 deplasman"
-   },
-   {
-    "kod": "CA4.5",
-    "ad": "4,5 kart altı",
-    "olasilik": 0.68,
-    "lig_ortalamasi": 0.59,
-    "basabas": 1.47,
-    "yurt_disi": null,
-    "iddaa_normali": 1.21,
-    "ev_ve_deplasman_tekrari": "7/8 ev, 4/7 deplasman"
    },
    {
     "kod": "IYEY",
@@ -8623,6 +8613,16 @@
     "yurt_disi": 1.57,
     "iddaa_normali": 1.46,
     "ev_ve_deplasman_tekrari": "5/8 ev, 2/7 deplasman"
+   },
+   {
+    "kod": "CA4.5",
+    "ad": "4,5 kart altı",
+    "olasilik": 0.61,
+    "lig_ortalamasi": 0.59,
+    "basabas": 1.63,
+    "yurt_disi": null,
+    "iddaa_normali": 1.34,
+    "ev_ve_deplasman_tekrari": "7/8 ev, 4/7 deplasman"
    },
    {
     "kod": "KA10.5",
@@ -8747,16 +8747,6 @@
     "ev_ve_deplasman_tekrari": "2/8 ev, 1/7 deplasman"
    },
    {
-    "kod": "CA2.5",
-    "ad": "2,5 kart altı",
-    "olasilik": 0.3,
-    "lig_ortalamasi": 0.23,
-    "basabas": 3.29,
-    "yurt_disi": null,
-    "iddaa_normali": 2.69,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 1/7 deplasman"
-   },
-   {
     "kod": "EA0.5",
     "ad": "Coventry gol atamaz",
     "olasilik": 0.28,
@@ -8765,6 +8755,16 @@
     "yurt_disi": null,
     "iddaa_normali": 3.06,
     "ev_ve_deplasman_tekrari": "4/8 ev, 2/7 deplasman"
+   },
+   {
+    "kod": "C1",
+    "ad": "En çok kart: Coventry",
+    "olasilik": 0.33,
+    "lig_ortalamasi": 0.29,
+    "basabas": 3.05,
+    "yurt_disi": null,
+    "iddaa_normali": 2.5,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 4/7 deplasman"
    },
    {
     "kod": "IM22",
@@ -8777,14 +8777,14 @@
     "ev_ve_deplasman_tekrari": "2/8 ev, 2/7 deplasman"
    },
    {
-    "kod": "C1",
-    "ad": "En çok kart: Coventry",
-    "olasilik": 0.32,
-    "lig_ortalamasi": 0.29,
-    "basabas": 3.12,
+    "kod": "CA2.5",
+    "ad": "2,5 kart altı",
+    "olasilik": 0.24,
+    "lig_ortalamasi": 0.23,
+    "basabas": 4.11,
     "yurt_disi": null,
-    "iddaa_normali": 2.56,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 4/7 deplasman"
+    "iddaa_normali": 3.37,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 1/7 deplasman"
    },
    {
     "kod": "KA8.5",
@@ -9187,8 +9187,8 @@
   "id": "e18-crystal-palace-bournemouth",
   "mac": "Crystal Palace - Bournemouth",
   "saat_tr": "2026-12-30 22:30",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Andrew Kitchen",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    4.5,
@@ -9204,13 +9204,13 @@
     6.3
    ],
    "kart": [
-    1.9,
-    2.1
+    1.4,
+    1.5
    ]
   },
   "motor_onerisi": {
    "ana": "K2",
-   "yed": "DYK",
+   "yed": "CA3.5",
    "sur": "2&U2.5"
   },
   "ana_ve_yedek_adaylari": [
@@ -9223,6 +9223,16 @@
     "yurt_disi": null,
     "iddaa_normali": 1.35,
     "ev_ve_deplasman_tekrari": "4/7 ev, 3/7 deplasman"
+   },
+   {
+    "kod": "CA3.5",
+    "ad": "3,5 kart altı",
+    "olasilik": 0.61,
+    "lig_ortalamasi": 0.4,
+    "basabas": 1.63,
+    "yurt_disi": null,
+    "iddaa_normali": 1.34,
+    "ev_ve_deplasman_tekrari": "2/7 ev, 2/7 deplasman"
    },
    {
     "kod": "KEA4.5",
@@ -9275,16 +9285,6 @@
     "ev_ve_deplasman_tekrari": "5/7 ev, 2/7 deplasman"
    },
    {
-    "kod": "CA4.5",
-    "ad": "4,5 kart altı",
-    "olasilik": 0.59,
-    "lig_ortalamasi": 0.59,
-    "basabas": 1.68,
-    "yurt_disi": null,
-    "iddaa_normali": 1.38,
-    "ev_ve_deplasman_tekrari": "3/7 ev, 3/7 deplasman"
-   },
-   {
     "kod": "KU8.5",
     "ad": "8,5 korner üstü",
     "olasilik": 0.7,
@@ -9333,16 +9333,6 @@
     "yurt_disi": 1.56,
     "iddaa_normali": 1.43,
     "ev_ve_deplasman_tekrari": "6/7 ev, 6/7 deplasman"
-   },
-   {
-    "kod": "CU3.5",
-    "ad": "3,5 kart üstü",
-    "olasilik": 0.59,
-    "lig_ortalamasi": 0.6,
-    "basabas": 1.68,
-    "yurt_disi": null,
-    "iddaa_normali": 1.38,
-    "ev_ve_deplasman_tekrari": "5/7 ev, 5/7 deplasman"
    },
    {
     "kod": "KA11.5",
@@ -9467,14 +9457,14 @@
     "ev_ve_deplasman_tekrari": "1/7 ev, 0/7 deplasman"
    },
    {
-    "kod": "C1",
-    "ad": "En çok kart: Crystal Palace",
-    "olasilik": 0.29,
-    "lig_ortalamasi": 0.29,
-    "basabas": 3.44,
+    "kod": "YG1",
+    "ad": "İlk yarıda daha çok gol",
+    "olasilik": 0.28,
+    "lig_ortalamasi": 0.28,
+    "basabas": 3.51,
     "yurt_disi": null,
-    "iddaa_normali": 2.82,
-    "ev_ve_deplasman_tekrari": "1/7 ev, 1/7 deplasman"
+    "iddaa_normali": 2.99,
+    "ev_ve_deplasman_tekrari": "2/7 ev, 3/7 deplasman"
    }
   ],
   "ev": {
@@ -9865,8 +9855,8 @@
   "id": "e18-fulham-arsenal",
   "mac": "Fulham - Arsenal",
   "saat_tr": "2026-12-30 22:30",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Craig Pawson",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    3.5,
@@ -9882,7 +9872,7 @@
     5.2
    ],
    "kart": [
-    2.3,
+    2.2,
     1.6
    ]
   },
@@ -9925,11 +9915,11 @@
    {
     "kod": "CA4.5",
     "ad": "4,5 kart altı",
-    "olasilik": 0.62,
+    "olasilik": 0.64,
     "lig_ortalamasi": 0.59,
-    "basabas": 1.62,
+    "basabas": 1.57,
     "yurt_disi": null,
-    "iddaa_normali": 1.33,
+    "iddaa_normali": 1.29,
     "ev_ve_deplasman_tekrari": "4/7 ev, 4/8 deplasman"
    },
    {
@@ -10065,6 +10055,16 @@
     "ev_ve_deplasman_tekrari": "2/7 ev, 4/8 deplasman"
    },
    {
+    "kod": "CA2.5",
+    "ad": "2,5 kart altı",
+    "olasilik": 0.26,
+    "lig_ortalamasi": 0.23,
+    "basabas": 3.8,
+    "yurt_disi": null,
+    "iddaa_normali": 3.12,
+    "ev_ve_deplasman_tekrari": "2/7 ev, 1/8 deplasman"
+   },
+   {
     "kod": "IMX2",
     "ad": "İY/MS X/2",
     "olasilik": 0.18,
@@ -10083,16 +10083,6 @@
     "yurt_disi": null,
     "iddaa_normali": 2.7,
     "ev_ve_deplasman_tekrari": "1/7 ev, 5/8 deplasman"
-   },
-   {
-    "kod": "CA2.5",
-    "ad": "2,5 kart altı",
-    "olasilik": 0.25,
-    "lig_ortalamasi": 0.23,
-    "basabas": 4.07,
-    "yurt_disi": null,
-    "iddaa_normali": 3.34,
-    "ev_ve_deplasman_tekrari": "2/7 ev, 1/8 deplasman"
    },
    {
     "kod": "YG1",
@@ -10497,8 +10487,8 @@
   "id": "e18-manchester-united-sunderland",
   "mac": "Manchester United - Sunderland",
   "saat_tr": "2026-12-30 22:30",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Stuart Attwell",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    6.5,
@@ -10514,8 +10504,8 @@
     3.7
    ],
    "kart": [
-    1.8,
-    2.4
+    2.2,
+    3.0
    ]
   },
   "motor_onerisi": {
@@ -10545,6 +10535,16 @@
     "ev_ve_deplasman_tekrari": "2/7 ev, 5/8 deplasman"
    },
    {
+    "kod": "CU3.5",
+    "ad": "3,5 kart üstü",
+    "olasilik": 0.71,
+    "lig_ortalamasi": 0.6,
+    "basabas": 1.4,
+    "yurt_disi": null,
+    "iddaa_normali": 1.15,
+    "ev_ve_deplasman_tekrari": "5/7 ev, 4/8 deplasman"
+   },
+   {
     "kod": "DA1.5",
     "ad": "Sunderland 1,5 gol altı",
     "olasilik": 0.71,
@@ -10553,6 +10553,16 @@
     "yurt_disi": null,
     "iddaa_normali": 1.2,
     "ev_ve_deplasman_tekrari": "3/7 ev, 7/8 deplasman"
+   },
+   {
+    "kod": "C2",
+    "ad": "En çok kart: Sunderland",
+    "olasilik": 0.55,
+    "lig_ortalamasi": 0.47,
+    "basabas": 1.82,
+    "yurt_disi": null,
+    "iddaa_normali": 1.5,
+    "ev_ve_deplasman_tekrari": "3/7 ev, 3/8 deplasman"
    },
    {
     "kod": "EU1.5",
@@ -10615,16 +10625,6 @@
     "ev_ve_deplasman_tekrari": "3/7 ev, 6/8 deplasman"
    },
    {
-    "kod": "CU3.5",
-    "ad": "3,5 kart üstü",
-    "olasilik": 0.6,
-    "lig_ortalamasi": 0.6,
-    "basabas": 1.67,
-    "yurt_disi": null,
-    "iddaa_normali": 1.37,
-    "ev_ve_deplasman_tekrari": "5/7 ev, 4/8 deplasman"
-   },
-   {
     "kod": "KA11.5",
     "ad": "11,5 korner altı",
     "olasilik": 0.66,
@@ -10633,16 +10633,6 @@
     "yurt_disi": null,
     "iddaa_normali": 1.25,
     "ev_ve_deplasman_tekrari": "5/7 ev, 6/8 deplasman"
-   },
-   {
-    "kod": "CA4.5",
-    "ad": "4,5 kart altı",
-    "olasilik": 0.59,
-    "lig_ortalamasi": 0.59,
-    "basabas": 1.7,
-    "yurt_disi": null,
-    "iddaa_normali": 1.39,
-    "ev_ve_deplasman_tekrari": "5/7 ev, 5/8 deplasman"
    },
    {
     "kod": "KU8.5",
@@ -10686,6 +10676,16 @@
    }
   ],
   "surpriz_adaylari": [
+   {
+    "kod": "CU5.5",
+    "ad": "5,5 kart üstü",
+    "olasilik": 0.35,
+    "lig_ortalamasi": 0.24,
+    "basabas": 2.83,
+    "yurt_disi": null,
+    "iddaa_normali": 2.32,
+    "ev_ve_deplasman_tekrari": "1/7 ev, 1/8 deplasman"
+   },
    {
     "kod": "1&A3.5",
     "ad": "Manchester United kazanır, 3,5 gol altı",
@@ -10775,16 +10775,6 @@
     "yurt_disi": null,
     "iddaa_normali": 2.69,
     "ev_ve_deplasman_tekrari": "1/7 ev, 4/8 deplasman"
-   },
-   {
-    "kod": "CU5.5",
-    "ad": "5,5 kart üstü",
-    "olasilik": 0.24,
-    "lig_ortalamasi": 0.24,
-    "basabas": 4.15,
-    "yurt_disi": null,
-    "iddaa_normali": 3.41,
-    "ev_ve_deplasman_tekrari": "1/7 ev, 1/8 deplasman"
    }
   ],
   "ev": {
@@ -11177,8 +11167,8 @@
   "id": "e18-newcastle-nottingham-forest",
   "mac": "Newcastle - Nottingham Forest",
   "saat_tr": "2026-12-30 22:30",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Simon Hooper",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    5.5,
@@ -11194,25 +11184,35 @@
     4.1
    ],
    "kart": [
-    2.2,
-    2.8
+    2.6,
+    3.4
    ]
   },
   "motor_onerisi": {
-   "ana": "CU3.5",
+   "ana": "CU4.5",
    "yed": "K1",
    "sur": "Y22"
   },
   "ana_ve_yedek_adaylari": [
    {
-    "kod": "CU3.5",
-    "ad": "3,5 kart üstü",
-    "olasilik": 0.69,
-    "lig_ortalamasi": 0.6,
-    "basabas": 1.45,
+    "kod": "CU4.5",
+    "ad": "4,5 kart üstü",
+    "olasilik": 0.63,
+    "lig_ortalamasi": 0.41,
+    "basabas": 1.57,
     "yurt_disi": null,
-    "iddaa_normali": 1.19,
-    "ev_ve_deplasman_tekrari": "8/8 ev, 7/8 deplasman"
+    "iddaa_normali": 1.29,
+    "ev_ve_deplasman_tekrari": "8/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "C2",
+    "ad": "En çok kart: Nottingham Forest",
+    "olasilik": 0.56,
+    "lig_ortalamasi": 0.47,
+    "basabas": 1.79,
+    "yurt_disi": null,
+    "iddaa_normali": 1.47,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
    },
    {
     "kod": "K1",
@@ -11337,16 +11337,6 @@
   ],
   "surpriz_adaylari": [
    {
-    "kod": "CU5.5",
-    "ad": "5,5 kart üstü",
-    "olasilik": 0.33,
-    "lig_ortalamasi": 0.24,
-    "basabas": 3.05,
-    "yurt_disi": null,
-    "iddaa_normali": 2.5,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 2/8 deplasman"
-   },
-   {
     "kod": "Y22",
     "ad": "İkinci yarı sonucu 2",
     "olasilik": 0.31,
@@ -11435,6 +11425,16 @@
     "yurt_disi": 2.88,
     "iddaa_normali": 2.64,
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "IYU1.5",
+    "ad": "İlk yarı 1,5 gol üstü",
+    "olasilik": 0.37,
+    "lig_ortalamasi": 0.37,
+    "basabas": 2.69,
+    "yurt_disi": 2.55,
+    "iddaa_normali": 2.38,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 5/8 deplasman"
    }
   ],
   "ev": {
@@ -11825,8 +11825,8 @@
   "id": "e18-aston-villa-liverpool",
   "mac": "Aston Villa - Liverpool",
   "saat_tr": "2026-12-30 23:15",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Andy Madley",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    5.5,
@@ -11842,7 +11842,7 @@
     5.3
    ],
    "kart": [
-    2.2,
+    2.3,
     2.9
    ]
   },
@@ -11855,11 +11855,11 @@
    {
     "kod": "CU3.5",
     "ad": "3,5 kart üstü",
-    "olasilik": 0.7,
+    "olasilik": 0.71,
     "lig_ortalamasi": 0.6,
-    "basabas": 1.42,
+    "basabas": 1.41,
     "yurt_disi": null,
-    "iddaa_normali": 1.17,
+    "iddaa_normali": 1.16,
     "ev_ve_deplasman_tekrari": "8/8 ev, 5/7 deplasman"
    },
    {
@@ -11967,11 +11967,11 @@
    {
     "kod": "CU5.5",
     "ad": "5,5 kart üstü",
-    "olasilik": 0.34,
+    "olasilik": 0.35,
     "lig_ortalamasi": 0.24,
-    "basabas": 2.92,
+    "basabas": 2.85,
     "yurt_disi": null,
-    "iddaa_normali": 2.39,
+    "iddaa_normali": 2.33,
     "ev_ve_deplasman_tekrari": "5/8 ev, 4/7 deplasman"
    },
    {
@@ -12456,8 +12456,8 @@
   "id": "e18-ipswich-chelsea",
   "mac": "Ipswich - Chelsea",
   "saat_tr": "2026-12-30 23:15",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Darren England",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    4.5,
@@ -12554,16 +12554,6 @@
     "ev_ve_deplasman_tekrari": "4/7 ev, 3/7 deplasman"
    },
    {
-    "kod": "CU3.5",
-    "ad": "3,5 kart üstü",
-    "olasilik": 0.64,
-    "lig_ortalamasi": 0.6,
-    "basabas": 1.56,
-    "yurt_disi": null,
-    "iddaa_normali": 1.28,
-    "ev_ve_deplasman_tekrari": "5/7 ev, 6/7 deplasman"
-   },
-   {
     "kod": "A3.5",
     "ad": "3,5 gol altı",
     "olasilik": 0.64,
@@ -12572,6 +12562,16 @@
     "yurt_disi": 1.56,
     "iddaa_normali": 1.43,
     "ev_ve_deplasman_tekrari": "6/7 ev, 4/7 deplasman"
+   },
+   {
+    "kod": "CU3.5",
+    "ad": "3,5 kart üstü",
+    "olasilik": 0.63,
+    "lig_ortalamasi": 0.6,
+    "basabas": 1.58,
+    "yurt_disi": null,
+    "iddaa_normali": 1.29,
+    "ev_ve_deplasman_tekrari": "5/7 ev, 6/7 deplasman"
    },
    {
     "kod": "IYA1.5",
@@ -12728,11 +12728,11 @@
    {
     "kod": "CU5.5",
     "ad": "5,5 kart üstü",
-    "olasilik": 0.28,
+    "olasilik": 0.27,
     "lig_ortalamasi": 0.24,
-    "basabas": 3.53,
+    "basabas": 3.64,
     "yurt_disi": null,
-    "iddaa_normali": 2.9,
+    "iddaa_normali": 2.98,
     "ev_ve_deplasman_tekrari": "3/7 ev, 4/7 deplasman"
    },
    {
