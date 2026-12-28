@@ -44,7 +44,7 @@
    "KDU4.5": 2.16,
    "KDA4.5": 1.6,
    "K1": 1.54,
-   "KX": 8.0,
+   "KX": 8,
    "K2": 2.8
   },
   "ky": [
@@ -62,7 +62,7 @@
    "KDU3.5": 1.75,
    "KDA3.5": 1.93,
    "K1": 1.46,
-   "KX": 8.0,
+   "KX": 8,
    "K2": 3.1
   },
   "ky": [
@@ -74,7 +74,7 @@
  "e17-coventry-chelsea": {
   "oran": {
    "KU9.5": 1.7,
-   "KA9.5": 2.0,
+   "KA9.5": 2,
    "KEU4.5": 2.17,
    "KEA4.5": 1.6,
    "KDU5.5": 1.88,
@@ -98,7 +98,7 @@
    "KDU4.5": 1.81,
    "KDA4.5": 1.87,
    "K1": 2.08,
-   "KX": 7.0,
+   "KX": 7,
    "K2": 1.95
   },
   "ky": [
@@ -113,7 +113,7 @@
    "KA10.5": 1.84,
    "KEU5.5": 1.73,
    "KEA5.5": 1.96,
-   "KDU4.5": 2.0,
+   "KDU4.5": 2,
    "KDA4.5": 1.71,
    "K1": 1.56,
    "KX": 7.5,
@@ -152,7 +152,7 @@
    "KDU5.5": 1.68,
    "KDA5.5": 2.04,
    "K1": 3.55,
-   "KX": 8.0,
+   "KX": 8,
    "K2": 1.36
   },
   "ky": [
@@ -160,5 +160,198 @@
    "https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-arsenal-prediction-lineups-odds-2026-12-27/"
   ],
   "z": "2026-12-26"
+ },
+ "e18-hull-leeds": {
+  "oran": {
+   "KEU4.5": 2.25,
+   "KEA4.5": 1.61,
+   "KDU5.5": 1.93,
+   "KDA5.5": 1.82,
+   "KU8.5": 1.48,
+   "KA8.5": 2.55,
+   "KU9.5": 1.78,
+   "KA9.5": 1.98,
+   "KU10.5": 2.23,
+   "KA10.5": 1.61,
+   "CU2.5": 1.29,
+   "CA2.5": 3.45,
+   "CU3.5": 1.63,
+   "CA3.5": 2.2,
+   "CU4.5": 2.23,
+   "CA4.5": 1.61,
+   "CU5.5": 3.25,
+   "CA5.5": 1.32
+  },
+  "ky": [
+   "Bovada",
+   "https://www.bovada.lv/sports/soccer/europe/england/premier-league/hull-city-leeds-united-202612291430"
+  ],
+  "z": "2026-12-28"
+ },
+ "e18-tottenham-brighton": {
+  "oran": {
+   "KDU4.5": 1.91,
+   "KDA4.5": 1.83,
+   "KEU5.5": 1.98,
+   "KEA5.5": 1.78,
+   "KU9.5": 1.67,
+   "KA9.5": 2.15,
+   "KU10.5": 2.05,
+   "KA10.5": 1.74,
+   "CU2.5": 1.16,
+   "CA2.5": 4.85,
+   "CU3.5": 1.38,
+   "CA3.5": 2.95,
+   "CU4.5": 1.78,
+   "CA4.5": 1.98,
+   "CU5.5": 2.35,
+   "CA5.5": 1.56
+  },
+  "ky": [
+   "Bovada",
+   "https://www.bovada.lv/sports/soccer/europe/england/premier-league/tottenham-hotspur-brighton-hove-albion-202612291430"
+  ],
+  "z": "2026-12-28"
+ },
+ "e18-everton-manchester-city": {
+  "oran": {
+   "KEU4.5": 2.18,
+   "KEA4.5": 1.65,
+   "KDU5.5": 1.77,
+   "KDA5.5": 2,
+   "KU9.5": 1.65,
+   "KA9.5": 2.18,
+   "KU10.5": 2.02,
+   "KA10.5": 1.76,
+   "CU2.5": 1.26,
+   "CA2.5": 3.65,
+   "CU3.5": 1.61,
+   "CA3.5": 2.25,
+   "CU4.5": 2.15,
+   "CA4.5": 1.67,
+   "CU5.5": 3.13,
+   "CA5.5": 1.34
+  },
+  "ky": [
+   "Bovada",
+   "https://static.bovada.lv/sports/soccer/europe/england/premier-league/everton-manchester-city-202612291515"
+  ],
+  "z": "2026-12-28"
+ },
+ "e18-coventry-brentford": {
+  "oran": {
+   "CU2.5": 1.39,
+   "CA2.5": 2.88,
+   "CU3.5": 1.85,
+   "CA3.5": 1.89,
+   "CU4.5": 2.65,
+   "CA4.5": 1.45,
+   "CU5.5": 3.95,
+   "CA5.5": 1.23
+  },
+  "ky": [
+   "Bovada",
+   "https://www.bovada.lv/sports/soccer/europe/england/premier-league/coventry-city-brentford-202612301430"
+  ],
+  "z": "2026-12-28"
+ },
+ "e18-crystal-palace-bournemouth": {
+  "oran": {
+   "CU2.5": 1.29,
+   "CA2.5": 3.4,
+   "CU3.5": 1.67,
+   "CA3.5": 2.15,
+   "CU4.5": 2.25,
+   "CA4.5": 1.61,
+   "CU5.5": 3.25,
+   "CA5.5": 1.32
+  },
+  "ky": [
+   "Bovada",
+   "https://static.bovada.lv/sports/soccer/europe/england/premier-league/crystal-palace-bournemouth-202612301430"
+  ],
+  "z": "2026-12-28"
+ },
+ "e18-fulham-arsenal": {
+  "oran": {
+   "KDU5.5": 1.85,
+   "KDA5.5": 1.89,
+   "KEU3.5": 1.61,
+   "KEA3.5": 2.25,
+   "KU9.5": 1.74,
+   "KA9.5": 2.05,
+   "KU10.5": 2.15,
+   "KA10.5": 1.67,
+   "CU2.5": 1.32,
+   "CA2.5": 3.2,
+   "CU3.5": 1.8,
+   "CA3.5": 1.95,
+   "CU4.5": 2.45,
+   "CA4.5": 1.53,
+   "CU5.5": 3.65,
+   "CA5.5": 1.26
+  },
+  "ky": [
+   "Bovada",
+   "https://www.bovada.lv/sports/soccer/europe/england/premier-league/fulham-arsenal-202612301430"
+  ],
+  "z": "2026-12-28"
+ },
+ "e18-manchester-united-sunderland": {
+  "oran": {
+   "KEU5.5": 1.67,
+   "KEA5.5": 2.15,
+   "KDU3.5": 1.98,
+   "KDA3.5": 1.78,
+   "KU8.5": 1.5,
+   "KA8.5": 2.5,
+   "KU9.5": 1.87,
+   "KA9.5": 1.87,
+   "KU10.5": 2.35,
+   "KA10.5": 1.56,
+   "CU3.5": 1.29,
+   "CA3.5": 3.45,
+   "CU4.5": 1.67,
+   "CA4.5": 2.15
+  },
+  "ky": [
+   "Bovada",
+   "https://www.bovada.lv/sports/soccer/europe/england/premier-league/manchester-united-sunderland-202612301430"
+  ],
+  "z": "2026-12-28"
+ },
+ "e18-newcastle-nottingham-forest": {
+  "oran": {
+   "CU3.5": 1.25,
+   "CA3.5": 3.7,
+   "CU4.5": 1.87,
+   "CA4.5": 1.87,
+   "CU5.5": 1.95,
+   "CA5.5": 1.8
+  },
+  "ky": [
+   "Bovada",
+   "https://static.bovada.lv/sports/soccer/europe/england/premier-league/newcastle-united-nottingham-forest-202612301430"
+  ],
+  "z": "2026-12-28"
+ },
+ "e18-aston-villa-liverpool": {
+  "oran": {
+   "KEU5.5": 2.13,
+   "KEA5.5": 1.68,
+   "KDU5.5": 1.98,
+   "KDA5.5": 1.78,
+   "KU9.5": 1.49,
+   "KA9.5": 2.52,
+   "KU10.5": 1.8,
+   "KA10.5": 1.95,
+   "KU11.5": 2.23,
+   "KA11.5": 1.61
+  },
+  "ky": [
+   "Bovada",
+   "https://www.bovada.lv/sports/soccer/europe/england/premier-league/aston-villa-liverpool-202612301515"
+  ],
+  "z": "2026-12-28"
  }
 }
