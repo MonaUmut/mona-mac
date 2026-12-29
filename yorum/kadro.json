@@ -2,5 +2,13 @@
   "e17-crystal-palace-arsenal": {
     "durum": "gecerli",
     "not": "Palace önde Nketiah ile başlıyor, Arsenal’de Saliba ve Gabriel stoperde. Palace’ın uzun topları ileride tutmakta zorlanacağı beklentisi sürüyor."
+  },
+  "e18-hull-leeds": {
+    "durum": "gecerli",
+    "not": "McBurnie yok, Hull önde Gelhardt ile başlıyor. Ampadu da Leeds orta sahasına döndü, ikinci toplarda Leeds hâlâ avantajlı."
+  },
+  "e18-tottenham-brighton": {
+    "durum": "gecerli",
+    "not": "Bergvall ilk 11’de, Solanke yedek. Bergvall top almak için geriye geldiğinde Tottenham’ın ceza sahasında ortaları karşılayacak oyuncu sayısı yine azalabilir."
   }
 }
