@@ -746,7 +746,7 @@
     "ad": "8,5 korner altı",
     "olasilik": 0.35,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.34,
+    "iddaa_normali": 2.33,
     "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
    },
    {
@@ -1209,7 +1209,7 @@
     "ad": "En çok korner: Manchester City",
     "olasilik": 0.6,
     "lig_ortalamasi": 0.36,
-    "iddaa_normali": 1.38,
+    "iddaa_normali": 1.39,
     "ev_ve_deplasman_tekrari": "2/8 ev, 5/8 deplasman"
    },
    {
@@ -1315,7 +1315,7 @@
     "ad": "11,5 korner üstü",
     "olasilik": 0.34,
     "lig_ortalamasi": 0.34,
-    "iddaa_normali": 2.42,
+    "iddaa_normali": 2.43,
     "ev_ve_deplasman_tekrari": "4/8 ev, 1/8 deplasman"
    }
   ],
@@ -1844,7 +1844,7 @@
     "ad": "8,5 korner altı",
     "olasilik": 0.36,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.32,
+    "iddaa_normali": 2.33,
     "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
    },
    {
@@ -2807,7 +2807,7 @@
    ],
    "kart": [
     2.2,
-    1.5
+    1.6
    ]
   },
   "motor_onerisi": {
@@ -5207,9 +5207,9 @@
    {
     "kod": "KA10.5",
     "ad": "10,5 korner altı",
-    "olasilik": 0.58,
+    "olasilik": 0.59,
     "lig_ortalamasi": 0.53,
-    "iddaa_normali": 1.42,
+    "iddaa_normali": 1.41,
     "ev_ve_deplasman_tekrari": "7/8 ev, 5/8 deplasman"
    }
   ],
@@ -5283,7 +5283,7 @@
     "ad": "8,5 korner altı",
     "olasilik": 0.36,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.33,
+    "iddaa_normali": 2.32,
     "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
    },
    {
@@ -5846,7 +5846,7 @@
     "ad": "8,5 korner altı",
     "olasilik": 0.35,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.37,
+    "iddaa_normali": 2.36,
     "ev_ve_deplasman_tekrari": "4/8 ev, 2/8 deplasman"
    },
    {
@@ -7546,7 +7546,7 @@
     "ad": "En çok kart: Crystal Palace",
     "olasilik": 0.56,
     "lig_ortalamasi": 0.47,
-    "iddaa_normali": 1.48,
+    "iddaa_normali": 1.47,
     "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    },
    {
@@ -7620,7 +7620,7 @@
     "ad": "8,5 korner altı",
     "olasilik": 0.34,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.44,
+    "iddaa_normali": 2.45,
     "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
@@ -9881,7 +9881,7 @@
     "ad": "Aston Villa 4,5 korner altı",
     "olasilik": 0.6,
     "lig_ortalamasi": 0.55,
-    "iddaa_normali": 1.38,
+    "iddaa_normali": 1.37,
     "ev_ve_deplasman_tekrari": "7/8 ev, 5/8 deplasman"
    },
    {
