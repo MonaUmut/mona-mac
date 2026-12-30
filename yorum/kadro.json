@@ -10,5 +10,25 @@
   "e18-tottenham-brighton": {
     "durum": "gecerli",
     "not": "Bergvall ilk 11’de, Solanke yedek. Bergvall top almak için geriye geldiğinde Tottenham’ın ceza sahasında ortaları karşılayacak oyuncu sayısı yine azalabilir."
+  },
+  "e18-coventry-brentford": {
+    "durum": "gecerli",
+    "not": "Van Ewijk, Anthony ve Thiago ilk 11’de. Anthony’nin Van Ewijk’in arkasına koşup Thiago’ya alan açma ihtimali sürüyor."
+  },
+  "e18-crystal-palace-bournemouth": {
+    "durum": "degisti",
+    "not": "Mingueza ve Tavernier yedek, beklediğimiz kanat eşleşmesi yok. Cook ve Adams’ın merkezdeki desteği nedeniyle Palace’ın 1,5 gol altına döndüm."
+  },
+  "e18-fulham-arsenal": {
+    "durum": "gecerli",
+    "not": "Muniz ve Iwobi ilk 11’de. Rice da merkezde, ortalardan seken toplarda Iwobi’ye yakın kalabilir."
+  },
+  "e18-manchester-united-sunderland": {
+    "durum": "gecerli",
+    "not": "Angulo kadroda yok. Isidor’un yanında sahaya çıkan Tuterov ve Bi’ye karşı United bekleri içeriye yardım edebilir."
+  },
+  "e18-newcastle-nottingham-forest": {
+    "durum": "gecerli",
+    "not": "Murphy ve Netz ilk 11’de. Bu kanatta bire birleri durdurmak için Forest’ın faul yapma riski sürüyor."
   }
 }

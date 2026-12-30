@@ -465,11 +465,11 @@
   "yazan": "Codex"
  },
  "e18-crystal-palace-bournemouth": {
-  "ana": "DYK",
+  "ana": "EA1.5",
   "yed": "CA4.5",
   "sur": "2&U1.5",
-  "ne": "Palace'ın sağında Mingueza öne çıktığında Tavernier'in koşusunu kim takip edecek? Stoper çıkarsa Evanilson araya kaçabilir, çıkmazsa Tavernier ceza sahasına kadar top sürer. Bournemouth dışarıdaki 7 maçın 5'inde bir devreyi kazandı, Palace evinde aynı sıklıkta en az bir devreyi kaybetti. Ben de Bournemouth'un bir yarıyı kazanmasını bekliyorum.",
-  "bo": "Truffert cezalı. Palace o kanadı hedef alıp Tavernier’i kendi bekine yardıma zorlarsa Bournemouth’un en iyi çıkış yollarından biri kapanır.",
+  "ne": "Palace’ta Pino ve Osorio içeri kat ettiğinde Adams ile Christie önlerini kapatabilir. Sağdan Khalaili bindirirse Soler’e Adams da yardıma gelebilir. Strand Larsen’e temiz orta gelmedikçe Palace’ın bir golü geçmesini beklemiyorum.",
+  "bo": "McNeil erken ortalarla Strand Larsen’i Hill’le bire bir bırakırsa Palace merkezden geçmeden de pozisyon bulabilir.",
   "hb": [
    "Bournemouth sol beki Truffert beşinci sarı kartını gördü, Palace karşısında cezalı.",
    "Andrew Kitchen’ın bu sezon yönettiği tek Premier Lig maçında iki kart çıktı."
@@ -494,6 +494,10 @@
    [
     "Sports Mole",
     "https://www.sportsmole.co.uk/football/bournemouth/news/bournemouth-dealt-early-blow-ahead-of-palace-clash-as-key-defender-receives-ban_611847.html"
+   ],
+   [
+    "The Guardian",
+    "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
    ]
   ],
   "yazan": "Codex"
