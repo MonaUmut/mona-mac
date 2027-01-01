@@ -353,5 +353,122 @@
    "https://www.bovada.lv/sports/soccer/europe/england/premier-league/aston-villa-liverpool-202612301515"
   ],
   "z": "2026-12-28"
+ },
+ "e19-leeds-everton": {
+  "oran": {
+   "KU9.5": 1.71,
+   "KA9.5": 2,
+   "KEU5.5": 1.78,
+   "KEA5.5": 1.9,
+   "KDU3.5": 1.68,
+   "KDA3.5": 2.04,
+   "K1": 1.5,
+   "KX": 8.4,
+   "K2": 3
+  },
+  "ky": [
+   "Sportsgambler",
+   "https://www.sportsgambler.com/betting-tips/football/leeds-vs-everton-prediction-lineups-odds-2027-01-01/"
+  ],
+  "z": "2027-01-01"
+ },
+ "e19-brighton-manchester-united": {
+  "oran": {
+   "KU9.5": 1.84,
+   "KA9.5": 1.99
+  },
+  "ky": [
+   "Pinnacle, FootyPulse",
+   "https://footypulse.org/matches/premier-league/brighton-hove-albion-vs-manchester-united-2027-01-02"
+  ],
+  "z": "2027-01-01"
+ },
+ "e19-arsenal-ipswich": {
+  "oran": {
+   "KU9.5": 1.74,
+   "KA9.5": 1.96
+  },
+  "ky": [
+   "Sportsgambler",
+   "https://www.sportsgambler.com/news/arsenal/"
+  ],
+  "z": "2027-01-01"
+ },
+ "e19-brentford-crystal-palace": {
+  "oran": {
+   "KU9.5": 1.67,
+   "KA9.5": 2.05
+  },
+  "ky": [
+   "Sportsgambler",
+   "https://www.sportsgambler.com/news/brentford/"
+  ],
+  "z": "2027-01-01"
+ },
+ "e19-liverpool-coventry": {
+  "oran": {
+   "KU10.5": 1.94,
+   "KA10.5": 1.88
+  },
+  "ky": [
+   "Pinnacle, FootyPulse",
+   "https://footypulse.org/matches/premier-league/liverpool-vs-coventry-city-2027-01-02"
+  ],
+  "z": "2027-01-01"
+ },
+ "e19-nottingham-forest-fulham": {
+  "oran": {
+   "KU9.5": 1.98,
+   "KA9.5": 1.7
+  },
+  "ky": [
+   "Sportsgambler",
+   "https://www.sportsgambler.com/news/fulham/"
+  ],
+  "z": "2027-01-01"
+ },
+ "e19-sunderland-hull": {
+  "oran": {
+   "KU9.5": 1.92,
+   "KA9.5": 1.92
+  },
+  "ky": [
+   "Pinnacle, FootyPulse",
+   "https://footypulse.org/matches/premier-league/sunderland-vs-hull-city-2027-01-02"
+  ],
+  "z": "2027-01-01"
+ },
+ "e19-bournemouth-aston-villa": {
+  "oran": {
+   "KU9.5": 1.68,
+   "KA9.5": 2.04
+  },
+  "ky": [
+   "Sportsgambler",
+   "https://www.sportsgambler.com/news/bournemouth/"
+  ],
+  "z": "2027-01-01"
+ },
+ "e19-chelsea-newcastle": {
+  "oran": {
+   "KU10.5": 1.97,
+   "KA10.5": 1.86
+  },
+  "ky": [
+   "Pinnacle, FootyPulse",
+   "https://footypulse.org/matches/premier-league/chelsea-vs-newcastle-united-2027-01-03"
+  ],
+  "z": "2027-01-01"
+ },
+ "e19-manchester-city-tottenham": {
+  "oran": {
+   "KU10.5": 1.91,
+   "KA10.5": 1.93
+  },
+  "ky": [
+   "Pinnacle, FootyPulse",
+   "https://footypulse.org/matches/premier-league/manchester-city-vs-tottenham-hotspur-2027-01-03"
+  ],
+  "z": "2027-01-01"
  }
 }

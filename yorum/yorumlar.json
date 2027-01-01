@@ -675,24 +675,440 @@
   "ana": "DA1.5",
   "yed": "EYK",
   "sur": "1&A3.5",
-  "ne": "Barry stoperleri sırtına aldığında Everton’ın ikinci tehdidi Dewsbury-Hall’un ceza sahasına geç koşusu. Ampadu o koşuyu takip ederse Barry’nin indirdiği toplar Leeds’te kalır. Leeds evindeki sekiz maçın hiçbirinde birden fazla gol yemedi, Everton’ın da bir golü geçmesini beklemiyorum.",
-  "bo": "Leeds’in iki beki birden önde yakalanırsa Ampadu kanada yardıma gitmek zorunda kalır. O zaman Dewsbury-Hall ceza sahasına boş girebilir.",
+  "ne": "Grealish solda topu tutarsa Bogle’ı geriye itebilir ama Barry’ye gelecek ortalarda Leeds’in üç stoperi var. Ampadu da ceza sahası önündeki ikinci topları toplarsa Everton’ın hücumu tek şansla sınırlı kalır. Leeds evinde sekiz maçta dört gol yedi, Everton’ın bir golü aşmasını beklemiyorum.",
+  "bo": "Grealish iki kişiyi üzerine çekip ters kanadı boşaltırsa Barry arka direkte bekle baş başa kalabilir.",
   "hb": [
-   "Ampadu’nun cezası bitti. Stach’ın kaburga sakatlığı sonrası durumu belirsiz.",
-   "Garner tek maçlık cezasını Sunderland karşısında tamamladı."
+   "Stach, Hull deplasmanında yedekten gelip iki gol attı.",
+   "Moyes, Armstrong’un hazır olduğunu ve Grealish’in kadroya döneceğini açıkladı."
+  ],
+  "ky": [
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4814880/everton-team-news-for-2027-opener-at-leeds"
+   ],
+   [
+    "Sports Mole",
+    "https://www.sportsmole.co.uk/football/leeds-united/relegation-battle/predicted-lineups/grealish-barry-decisions-how-everton-could-line-up-vs-leeds_612105.html"
+   ],
+   [
+    "Leeds United",
+    "https://www.leedsunited.com/en/news/anton-stach-makes-health-admission-after-two-goal-cameo-in-rout-of-hull-city"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e19-brighton-manchester-united": {
+  "ana": "IYU0.5",
+  "yed": "KA11.5",
+  "sur": "1&KG",
+  "ne": "Gross’un top almak için geriye gelmesi United’ın orta sahasına bir seçim bırakıyor. Peşinden giderlerse Kostoulas’ın önüne koşu yolu açılır, beklerlerse Gross savunmanın arkasına rahatça pas atar. Brighton’ın evindeki sekiz maçın tamamında devreye kadar gol çıktı, yine ilk yarıda gol bekliyorum.",
+  "bo": "United çizgiyi geride tutup Gross’un paslarını kenara yönlendirirse Brighton devre boyunca uzaktan şutlara kalabilir.",
+  "hb": [
+   "Boscagli yeniden kadroya girebilir, Dunk’ın kas sakatlığı sürüyor."
+  ],
+  "ky": [
+   [
+    "Sports Mole",
+    "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/predicted-lineups/boscagli-hadjam-decision-brighton-predicted-xi-vs-man-united_612232.html"
+   ],
+   [
+    "The Standard",
+    "https://www.standard.co.uk/sport/football/man-utd-xi-vs-brighton-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2027-b1310754.html"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e19-arsenal-ipswich": {
+  "ana": "EU1.5",
+  "yed": "IYDY",
+  "sur": "1&KG",
+  "ne": "Havertz geriye gelip stoperi çektiğinde Tzolis’in çapraz koşusunu Ipswich orta sahasının takip etmesi gerekiyor. Lukic yetişemezse o koridoru kapatmak daha da zorlaşır. Arsenal evindeki sekiz maçın yedisinde en az iki gol buldu, Ipswich de dokuz deplasmanda 23 gol yedi. Arsenal’den iki gol bekliyorum.",
+  "bo": "Ipswich stoperlerini yerinden çıkarmayıp Havertz’i Matusiwa’ya bırakırsa ilk gol gecikebilir ve Arsenal öne geçince tempoyu düşürebilir.",
+  "hb": [
+   "Lukic’in arka adalesindeki sakatlığın ciddiyeti henüz netleşmedi."
+  ],
+  "ky": [
+   [
+    "Sports Mole",
+    "https://www.sportsmole.co.uk/football/arsenal/predicted-lineups/declan-dropped-dowman-starts-predicted-arsenal-xi-vs-ipswich_612164.html"
+   ],
+   [
+    "Sports Mole",
+    "https://www.sportsmole.co.uk/football/ipswich-town/predicted-lineups/akpom-axed-against-old-club-ipswich-predicted-xi-vs-arsenal_612165.html"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e19-brentford-crystal-palace": {
+  "ana": "EYK",
+  "yed": "K1",
+  "sur": "IM11",
+  "ne": "Thiago ortadaki stoperi meşgul ederken Kayode’nin bindirmesi Mitchell’ı çizgiye çekebilir. Damsgaard o araya girerse Palace’ın ön liberolarından biri ceza sahasına kadar geri koşmak zorunda kalır. Palace son sekiz deplasmanın yedisinde en az bir yarıyı kaybetti, Brentford’un da bir devrede bu boşluğu değerlendirmesini bekliyorum.",
+  "bo": "Palace topu Strand Larsen’e tutturup Pino’yu Kayode’nin arkasına kaçırırsa Brentford sağ bekini öne gönderemez.",
+  "hb": [
+   "Brentford’da Collins, Henry ve Hickey sakat."
+  ],
+  "ky": [
+   [
+    "Sports Mole",
+    "https://www.sportsmole.co.uk/football/brentford/injury-news/team-news/brentford-vs-crystal-palace-injury-suspension-list-predicted-xis_612192.html"
+   ],
+   [
+    "Brentford",
+    "https://www.brentfordfc.com/en/news/match-previews-brentford-v-crystal-palace-premier-league-02-01-2027"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e19-liverpool-coventry": {
+  "ana": "DA1.5",
+  "yed": "IYEU",
+  "sur": "1&KG",
+  "ne": "Coventry’nin çıkış yolu Thomas-Asante’nin indirdiği toplara Rudoni’yi yetiştirmek. Mac Allister o pası keserse Sakamoto da geriden başlayacağı için santrfor yalnız kalır. Sekiz deplasmanda toplam beş golü olan Coventry’nin Anfield’da iki gol bulması zor.",
+  "bo": "Liverpool’un sağ beki ilerideyken Gboho arkasına sarkarsa Thomas-Asante bu kez yüzü kaleye dönük pas alır.",
+  "hb": [
+   "Ekitike ve Bradley sakatlık listesinde."
+  ],
+  "ky": [
+   [
+    "The Stats Zone",
+    "https://www.thestatszone.com/liverpool-vs-coventry-preview-team-news-prediction-257980"
+   ],
+   [
+    "Sports Mole",
+    "https://www.sportsmole.co.uk/football/liverpool/predicted-lineups/iraola-reinstates-defender-after-suspension-liverpool-predicted-xi-vs-coventry_612267.html"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e19-nottingham-forest-fulham": {
+  "ana": "DA1.5",
+  "yed": "KA11.5",
+  "sur": "DA0.5",
+  "ne": "Muniz stoperleri geriye sürüklediğinde Iwobi’nin içeri kat edeceği alanı Forest’ın kanat beki daraltabilir. Fulham o zaman Muniz’i kalabalığın içinde ortayla aramak zorunda kalır. Forest evinde sekiz maçta yedi gol yedi, Fulham da dokuz deplasmanda yedi gol attı. Fulham’ın bir golü geçmesini beklemiyorum.",
+  "bo": "Castagne sık sık son çizgiye inip geriye çıkarırsa Iwobi savunmanın arkasından ceza sahasına boş girebilir.",
+  "hb": [
+   "Forest’ta Wood ve Savona sakat, Dominguez’in durumu belirsiz."
+  ],
+  "ky": [
+   [
+    "Squawka",
+    "https://www.squawka.com/us/news/premier-league/match-preview-nottingham-forest-vs-fulham-02-01-27-premier-league/"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4815004/matchday-preview-nottingham-forest"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e19-sunderland-hull": {
+  "ana": "A3.5",
+  "yed": "KA11.5",
+  "sur": "DA0.5",
+  "ne": "Hull’ın kanatlarını geride tutmak için Hume ile Reinildo öne çıkarsa Sunderland geride Belloumi’ye alan bırakacak. Ev sahibi bu riski almadığında Isidor’a destek geç geliyor. Sunderland evinde sekiz maçta altı gol buldu, maçın üç golü aşmasını beklemiyorum.",
+  "bo": "Hull erken öne geçerse iki kanat beki de ileri çıkar ve Belloumi’nin koşularıyla oyun hızla iki kaleye döner.",
+  "hb": [
+   "Sunderland’de Brobbey ve Xhaka sakatlık listesinde."
+  ],
+  "ky": [
+   [
+    "Sunderland AFC",
+    "https://www.safc.com/news/2026/december/31/preview--sunderland-start-2027-against-hull/"
+   ],
+   [
+    "The Stats Zone",
+    "https://www.thestatszone.com/sunderland-vs-hull-preview-team-news-prediction-257986"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e19-bournemouth-aston-villa": {
+  "ana": "CU3.5",
+  "yed": "KGV",
+  "sur": "CU5.5",
+  "ne": "Rayan içeri kat ettiğinde Villa’nın sol beki onu takip ederse Bournemouth sağdan hızlanabilir. Öbür tarafta Jackson’ın savunma arkasına koşularını kesme işi Christie’nin yokluğunda Adams’a kalabilir. İki takımın da geçişleri faulle durdurması muhtemel, Simon Hooper’ın maç başına 5,86 kart ortalaması da dört kart beklentimi destekliyor.",
+  "bo": "Villa beklerini geride bırakıp topu Kamara üzerinden sakin dolaştırırsa açık sahadaki taktik fauller azalır.",
+  "hb": [
+   "Christie ve Mings cezalı.",
+   "Villa’da Onana ve Goretzka sakat."
+  ],
+  "ky": [
+   [
+    "Sports Mole",
+    "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-aston-villa-injury-suspension-list-predicted-xis_612208.html"
+   ],
+   [
+    "Racing Post",
+    "https://www.racingpost.com/sport/football-tips/premier-league/bournemouth-vs-aston-villa-predictions-team-news-odds-betting-tips-bet-builder-aAr0A8m6aNZa/"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e19-chelsea-newcastle": {
+  "ana": "CU3.5",
+  "yed": "IYU0.5",
+  "sur": "1&KG",
+  "ne": "Neto’nun karşısındaki bek öne çıkarsa Chelsea topu kazandığı anda o kanada oynayabilir. Newcastle’ın da Barnes’la Gusto’nun arkasını zorlaması Caicedo’yu çizgiye kadar yardıma çekebilir. Chelsea’nin son sekiz iç saha maçının hepsinde en az dört kart çıktı, bu eşleşmelerde de dört kart bekliyorum.",
+  "bo": "İki bek de çizgiyi geçmez ve kanat oyuncularını hep karşılarında tutarsa geçişleri faulle kesmeye pek gerek kalmaz.",
+  "hb": [
+   "Newcastle’da Burn cezalı, Livramento’nun durumu belirsiz."
+  ],
+  "ky": [
+   [
+    "The Stats Zone",
+    "https://www.thestatszone.com/chelsea-vs-newcastle-preview-team-news-prediction-258158"
+   ],
+   [
+    "Squawka",
+    "https://www.squawka.com/us/news/premier-league/match-preview-chelsea-vs-newcastle-03-01-27-premier-league/"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e19-manchester-city-tottenham": {
+  "ana": "IYU0.5",
+  "yed": "K1",
+  "sur": "EU2.5",
+  "ne": "Porro ileri çıktığında Doku’nun önünde geniş alan kalıyor. Tottenham sağ stoperi yardıma gönderirse Haaland ortada tek savunmacıyla eşleşebilir. City’nin son sekiz iç saha maçında da ilk yarıda gol çıktı, bu kez de devre arasına kadar gol bekliyorum.",
+  "bo": "Tottenham sağ kanadını Porro’ya yardıma getirip Haaland’ın önünü çift stoperle kapatırsa City ilk devreyi yatay paslarla geçirebilir.",
+  "hb": [
+   "City’de Kovacic sakat, Tottenham’da Xavi Simons sakatlık listesinde."
+  ],
+  "ky": [
+   [
+    "The Stats Zone",
+    "https://www.thestatszone.com/man-city-vs-tottenham-preview-team-news-prediction-258206"
+   ],
+   [
+    "Squawka",
+    "https://www.squawka.com/us/news/premier-league/match-preview-manchester-city-vs-tottenham-03-01-27-premier-league/"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e20-arsenal-brentford": {
+  "ana": "IYU0.5",
+  "yed": "K1",
+  "sur": "IM11",
+  "ne": "Brentford’un ilk baskıyı aşmak için Thiago’ya uzun oynaması iki tarafa da fırsat verir. Thiago indirirse Schade beklerin arkasına koşar, top Rice’ta kalırsa Arsenal rakibini yerleşmeden yakalar. Brentford’un son sekiz deplasmanının yedisinde ilk yarıda gol çıktı, burada da devreye kadar gol bekliyorum.",
+  "bo": "Thiago’ya yakın oynayacak kanatlar geride kalırsa Brentford çıkamaz ama Arsenal de yerleşmiş bir savunmaya hücum eder.",
+  "hb": [
+   "Lewis-Skelly belinden sakat, Hickey’nin dönüşü henüz net değil."
   ],
   "ky": [
    [
     "FotMob",
-    "https://www.fotmob.com/matches/leeds-united-vs-everton/2fdf72"
+    "https://www.fotmob.com/en-GB/matches/arsenal-vs-brentford/389pak"
+   ],
+   [
+    "Football Fixtures",
+    "https://football-fixtures.co.uk/match/arsenal-vs-brentford-2027-01-05"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4809269/premier-league-referee-appointments-matchweek-20-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e20-brighton-bournemouth": {
+  "ana": "KA11.5",
+  "yed": "CU3.5",
+  "sur": "1&KG",
+  "ne": "Bournemouth önde baskıya gelirse Brighton’ın Gross üzerinden ilk pası çıkarıp doğrudan santrfora gitmesi mümkün. Diğer tarafta Kluivert’in içeri kaçması da Bournemouth’a orta yapmadan ceza sahasına girme şansı veriyor. Bournemouth’un son sekiz deplasmanında da korner sayısı 12’ye ulaşmadı, yine 11’i aşmasını beklemiyorum.",
+  "bo": "Bournemouth erken gol bulup merkezi kapatırsa Brighton’ın bekleri art arda orta yapar, bloklardan korner çıkabilir.",
+  "hb": [
+   "Bournemouth’ta Toth sakat, Hill’in durumu belirsiz.",
+   "Hakem James Bell’in 4,10 kart ortalaması bu sezon yönettiği Championship maçlarından."
+  ],
+  "ky": [
+   [
+    "FotMob",
+    "https://www.fotmob.com/matches/afc-bournemouth-vs-brighton-hove-albion/2y583t"
+   ],
+   [
+    "Football Fixtures",
+    "https://football-fixtures.co.uk/match/brighton-vs-bournemouth-2027-01-05"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4809269/premier-league-referee-appointments-matchweek-20-officials"
+   ],
+   [
+    "Footybunker",
+    "https://footybunker.com/referee/james-bell/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e20-everton-aston-villa": {
+  "ana": "DU0.5",
+  "yed": "CU3.5",
+  "sur": "2&U1.5",
+  "ne": "Everton’ın sol beki Cash’i karşılamaya çıktığında Jackson’ın o taraftaki stoperin dışına yapacağı koşu önemli. McGinn ilk pası oraya çıkarırsa Villa ceza sahasına savunma dönmeden girebilir. Sekiz deplasmanda 18 gol atan Villa’dan en az bir gol bekliyorum.",
+  "bo": "Everton kanat oyuncusuyla Cash’i takip edip bekini stoperin yanında tutarsa Jackson’ın koşu yolu kapanır.",
+  "hb": [
+   "Villa’da Goretzka’nın arka adale sakatlığı sürüyor."
+  ],
+  "ky": [
+   [
+    "FotMob",
+    "https://www.fotmob.com/en-GB/matches/everton-vs-aston-villa/2ykmb4"
    ],
    [
     "Sports Mole",
-    "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html"
+    "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-aston-villa-injury-suspension-list-predicted-xis_612208.html"
    ],
    [
-    "Everton",
-    "https://www.evertonfc.com/news/2026/december/24/garner-misses-out-as-everton-team-news-revealed-for-sunderland-clash/"
+    "Premier League",
+    "https://www.premierleague.com/en/news/4809269/premier-league-referee-appointments-matchweek-20-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e20-nottingham-forest-hull": {
+  "ana": "DA1.5",
+  "yed": "K1",
+  "sur": "1&A3.5",
+  "ne": "Hull sağda Belloumi’yi bire bir bırakmak isterse Ansah’ın yakın direğe koşup stoperi sürüklemesi gerekiyor. Forest kanat bekine arkadan destek verebildiğinde Belloumi’nin içeri dönüp şut atacağı açı daralır. Forest sekiz iç saha maçının yedisinde en fazla bir gol yedi, Hull’ı da bir golde tutabilir.",
+  "bo": "Hull oyunu hızla Thomas’ın tarafına çevirirse Forest’ın uzak kanat beki yetişemeyebilir ve Ansah arka direkte boş kalabilir.",
+  "hb": [
+   "Forest’ta Wood’un arka adale sakatlığı var."
+  ],
+  "ky": [
+   [
+    "FotMob",
+    "https://www.fotmob.com/matches/hull-city-vs-nottingham-forest/2y0dbc"
+   ],
+   [
+    "Football Fixtures",
+    "https://football-fixtures.co.uk/match/nott-m-forest-vs-hull-city-2027-01-05"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4809269/premier-league-referee-appointments-matchweek-20-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
+   ]
+  ],
+  "yazan": "Codex"
+ },
+ "e20-sunderland-liverpool": {
+  "ana": "EA1.5",
+  "yed": "CU3.5",
+  "sur": "IM22",
+  "ne": "Isidor’un savunma arkasına koşabilmesi için Le Fée’nin topu yüzü kaleye dönük alması lazım. Mac Allister onu sırtı dönük yakalarsa Sunderland’in çıkışı uzun topa kalır. Sunderland evinde sekiz maçta altı gol attı, Liverpool karşısında da bir golü aşmasını beklemiyorum.",
+  "bo": "Liverpool iki bekini birden ileri gönderirken merkezde top kaybederse Le Fée tek pasla Isidor’u kaleciyle karşı karşıya bırakabilir.",
+  "hb": [
+   "Sunderland’de Brobbey ve Xhaka, Liverpool’da Bradley sakatlık listesinde."
+  ],
+  "ky": [
+   [
+    "FotMob",
+    "https://www.fotmob.com/en-GB/matches/sunderland-vs-liverpool/2fa48t"
+   ],
+   [
+    "Forecast.zone",
+    "https://forecast.zone/match/sunderland-vs-liverpool-2027-01-05-fnfh3bgk"
+   ],
+   [
+    "Premier League",
+    "https://www.premierleague.com/en/news/4809269/premier-league-referee-appointments-matchweek-20-officials"
+   ],
+   [
+    "Balonario",
+    "https://balonario.com/en/referees/premier-league/"
    ]
   ],
   "yazan": "Codex"

@@ -78,5 +78,65 @@
  "e18-ipswich-chelsea": [
   "Darren England",
   3.9
+ ],
+ "e19-leeds-everton": [
+  "Farai Hallam",
+  4.4
+ ],
+ "e19-brighton-manchester-united": [
+  "Paul Tierney",
+  4.12
+ ],
+ "e19-arsenal-ipswich": [
+  "Rob Jones",
+  3.67
+ ],
+ "e19-brentford-crystal-palace": [
+  "Lewis Smith",
+  4
+ ],
+ "e19-liverpool-coventry": [
+  "Tony Harrington",
+  4.57
+ ],
+ "e19-nottingham-forest-fulham": [
+  "Jarred Gillett",
+  5.09
+ ],
+ "e19-sunderland-hull": [
+  "Sam Barrott",
+  4
+ ],
+ "e19-bournemouth-aston-villa": [
+  "Simon Hooper",
+  5.86
+ ],
+ "e19-chelsea-newcastle": [
+  "Chris Kavanagh",
+  4.5
+ ],
+ "e19-manchester-city-tottenham": [
+  "Andy Madley",
+  4.25
+ ],
+ "e20-arsenal-brentford": [
+  "Peter Bankes",
+  5.33
+ ],
+ "e20-brighton-bournemouth": [
+  "James Bell",
+  4.1
+ ],
+ "e20-everton-aston-villa": [
+  "Stuart Attwell",
+  5.6
+ ],
+ "e20-nottingham-forest-hull": [
+  "Rob Jones",
+  3.67
+ ],
+ "e20-sunderland-liverpool": [
+  "Craig Pawson",
+  3.3
  ]
 }
