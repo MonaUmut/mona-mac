@@ -445,7 +445,7 @@ null
 1.28,
 2.13
 ],
-"z": "2027-01-01T07:07Z"
+"z": "2027-01-01T10:57Z"
 },
 "e19-brighton-manchester-united": {
 "k": 3,
@@ -470,6 +470,131 @@ null
 1.17,
 2.63
 ],
-"z": "2027-01-01T07:07Z"
+"z": "2027-01-01T10:57Z"
+},
+"e19-arsenal-ipswich": {
+"k": 3,
+"m": "Arsenal - Ipswich",
+"ad": "Arsenal 1,5 gol üstü",
+"t": "2027-01-02T18:00",
+"ana": "EU1.5",
+"yed": "IYDY",
+"sur": "1&KG",
+"p": [
+0.786,
+0.763,
+0.337
+],
+"o": [
+null,
+null,
+null
+],
+"i": [
+1.08,
+1.12,
+2.45
+],
+"z": "2027-01-01T10:57Z"
+},
+"e19-brentford-crystal-palace": {
+"k": 3,
+"m": "Brentford - Crystal Palace",
+"ad": "Brentford en az bir yarıyı kazanır",
+"t": "2027-01-02T18:00",
+"ana": "EYK",
+"yed": "K1",
+"sur": "IM11",
+"p": [
+0.745,
+0.706,
+0.384
+],
+"o": [
+null,
+null,
+2.33
+],
+"i": [
+1.14,
+1.17,
+2.16
+],
+"z": "2027-01-01T10:57Z"
+},
+"e19-liverpool-coventry": {
+"k": 3,
+"m": "Liverpool - Coventry",
+"ad": "Coventry 1,5 gol altı",
+"t": "2027-01-02T18:00",
+"ana": "DA1.5",
+"yed": "IYEU",
+"sur": "1&KG",
+"p": [
+0.782,
+0.731,
+0.411
+],
+"o": [
+null,
+null,
+null
+],
+"i": [
+1.09,
+1.17,
+2.01
+],
+"z": "2027-01-01T10:57Z"
+},
+"e19-nottingham-forest-fulham": {
+"k": 3,
+"m": "Nottingham Forest - Fulham",
+"ad": "Fulham 1,5 gol altı",
+"t": "2027-01-02T18:00",
+"ana": "DA1.5",
+"yed": "KA11.5",
+"sur": "DA0.5",
+"p": [
+0.713,
+0.74,
+0.339
+],
+"o": [
+null,
+null,
+null
+],
+"i": [
+1.19,
+1.12,
+2.51
+],
+"z": "2027-01-01T10:57Z"
+},
+"e19-sunderland-hull": {
+"k": 3,
+"m": "Sunderland - Hull",
+"ad": "3,5 gol altı",
+"t": "2027-01-02T18:00",
+"ana": "A3.5",
+"yed": "KA11.5",
+"sur": "DA0.5",
+"p": [
+0.765,
+0.726,
+0.355
+],
+"o": [
+1.22,
+null,
+null
+],
+"i": [
+1.12,
+1.14,
+2.4
+],
+"z": "2027-01-01T10:57Z"
 }
 }
