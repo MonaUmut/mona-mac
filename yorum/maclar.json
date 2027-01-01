@@ -3,25 +3,25 @@
   "id": "e19-leeds-everton",
   "mac": "Leeds - Everton",
   "saat_tr": "2027-01-01 23:00",
-  "hakem": null,
+  "hakem": "Farai Hallam",
   "yorum_var": true,
-  "oran_var": false,
+  "oran_var": true,
   "takim_korneri_cizgisi": [
    5.5,
    3.5
   ],
   "beklenen": {
    "gol": [
-    1.62,
-    0.92
+    1.57,
+    0.88
    ],
    "korner": [
-    6.0,
-    3.7
+    5.9,
+    3.9
    ],
    "kart": [
-    1.7,
-    2.4
+    1.8,
+    2.5
    ]
   },
   "motor_onerisi": {
@@ -33,41 +33,49 @@
    {
     "kod": "EU0.5",
     "ad": "Leeds gol atar",
-    "olasilik": 0.81,
+    "olasilik": 0.8,
     "lig_ortalamasi": 0.78,
-    "iddaa_normali": 1.05,
+    "iddaa_normali": 1.06,
     "ev_ve_deplasman_tekrari": "7/8 ev, 6/8 deplasman"
    },
    {
     "kod": "DA1.5",
     "ad": "Everton 1,5 gol altı",
-    "olasilik": 0.74,
+    "olasilik": 0.75,
     "lig_ortalamasi": 0.61,
-    "iddaa_normali": 1.15,
+    "iddaa_normali": 1.13,
     "ev_ve_deplasman_tekrari": "8/8 ev, 7/8 deplasman"
    },
    {
     "kod": "A3.5",
     "ad": "3,5 gol altı",
-    "olasilik": 0.73,
+    "olasilik": 0.75,
     "lig_ortalamasi": 0.65,
     "iddaa_normali": 1.15,
     "ev_ve_deplasman_tekrari": "7/8 ev, 6/8 deplasman"
+   },
+   {
+    "kod": "IYA1.5",
+    "ad": "İlk yarı 1,5 gol altı",
+    "olasilik": 0.69,
+    "lig_ortalamasi": 0.63,
+    "iddaa_normali": 1.24,
+    "ev_ve_deplasman_tekrari": "6/8 ev, 7/8 deplasman"
    },
    {
     "kod": "KA11.5",
     "ad": "11,5 korner altı",
     "olasilik": 0.7,
     "lig_ortalamasi": 0.66,
-    "iddaa_normali": 1.18,
+    "iddaa_normali": 1.19,
     "ev_ve_deplasman_tekrari": "7/8 ev, 5/8 deplasman"
    },
    {
-    "kod": "IYA1.5",
-    "ad": "İlk yarı 1,5 gol altı",
-    "olasilik": 0.68,
-    "lig_ortalamasi": 0.63,
-    "iddaa_normali": 1.24,
+    "kod": "IYDY",
+    "ad": "Everton ilk yarıda gol atamaz",
+    "olasilik": 0.67,
+    "lig_ortalamasi": 0.58,
+    "iddaa_normali": 1.27,
     "ev_ve_deplasman_tekrari": "6/8 ev, 7/8 deplasman"
    },
    {
@@ -75,31 +83,23 @@
     "ad": "Leeds en az bir yarıyı kazanır",
     "olasilik": 0.67,
     "lig_ortalamasi": 0.59,
-    "iddaa_normali": 1.27,
+    "iddaa_normali": 1.28,
     "ev_ve_deplasman_tekrari": "7/8 ev, 5/8 deplasman"
    },
    {
     "kod": "K1",
     "ad": "En çok korner: Leeds",
-    "olasilik": 0.66,
+    "olasilik": 0.65,
     "lig_ortalamasi": 0.54,
-    "iddaa_normali": 1.26,
+    "iddaa_normali": 1.36,
     "ev_ve_deplasman_tekrari": "5/8 ev, 5/8 deplasman"
-   },
-   {
-    "kod": "IYDY",
-    "ad": "Everton ilk yarıda gol atamaz",
-    "olasilik": 0.66,
-    "lig_ortalamasi": 0.58,
-    "iddaa_normali": 1.29,
-    "ev_ve_deplasman_tekrari": "6/8 ev, 7/8 deplasman"
    },
    {
     "kod": "KA10.5",
     "ad": "10,5 korner altı",
     "olasilik": 0.58,
     "lig_ortalamasi": 0.53,
-    "iddaa_normali": 1.43,
+    "iddaa_normali": 1.44,
     "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
    }
   ],
@@ -107,33 +107,33 @@
    {
     "kod": "DA0.5",
     "ad": "Everton gol atamaz",
-    "olasilik": 0.36,
+    "olasilik": 0.38,
     "lig_ortalamasi": 0.25,
-    "iddaa_normali": 2.34,
+    "iddaa_normali": 2.26,
     "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
    },
    {
     "kod": "1&A3.5",
     "ad": "Leeds kazanır, 3,5 gol altı",
-    "olasilik": 0.38,
+    "olasilik": 0.39,
     "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.18,
+    "iddaa_normali": 2.13,
     "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
    },
    {
     "kod": "I2A",
     "ad": "İki yarıda da 1,5 gol altı",
-    "olasilik": 0.39,
+    "olasilik": 0.41,
     "lig_ortalamasi": 0.3,
-    "iddaa_normali": 2.17,
+    "iddaa_normali": 2.07,
     "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
    },
    {
     "kod": "IYA0.5",
     "ad": "İlk yarı 0,5 gol altı",
-    "olasilik": 0.32,
+    "olasilik": 0.33,
     "lig_ortalamasi": 0.26,
-    "iddaa_normali": 2.56,
+    "iddaa_normali": 2.52,
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    },
    {
@@ -147,42 +147,42 @@
    {
     "kod": "Y21",
     "ad": "İkinci yarı sonucu 1",
-    "olasilik": 0.42,
+    "olasilik": 0.41,
     "lig_ortalamasi": 0.36,
-    "iddaa_normali": 2.0,
+    "iddaa_normali": 2.02,
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "Y2X",
+    "ad": "İkinci yarı sonucu X",
+    "olasilik": 0.37,
+    "lig_ortalamasi": 0.33,
+    "iddaa_normali": 2.26,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
    },
    {
     "kod": "KA8.5",
     "ad": "8,5 korner altı",
     "olasilik": 0.35,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.36,
+    "iddaa_normali": 2.4,
     "ev_ve_deplasman_tekrari": "4/8 ev, 2/8 deplasman"
-   },
-   {
-    "kod": "1&U1.5",
-    "ad": "Leeds kazanır, 1,5 gol üstü",
-    "olasilik": 0.41,
-    "lig_ortalamasi": 0.37,
-    "iddaa_normali": 1.99,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    },
    {
     "kod": "IY1",
     "ad": "İlk yarı sonucu 1",
     "olasilik": 0.4,
     "lig_ortalamasi": 0.36,
-    "iddaa_normali": 2.24,
+    "iddaa_normali": 2.28,
     "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
    },
    {
-    "kod": "Y2X",
-    "ad": "İkinci yarı sonucu X",
-    "olasilik": 0.36,
-    "lig_ortalamasi": 0.33,
-    "iddaa_normali": 2.28,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
+    "kod": "1&U1.5",
+    "ad": "Leeds kazanır, 1,5 gol üstü",
+    "olasilik": 0.41,
+    "lig_ortalamasi": 0.37,
+    "iddaa_normali": 2.03,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    }
   ],
   "ev": {
@@ -570,9 +570,9 @@
   "id": "e19-brighton-manchester-united",
   "mac": "Brighton - Manchester United",
   "saat_tr": "2027-01-02 15:30",
-  "hakem": null,
-  "yorum_var": false,
-  "oran_var": false,
+  "hakem": "Paul Tierney",
+  "yorum_var": true,
+  "oran_var": true,
   "takim_korneri_cizgisi": [
    5.5,
    3.5
@@ -583,12 +583,12 @@
     1.27
    ],
    "korner": [
-    6.0,
+    5.9,
     3.9
    ],
    "kart": [
     2.3,
-    2.4
+    2.5
    ]
   },
   "motor_onerisi": {
@@ -602,7 +602,7 @@
     "ad": "İlk yarı 0,5 gol üstü",
     "olasilik": 0.77,
     "lig_ortalamasi": 0.74,
-    "iddaa_normali": 1.16,
+    "iddaa_normali": 1.17,
     "ev_ve_deplasman_tekrari": "8/8 ev, 5/8 deplasman"
    },
    {
@@ -616,26 +616,26 @@
    {
     "kod": "KA11.5",
     "ad": "11,5 korner altı",
-    "olasilik": 0.69,
+    "olasilik": 0.71,
     "lig_ortalamasi": 0.66,
-    "iddaa_normali": 1.2,
+    "iddaa_normali": 1.17,
     "ev_ve_deplasman_tekrari": "5/8 ev, 5/8 deplasman"
-   },
-   {
-    "kod": "K1",
-    "ad": "En çok korner: Brighton",
-    "olasilik": 0.65,
-    "lig_ortalamasi": 0.54,
-    "iddaa_normali": 1.28,
-    "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
    },
    {
     "kod": "CU3.5",
     "ad": "3,5 kart üstü",
-    "olasilik": 0.66,
+    "olasilik": 0.67,
     "lig_ortalamasi": 0.6,
-    "iddaa_normali": 1.25,
+    "iddaa_normali": 1.23,
     "ev_ve_deplasman_tekrari": "6/8 ev, 5/8 deplasman"
+   },
+   {
+    "kod": "K1",
+    "ad": "En çok korner: Brighton",
+    "olasilik": 0.64,
+    "lig_ortalamasi": 0.54,
+    "iddaa_normali": 1.28,
+    "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
    },
    {
     "kod": "DA1.5",
@@ -658,7 +658,7 @@
     "ad": "Karşılıklı gol var",
     "olasilik": 0.62,
     "lig_ortalamasi": 0.58,
-    "iddaa_normali": 1.36,
+    "iddaa_normali": 1.37,
     "ev_ve_deplasman_tekrari": "2/8 ev, 6/8 deplasman"
    },
    {
@@ -680,9 +680,9 @@
    {
     "kod": "KA10.5",
     "ad": "10,5 korner altı",
-    "olasilik": 0.57,
+    "olasilik": 0.58,
     "lig_ortalamasi": 0.53,
-    "iddaa_normali": 1.46,
+    "iddaa_normali": 1.42,
     "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    }
   ],
@@ -712,6 +712,14 @@
     "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
    },
    {
+    "kod": "CU5.5",
+    "ad": "5,5 kart üstü",
+    "olasilik": 0.31,
+    "lig_ortalamasi": 0.24,
+    "iddaa_normali": 2.67,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
+   },
+   {
     "kod": "E2Y",
     "ad": "Brighton iki yarıda da gol atar",
     "olasilik": 0.38,
@@ -724,16 +732,24 @@
     "ad": "İY/MS 1/1",
     "olasilik": 0.33,
     "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.55,
+    "iddaa_normali": 2.51,
     "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
    },
    {
-    "kod": "CU5.5",
-    "ad": "5,5 kart üstü",
-    "olasilik": 0.29,
-    "lig_ortalamasi": 0.24,
-    "iddaa_normali": 2.79,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
+    "kod": "KA8.5",
+    "ad": "8,5 korner altı",
+    "olasilik": 0.35,
+    "lig_ortalamasi": 0.31,
+    "iddaa_normali": 2.34,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "C1",
+    "ad": "En çok kart: Brighton",
+    "olasilik": 0.33,
+    "lig_ortalamasi": 0.29,
+    "iddaa_normali": 2.49,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
     "kod": "U3.5",
@@ -744,28 +760,12 @@
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    },
    {
-    "kod": "C1",
-    "ad": "En çok kart: Brighton",
-    "olasilik": 0.33,
-    "lig_ortalamasi": 0.29,
-    "iddaa_normali": 2.52,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
-   },
-   {
     "kod": "IYU1.5",
     "ad": "İlk yarı 1,5 gol üstü",
     "olasilik": 0.41,
     "lig_ortalamasi": 0.37,
     "iddaa_normali": 2.05,
     "ev_ve_deplasman_tekrari": "4/8 ev, 2/8 deplasman"
-   },
-   {
-    "kod": "1&A3.5",
-    "ad": "Brighton kazanır, 3,5 gol altı",
-    "olasilik": 0.31,
-    "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.7,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    }
   ],
   "ev": {
@@ -1155,9 +1155,9 @@
   "id": "e19-arsenal-ipswich",
   "mac": "Arsenal - Ipswich",
   "saat_tr": "2027-01-02 18:00",
-  "hakem": null,
-  "yorum_var": false,
-  "oran_var": false,
+  "hakem": "Rob Jones",
+  "yorum_var": true,
+  "oran_var": true,
   "takim_korneri_cizgisi": [
    6.5,
    2.5
@@ -1168,12 +1168,12 @@
     0.54
    ],
    "korner": [
-    7.7,
+    7.4,
     2.7
    ],
    "kart": [
     1.1,
-    2.5
+    2.4
    ]
   },
   "motor_onerisi": {
@@ -1225,9 +1225,9 @@
    {
     "kod": "C2",
     "ad": "En çok kart: Ipswich",
-    "olasilik": 0.7,
+    "olasilik": 0.71,
     "lig_ortalamasi": 0.47,
-    "iddaa_normali": 1.17,
+    "iddaa_normali": 1.16,
     "ev_ve_deplasman_tekrari": "6/8 ev, 5/8 deplasman"
    },
    {
@@ -1237,6 +1237,14 @@
     "lig_ortalamasi": 0.36,
     "iddaa_normali": 1.3,
     "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
+   },
+   {
+    "kod": "CA4.5",
+    "ad": "4,5 kart altı",
+    "olasilik": 0.69,
+    "lig_ortalamasi": 0.59,
+    "iddaa_normali": 1.18,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
    },
    {
     "kod": "IY1",
@@ -1263,28 +1271,20 @@
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
    },
    {
-    "kod": "CA4.5",
-    "ad": "4,5 kart altı",
-    "olasilik": 0.67,
-    "lig_ortalamasi": 0.59,
-    "iddaa_normali": 1.23,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
-   },
-   {
-    "kod": "KEU6.5",
-    "ad": "Arsenal 6,5 korner üstü",
-    "olasilik": 0.6,
-    "lig_ortalamasi": 0.36,
-    "iddaa_normali": 1.38,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
-   },
-   {
     "kod": "IM11",
     "ad": "İY/MS 1/1",
     "olasilik": 0.59,
     "lig_ortalamasi": 0.27,
     "iddaa_normali": 1.42,
     "ev_ve_deplasman_tekrari": "3/8 ev, 6/8 deplasman"
+   },
+   {
+    "kod": "KEU6.5",
+    "ad": "Arsenal 6,5 korner üstü",
+    "olasilik": 0.58,
+    "lig_ortalamasi": 0.36,
+    "iddaa_normali": 1.42,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
     "kod": "E2Y",
@@ -1315,9 +1315,9 @@
    {
     "kod": "CA2.5",
     "ad": "2,5 kart altı",
-    "olasilik": 0.29,
+    "olasilik": 0.32,
     "lig_ortalamasi": 0.23,
-    "iddaa_normali": 2.82,
+    "iddaa_normali": 2.57,
     "ev_ve_deplasman_tekrari": "2/8 ev, 1/8 deplasman"
    },
    {
@@ -1329,51 +1329,43 @@
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    },
    {
-    "kod": "KU11.5",
-    "ad": "11,5 korner üstü",
-    "olasilik": 0.36,
-    "lig_ortalamasi": 0.34,
-    "iddaa_normali": 2.31,
-    "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
-   },
-   {
-    "kod": "KA9.5",
-    "ad": "9,5 korner altı",
-    "olasilik": 0.41,
-    "lig_ortalamasi": 0.42,
-    "iddaa_normali": 2.04,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 5/8 deplasman"
-   },
-   {
     "kod": "KA8.5",
     "ad": "8,5 korner altı",
-    "olasilik": 0.29,
+    "olasilik": 0.32,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.83,
+    "iddaa_normali": 2.57,
     "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
    },
    {
-    "kod": "CU4.5",
-    "ad": "4,5 kart üstü",
+    "kod": "KU11.5",
+    "ad": "11,5 korner üstü",
     "olasilik": 0.33,
-    "lig_ortalamasi": 0.41,
-    "iddaa_normali": 2.46,
-    "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
+    "lig_ortalamasi": 0.34,
+    "iddaa_normali": 2.53,
+    "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
    },
    {
     "kod": "A2.5",
     "ad": "2,5 gol altı",
     "olasilik": 0.33,
     "lig_ortalamasi": 0.42,
-    "iddaa_normali": 2.54,
+    "iddaa_normali": 2.52,
     "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "CU4.5",
+    "ad": "4,5 kart üstü",
+    "olasilik": 0.31,
+    "lig_ortalamasi": 0.41,
+    "iddaa_normali": 2.68,
+    "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
    },
    {
     "kod": "KEA6.5",
     "ad": "Arsenal 6,5 korner altı",
-    "olasilik": 0.4,
+    "olasilik": 0.42,
     "lig_ortalamasi": 0.64,
-    "iddaa_normali": 2.07,
+    "iddaa_normali": 1.98,
     "ev_ve_deplasman_tekrari": "5/8 ev, 6/8 deplasman"
    }
   ],
@@ -1765,20 +1757,20 @@
   "id": "e19-brentford-crystal-palace",
   "mac": "Brentford - Crystal Palace",
   "saat_tr": "2027-01-02 18:00",
-  "hakem": null,
-  "yorum_var": false,
-  "oran_var": false,
+  "hakem": "Lewis Smith",
+  "yorum_var": true,
+  "oran_var": true,
   "takim_korneri_cizgisi": [
    6.5,
    3.5
   ],
   "beklenen": {
    "gol": [
-    2.1,
-    1.07
+    2.09,
+    1.05
    ],
    "korner": [
-    6.6,
+    6.4,
     3.7
    ],
    "kart": [
@@ -1811,9 +1803,9 @@
    {
     "kod": "K1",
     "ad": "En çok korner: Brentford",
-    "olasilik": 0.7,
+    "olasilik": 0.71,
     "lig_ortalamasi": 0.54,
-    "iddaa_normali": 1.18,
+    "iddaa_normali": 1.17,
     "ev_ve_deplasman_tekrari": "3/8 ev, 7/8 deplasman"
    },
    {
@@ -1821,29 +1813,29 @@
     "ad": "Crystal Palace 1,5 gol altı",
     "olasilik": 0.71,
     "lig_ortalamasi": 0.61,
-    "iddaa_normali": 1.21,
+    "iddaa_normali": 1.2,
     "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
+   },
+   {
+    "kod": "CA4.5",
+    "ad": "4,5 kart altı",
+    "olasilik": 0.65,
+    "lig_ortalamasi": 0.59,
+    "iddaa_normali": 1.27,
+    "ev_ve_deplasman_tekrari": "5/8 ev, 5/8 deplasman"
    },
    {
     "kod": "EU1.5",
     "ad": "Brentford 1,5 gol üstü",
     "olasilik": 0.62,
     "lig_ortalamasi": 0.49,
-    "iddaa_normali": 1.36,
+    "iddaa_normali": 1.37,
     "ev_ve_deplasman_tekrari": "3/8 ev, 7/8 deplasman"
-   },
-   {
-    "kod": "CA4.5",
-    "ad": "4,5 kart altı",
-    "olasilik": 0.64,
-    "lig_ortalamasi": 0.59,
-    "iddaa_normali": 1.28,
-    "ev_ve_deplasman_tekrari": "5/8 ev, 5/8 deplasman"
    },
    {
     "kod": "IYDY",
     "ad": "Crystal Palace ilk yarıda gol atamaz",
-    "olasilik": 0.63,
+    "olasilik": 0.64,
     "lig_ortalamasi": 0.58,
     "iddaa_normali": 1.34,
     "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
@@ -1853,23 +1845,15 @@
     "ad": "Brentford ilk yarıda gol atar",
     "olasilik": 0.62,
     "lig_ortalamasi": 0.52,
-    "iddaa_normali": 1.37,
+    "iddaa_normali": 1.38,
     "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
-   },
-   {
-    "kod": "U2.5",
-    "ad": "2,5 gol üstü",
-    "olasilik": 0.6,
-    "lig_ortalamasi": 0.58,
-    "iddaa_normali": 1.4,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 6/8 deplasman"
    },
    {
     "kod": "C2",
     "ad": "En çok kart: Crystal Palace",
-    "olasilik": 0.58,
+    "olasilik": 0.59,
     "lig_ortalamasi": 0.47,
-    "iddaa_normali": 1.42,
+    "iddaa_normali": 1.4,
     "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    }
   ],
@@ -1879,7 +1863,7 @@
     "ad": "İY/MS 1/1",
     "olasilik": 0.38,
     "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.21,
+    "iddaa_normali": 2.16,
     "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
    },
    {
@@ -1887,39 +1871,39 @@
     "ad": "Brentford 2,5 gol üstü",
     "olasilik": 0.33,
     "lig_ortalamasi": 0.23,
-    "iddaa_normali": 2.59,
+    "iddaa_normali": 2.62,
     "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
    },
    {
     "kod": "1&KG",
     "ad": "Brentford kazanır, karşılıklı gol",
-    "olasilik": 0.33,
+    "olasilik": 0.32,
     "lig_ortalamasi": 0.23,
-    "iddaa_normali": 2.53,
+    "iddaa_normali": 2.56,
     "ev_ve_deplasman_tekrari": "0/8 ev, 2/8 deplasman"
-   },
-   {
-    "kod": "E2Y",
-    "ad": "Brentford iki yarıda da gol atar",
-    "olasilik": 0.41,
-    "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.09,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
    },
    {
     "kod": "1&A3.5",
     "ad": "Brentford kazanır, 3,5 gol altı",
-    "olasilik": 0.35,
+    "olasilik": 0.36,
     "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.32,
+    "iddaa_normali": 2.3,
     "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
+   },
+   {
+    "kod": "E2Y",
+    "ad": "Brentford iki yarıda da gol atar",
+    "olasilik": 0.4,
+    "lig_ortalamasi": 0.31,
+    "iddaa_normali": 2.1,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
    },
    {
     "kod": "DA0.5",
     "ad": "Crystal Palace gol atamaz",
     "olasilik": 0.33,
     "lig_ortalamasi": 0.25,
-    "iddaa_normali": 2.57,
+    "iddaa_normali": 2.54,
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    },
    {
@@ -1931,14 +1915,6 @@
     "ev_ve_deplasman_tekrari": "2/8 ev, 5/8 deplasman"
    },
    {
-    "kod": "U3.5",
-    "ad": "3,5 gol üstü",
-    "olasilik": 0.37,
-    "lig_ortalamasi": 0.35,
-    "iddaa_normali": 2.18,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 5/8 deplasman"
-   },
-   {
     "kod": "YG1",
     "ad": "İlk yarıda daha çok gol",
     "olasilik": 0.3,
@@ -1947,12 +1923,20 @@
     "ev_ve_deplasman_tekrari": "0/8 ev, 3/8 deplasman"
    },
    {
-    "kod": "KU11.5",
-    "ad": "11,5 korner üstü",
-    "olasilik": 0.34,
-    "lig_ortalamasi": 0.34,
-    "iddaa_normali": 2.42,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 4/8 deplasman"
+    "kod": "U3.5",
+    "ad": "3,5 gol üstü",
+    "olasilik": 0.37,
+    "lig_ortalamasi": 0.35,
+    "iddaa_normali": 2.18,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 5/8 deplasman"
+   },
+   {
+    "kod": "KA8.5",
+    "ad": "8,5 korner altı",
+    "olasilik": 0.32,
+    "lig_ortalamasi": 0.31,
+    "iddaa_normali": 2.61,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    }
   ],
   "ev": {
@@ -2340,39 +2324,39 @@
   "id": "e19-liverpool-coventry",
   "mac": "Liverpool - Coventry",
   "saat_tr": "2027-01-02 18:00",
-  "hakem": null,
-  "yorum_var": false,
-  "oran_var": false,
+  "hakem": "Tony Harrington",
+  "yorum_var": true,
+  "oran_var": true,
   "takim_korneri_cizgisi": [
    6.5,
    3.5
   ],
   "beklenen": {
    "gol": [
-    2.89,
-    0.81
+    2.88,
+    0.79
    ],
    "korner": [
-    7.5,
+    7.4,
     3.2
    ],
    "kart": [
-    1.4,
-    2.0
+    1.5,
+    2.1
    ]
   },
   "motor_onerisi": {
-   "ana": "DA1.5",
-   "yed": "IYEU",
+   "ana": "IYEU",
+   "yed": "1&U1.5",
    "sur": "1&KG"
   },
   "ana_ve_yedek_adaylari": [
    {
     "kod": "K1",
     "ad": "En çok korner: Liverpool",
-    "olasilik": 0.79,
+    "olasilik": 0.81,
     "lig_ortalamasi": 0.54,
-    "iddaa_normali": 1.04,
+    "iddaa_normali": 1.03,
     "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
    },
    {
@@ -2396,7 +2380,7 @@
     "ad": "Liverpool ilk yarıda gol atar",
     "olasilik": 0.73,
     "lig_ortalamasi": 0.52,
-    "iddaa_normali": 1.16,
+    "iddaa_normali": 1.17,
     "ev_ve_deplasman_tekrari": "4/8 ev, 6/8 deplasman"
    },
    {
@@ -2410,23 +2394,15 @@
    {
     "kod": "U2.5",
     "ad": "2,5 gol üstü",
-    "olasilik": 0.71,
+    "olasilik": 0.7,
     "lig_ortalamasi": 0.58,
     "iddaa_normali": 1.22,
     "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    },
    {
-    "kod": "CA4.5",
-    "ad": "4,5 kart altı",
-    "olasilik": 0.71,
-    "lig_ortalamasi": 0.59,
-    "iddaa_normali": 1.16,
-    "ev_ve_deplasman_tekrari": "5/8 ev, 8/8 deplasman"
-   },
-   {
     "kod": "KU8.5",
     "ad": "8,5 korner üstü",
-    "olasilik": 0.73,
+    "olasilik": 0.72,
     "lig_ortalamasi": 0.69,
     "iddaa_normali": 1.14,
     "ev_ve_deplasman_tekrari": "7/8 ev, 5/8 deplasman"
@@ -2434,26 +2410,34 @@
    {
     "kod": "IYDY",
     "ad": "Coventry ilk yarıda gol atamaz",
-    "olasilik": 0.69,
+    "olasilik": 0.7,
     "lig_ortalamasi": 0.58,
-    "iddaa_normali": 1.23,
+    "iddaa_normali": 1.22,
     "ev_ve_deplasman_tekrari": "6/8 ev, 8/8 deplasman"
    },
    {
-    "kod": "1&U2.5",
-    "ad": "Liverpool kazanır, 2,5 gol üstü",
-    "olasilik": 0.62,
-    "lig_ortalamasi": 0.3,
-    "iddaa_normali": 1.33,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 5/8 deplasman"
+    "kod": "CA4.5",
+    "ad": "4,5 kart altı",
+    "olasilik": 0.68,
+    "lig_ortalamasi": 0.59,
+    "iddaa_normali": 1.21,
+    "ev_ve_deplasman_tekrari": "5/8 ev, 8/8 deplasman"
    },
    {
     "kod": "Y21",
     "ad": "İkinci yarı sonucu 1",
     "olasilik": 0.62,
     "lig_ortalamasi": 0.36,
-    "iddaa_normali": 1.37,
+    "iddaa_normali": 1.38,
     "ev_ve_deplasman_tekrari": "2/8 ev, 4/8 deplasman"
+   },
+   {
+    "kod": "1&U2.5",
+    "ad": "Liverpool kazanır, 2,5 gol üstü",
+    "olasilik": 0.62,
+    "lig_ortalamasi": 0.3,
+    "iddaa_normali": 1.34,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 5/8 deplasman"
    },
    {
     "kod": "IY1",
@@ -2466,33 +2450,25 @@
    {
     "kod": "KDA3.5",
     "ad": "Coventry 3,5 korner altı",
-    "olasilik": 0.59,
+    "olasilik": 0.61,
     "lig_ortalamasi": 0.38,
-    "iddaa_normali": 1.4,
+    "iddaa_normali": 1.36,
     "ev_ve_deplasman_tekrari": "3/8 ev, 5/8 deplasman"
    },
    {
     "kod": "KEU6.5",
     "ad": "Liverpool 6,5 korner üstü",
-    "olasilik": 0.57,
+    "olasilik": 0.59,
     "lig_ortalamasi": 0.36,
-    "iddaa_normali": 1.44,
+    "iddaa_normali": 1.41,
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
-   },
-   {
-    "kod": "E2Y",
-    "ad": "Liverpool iki yarıda da gol atar",
-    "olasilik": 0.55,
-    "lig_ortalamasi": 0.31,
-    "iddaa_normali": 1.54,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    },
    {
     "kod": "KU9.5",
     "ad": "9,5 korner üstü",
     "olasilik": 0.61,
     "lig_ortalamasi": 0.58,
-    "iddaa_normali": 1.35,
+    "iddaa_normali": 1.36,
     "ev_ve_deplasman_tekrari": "7/8 ev, 3/8 deplasman"
    }
   ],
@@ -2500,41 +2476,41 @@
    {
     "kod": "1&KG",
     "ad": "Liverpool kazanır, karşılıklı gol",
-    "olasilik": 0.42,
+    "olasilik": 0.41,
     "lig_ortalamasi": 0.23,
-    "iddaa_normali": 1.98,
+    "iddaa_normali": 2.01,
     "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
    },
    {
     "kod": "DA0.5",
     "ad": "Coventry gol atamaz",
-    "olasilik": 0.4,
+    "olasilik": 0.41,
     "lig_ortalamasi": 0.25,
-    "iddaa_normali": 2.11,
+    "iddaa_normali": 2.08,
     "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
-   },
-   {
-    "kod": "CA2.5",
-    "ad": "2,5 kart altı",
-    "olasilik": 0.33,
-    "lig_ortalamasi": 0.23,
-    "iddaa_normali": 2.45,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    },
    {
     "kod": "1&A3.5",
     "ad": "Liverpool kazanır, 3,5 gol altı",
-    "olasilik": 0.36,
+    "olasilik": 0.37,
     "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.26,
+    "iddaa_normali": 2.24,
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "CA2.5",
+    "ad": "2,5 kart altı",
+    "olasilik": 0.3,
+    "lig_ortalamasi": 0.23,
+    "iddaa_normali": 2.69,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    },
    {
     "kod": "KU11.5",
     "ad": "11,5 korner üstü",
     "olasilik": 0.38,
     "lig_ortalamasi": 0.34,
-    "iddaa_normali": 2.18,
+    "iddaa_normali": 2.2,
     "ev_ve_deplasman_tekrari": "5/8 ev, 2/8 deplasman"
    },
    {
@@ -2550,7 +2526,7 @@
     "ad": "İkinci yarı karşılıklı gol var",
     "olasilik": 0.28,
     "lig_ortalamasi": 0.29,
-    "iddaa_normali": 2.75,
+    "iddaa_normali": 2.8,
     "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
    },
    {
@@ -2558,24 +2534,24 @@
     "ad": "9,5 korner altı",
     "olasilik": 0.39,
     "lig_ortalamasi": 0.42,
-    "iddaa_normali": 2.13,
+    "iddaa_normali": 2.11,
     "ev_ve_deplasman_tekrari": "1/8 ev, 5/8 deplasman"
    },
    {
     "kod": "G23",
     "ad": "Toplam gol 2-3",
-    "olasilik": 0.4,
+    "olasilik": 0.41,
     "lig_ortalamasi": 0.47,
-    "iddaa_normali": 2.08,
+    "iddaa_normali": 2.07,
     "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
    },
    {
-    "kod": "IYDU",
-    "ad": "Coventry ilk yarıda gol atar",
-    "olasilik": 0.31,
-    "lig_ortalamasi": 0.42,
-    "iddaa_normali": 2.77,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 0/8 deplasman"
+    "kod": "CU4.5",
+    "ad": "4,5 kart üstü",
+    "olasilik": 0.32,
+    "lig_ortalamasi": 0.41,
+    "iddaa_normali": 2.56,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 0/8 deplasman"
    }
   ],
   "ev": {
@@ -2970,9 +2946,9 @@
   "id": "e19-nottingham-forest-fulham",
   "mac": "Nottingham Forest - Fulham",
   "saat_tr": "2027-01-02 18:00",
-  "hakem": null,
-  "yorum_var": false,
-  "oran_var": false,
+  "hakem": "Jarred Gillett",
+  "yorum_var": true,
+  "oran_var": true,
   "takim_korneri_cizgisi": [
    5.5,
    3.5
@@ -2983,17 +2959,17 @@
     1.0
    ],
    "korner": [
-    5.8,
-    4.1
+    5.5,
+    3.9
    ],
    "kart": [
-    1.8,
-    2.2
+    2.0,
+    2.5
    ]
   },
   "motor_onerisi": {
-   "ana": "A3.5",
-   "yed": "DA1.5",
+   "ana": "KA11.5",
+   "yed": "A3.5",
    "sur": "DA0.5"
   },
   "ana_ve_yedek_adaylari": [
@@ -3014,6 +2990,14 @@
     "ev_ve_deplasman_tekrari": "6/8 ev, 7/8 deplasman"
    },
    {
+    "kod": "KA11.5",
+    "ad": "11,5 korner altı",
+    "olasilik": 0.74,
+    "lig_ortalamasi": 0.66,
+    "iddaa_normali": 1.12,
+    "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
+   },
+   {
     "kod": "A3.5",
     "ad": "3,5 gol altı",
     "olasilik": 0.73,
@@ -3030,19 +3014,11 @@
     "ev_ve_deplasman_tekrari": "7/8 ev, 7/8 deplasman"
    },
    {
-    "kod": "KA11.5",
-    "ad": "11,5 korner altı",
-    "olasilik": 0.69,
-    "lig_ortalamasi": 0.66,
-    "iddaa_normali": 1.2,
-    "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
-   },
-   {
     "kod": "IYA1.5",
     "ad": "İlk yarı 1,5 gol altı",
     "olasilik": 0.68,
     "lig_ortalamasi": 0.63,
-    "iddaa_normali": 1.3,
+    "iddaa_normali": 1.27,
     "ev_ve_deplasman_tekrari": "7/8 ev, 7/8 deplasman"
    },
    {
@@ -3062,28 +3038,28 @@
     "ev_ve_deplasman_tekrari": "8/8 ev, 5/8 deplasman"
    },
    {
-    "kod": "K1",
-    "ad": "En çok korner: Nottingham Forest",
-    "olasilik": 0.62,
-    "lig_ortalamasi": 0.54,
-    "iddaa_normali": 1.34,
-    "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
-   },
-   {
-    "kod": "CA4.5",
-    "ad": "4,5 kart altı",
-    "olasilik": 0.62,
-    "lig_ortalamasi": 0.59,
-    "iddaa_normali": 1.33,
-    "ev_ve_deplasman_tekrari": "6/8 ev, 6/8 deplasman"
+    "kod": "CU3.5",
+    "ad": "3,5 kart üstü",
+    "olasilik": 0.64,
+    "lig_ortalamasi": 0.6,
+    "iddaa_normali": 1.29,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
    },
    {
     "kod": "KA10.5",
     "ad": "10,5 korner altı",
-    "olasilik": 0.57,
+    "olasilik": 0.62,
     "lig_ortalamasi": 0.53,
-    "iddaa_normali": 1.46,
+    "iddaa_normali": 1.34,
     "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
+   },
+   {
+    "kod": "K1",
+    "ad": "En çok korner: Nottingham Forest",
+    "olasilik": 0.61,
+    "lig_ortalamasi": 0.54,
+    "iddaa_normali": 1.36,
+    "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
    }
   ],
   "surpriz_adaylari": [
@@ -3110,6 +3086,22 @@
     "lig_ortalamasi": 0.3,
     "iddaa_normali": 2.21,
     "ev_ve_deplasman_tekrari": "5/8 ev, 5/8 deplasman"
+   },
+   {
+    "kod": "KA8.5",
+    "ad": "8,5 korner altı",
+    "olasilik": 0.39,
+    "lig_ortalamasi": 0.31,
+    "iddaa_normali": 2.12,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "KA7.5",
+    "ad": "7,5 korner altı",
+    "olasilik": 0.29,
+    "lig_ortalamasi": 0.22,
+    "iddaa_normali": 2.89,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    },
    {
     "kod": "IYA0.5",
@@ -3144,28 +3136,12 @@
     "ev_ve_deplasman_tekrari": "3/8 ev, 0/8 deplasman"
    },
    {
-    "kod": "KA8.5",
-    "ad": "8,5 korner altı",
-    "olasilik": 0.34,
-    "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.45,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
-   },
-   {
     "kod": "IY1",
     "ad": "İlk yarı sonucu 1",
     "olasilik": 0.38,
     "lig_ortalamasi": 0.36,
-    "iddaa_normali": 2.28,
+    "iddaa_normali": 2.31,
     "ev_ve_deplasman_tekrari": "3/8 ev, 1/8 deplasman"
-   },
-   {
-    "kod": "1&U1.5",
-    "ad": "Nottingham Forest kazanır, 1,5 gol üstü",
-    "olasilik": 0.39,
-    "lig_ortalamasi": 0.37,
-    "iddaa_normali": 2.12,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    }
   ],
   "ev": {
@@ -3558,9 +3534,9 @@
   "id": "e19-sunderland-hull",
   "mac": "Sunderland - Hull",
   "saat_tr": "2027-01-02 18:00",
-  "hakem": null,
-  "yorum_var": false,
-  "oran_var": false,
+  "hakem": "Sam Barrott",
+  "yorum_var": true,
+  "oran_var": true,
   "takim_korneri_cizgisi": [
    5.5,
    3.5
@@ -3571,7 +3547,7 @@
     0.95
    ],
    "korner": [
-    5.7,
+    5.5,
     4.0
    ],
    "kart": [
@@ -3602,6 +3578,14 @@
     "ev_ve_deplasman_tekrari": "3/8 ev, 5/8 deplasman"
    },
    {
+    "kod": "KA11.5",
+    "ad": "11,5 korner altı",
+    "olasilik": 0.73,
+    "lig_ortalamasi": 0.66,
+    "iddaa_normali": 1.14,
+    "ev_ve_deplasman_tekrari": "7/8 ev, 5/8 deplasman"
+   },
+   {
     "kod": "IYA1.5",
     "ad": "İlk yarı 1,5 gol altı",
     "olasilik": 0.7,
@@ -3610,12 +3594,12 @@
     "ev_ve_deplasman_tekrari": "6/8 ev, 6/8 deplasman"
    },
    {
-    "kod": "KA11.5",
-    "ad": "11,5 korner altı",
-    "olasilik": 0.71,
-    "lig_ortalamasi": 0.66,
-    "iddaa_normali": 1.17,
-    "ev_ve_deplasman_tekrari": "7/8 ev, 5/8 deplasman"
+    "kod": "C2",
+    "ad": "En çok kart: Hull",
+    "olasilik": 0.63,
+    "lig_ortalamasi": 0.47,
+    "iddaa_normali": 1.29,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 7/8 deplasman"
    },
    {
     "kod": "IYDY",
@@ -3626,14 +3610,6 @@
     "ev_ve_deplasman_tekrari": "5/8 ev, 5/8 deplasman"
    },
    {
-    "kod": "C2",
-    "ad": "En çok kart: Hull",
-    "olasilik": 0.62,
-    "lig_ortalamasi": 0.47,
-    "iddaa_normali": 1.32,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 7/8 deplasman"
-   },
-   {
     "kod": "EYK",
     "ad": "Sunderland en az bir yarıyı kazanır",
     "olasilik": 0.62,
@@ -3642,11 +3618,19 @@
     "ev_ve_deplasman_tekrari": "3/8 ev, 5/8 deplasman"
    },
    {
+    "kod": "KA10.5",
+    "ad": "10,5 korner altı",
+    "olasilik": 0.6,
+    "lig_ortalamasi": 0.53,
+    "iddaa_normali": 1.37,
+    "ev_ve_deplasman_tekrari": "7/8 ev, 3/8 deplasman"
+   },
+   {
     "kod": "K1",
     "ad": "En çok korner: Sunderland",
-    "olasilik": 0.61,
+    "olasilik": 0.6,
     "lig_ortalamasi": 0.54,
-    "iddaa_normali": 1.36,
+    "iddaa_normali": 1.38,
     "ev_ve_deplasman_tekrari": "4/8 ev, 6/8 deplasman"
    },
    {
@@ -3656,14 +3640,6 @@
     "lig_ortalamasi": 0.42,
     "iddaa_normali": 1.48,
     "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
-   },
-   {
-    "kod": "KA10.5",
-    "ad": "10,5 korner altı",
-    "olasilik": 0.59,
-    "lig_ortalamasi": 0.53,
-    "iddaa_normali": 1.41,
-    "ev_ve_deplasman_tekrari": "7/8 ev, 3/8 deplasman"
    },
    {
     "kod": "EA1.5",
@@ -3680,7 +3656,7 @@
     "ad": "1,5 gol altı",
     "olasilik": 0.29,
     "lig_ortalamasi": 0.18,
-    "iddaa_normali": 2.66,
+    "iddaa_normali": 2.64,
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    },
    {
@@ -3704,8 +3680,16 @@
     "ad": "İlk yarı 0,5 gol altı",
     "olasilik": 0.34,
     "lig_ortalamasi": 0.26,
-    "iddaa_normali": 2.45,
+    "iddaa_normali": 2.52,
     "ev_ve_deplasman_tekrari": "4/8 ev, 2/8 deplasman"
+   },
+   {
+    "kod": "KA8.5",
+    "ad": "8,5 korner altı",
+    "olasilik": 0.38,
+    "lig_ortalamasi": 0.31,
+    "iddaa_normali": 2.2,
+    "ev_ve_deplasman_tekrari": "5/8 ev, 1/8 deplasman"
    },
    {
     "kod": "Y2X",
@@ -3714,14 +3698,6 @@
     "lig_ortalamasi": 0.33,
     "iddaa_normali": 2.17,
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
-   },
-   {
-    "kod": "KA8.5",
-    "ad": "8,5 korner altı",
-    "olasilik": 0.36,
-    "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.33,
-    "ev_ve_deplasman_tekrari": "5/8 ev, 1/8 deplasman"
    },
    {
     "kod": "YGX",
@@ -3736,7 +3712,7 @@
     "ad": "İkinci yarı sonucu 1",
     "olasilik": 0.38,
     "lig_ortalamasi": 0.36,
-    "iddaa_normali": 2.21,
+    "iddaa_normali": 2.22,
     "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
    },
    {
@@ -4147,9 +4123,9 @@
   "id": "e19-bournemouth-aston-villa",
   "mac": "Bournemouth - Aston Villa",
   "saat_tr": "2027-01-02 20:30",
-  "hakem": null,
-  "yorum_var": false,
-  "oran_var": false,
+  "hakem": "Simon Hooper",
+  "yorum_var": true,
+  "oran_var": true,
   "takim_korneri_cizgisi": [
    5.5,
    4.5
@@ -4164,13 +4140,13 @@
     4.3
    ],
    "kart": [
-    2.5,
-    2.6
+    2.8,
+    3.0
    ]
   },
   "motor_onerisi": {
    "ana": "CU3.5",
-   "yed": "KGV",
+   "yed": "KA11.5",
    "sur": "Y2KG"
   },
   "ana_ve_yedek_adaylari": [
@@ -4185,10 +4161,26 @@
    {
     "kod": "CU3.5",
     "ad": "3,5 kart üstü",
-    "olasilik": 0.71,
+    "olasilik": 0.78,
     "lig_ortalamasi": 0.6,
-    "iddaa_normali": 1.16,
+    "iddaa_normali": 1.06,
     "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
+   },
+   {
+    "kod": "KA11.5",
+    "ad": "11,5 korner altı",
+    "olasilik": 0.69,
+    "lig_ortalamasi": 0.66,
+    "iddaa_normali": 1.21,
+    "ev_ve_deplasman_tekrari": "6/8 ev, 7/8 deplasman"
+   },
+   {
+    "kod": "CU4.5",
+    "ad": "4,5 kart üstü",
+    "olasilik": 0.6,
+    "lig_ortalamasi": 0.41,
+    "iddaa_normali": 1.36,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 4/8 deplasman"
    },
    {
     "kod": "KGV",
@@ -4201,9 +4193,9 @@
    {
     "kod": "KDA4.5",
     "ad": "Aston Villa 4,5 korner altı",
-    "olasilik": 0.58,
+    "olasilik": 0.59,
     "lig_ortalamasi": 0.55,
-    "iddaa_normali": 1.42,
+    "iddaa_normali": 1.41,
     "ev_ve_deplasman_tekrari": "7/8 ev, 5/8 deplasman"
    },
    {
@@ -4211,7 +4203,7 @@
     "ad": "En çok korner: Bournemouth",
     "olasilik": 0.58,
     "lig_ortalamasi": 0.54,
-    "iddaa_normali": 1.43,
+    "iddaa_normali": 1.42,
     "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
    },
    {
@@ -4219,25 +4211,17 @@
     "ad": "10,5 korner altı",
     "olasilik": 0.56,
     "lig_ortalamasi": 0.53,
-    "iddaa_normali": 1.48,
+    "iddaa_normali": 1.47,
     "ev_ve_deplasman_tekrari": "6/8 ev, 6/8 deplasman"
    }
   ],
   "surpriz_adaylari": [
    {
-    "kod": "CU5.5",
-    "ad": "5,5 kart üstü",
-    "olasilik": 0.35,
-    "lig_ortalamasi": 0.24,
-    "iddaa_normali": 2.37,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 4/8 deplasman"
-   },
-   {
     "kod": "C1",
     "ad": "En çok kart: Bournemouth",
-    "olasilik": 0.33,
+    "olasilik": 0.34,
     "lig_ortalamasi": 0.29,
-    "iddaa_normali": 2.5,
+    "iddaa_normali": 2.44,
     "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
    },
    {
@@ -4245,7 +4229,7 @@
     "ad": "8,5 korner altı",
     "olasilik": 0.33,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.5,
+    "iddaa_normali": 2.48,
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
    },
    {
@@ -4269,7 +4253,7 @@
     "ad": "İlk yarı 1,5 gol üstü",
     "olasilik": 0.39,
     "lig_ortalamasi": 0.37,
-    "iddaa_normali": 2.21,
+    "iddaa_normali": 2.14,
     "ev_ve_deplasman_tekrari": "2/8 ev, 5/8 deplasman"
    },
    {
@@ -4285,7 +4269,7 @@
     "ad": "3,5 gol üstü",
     "olasilik": 0.36,
     "lig_ortalamasi": 0.35,
-    "iddaa_normali": 2.22,
+    "iddaa_normali": 2.2,
     "ev_ve_deplasman_tekrari": "1/8 ev, 5/8 deplasman"
    },
    {
@@ -4301,7 +4285,15 @@
     "ad": "İlk yarı sonucu X",
     "olasilik": 0.39,
     "lig_ortalamasi": 0.38,
-    "iddaa_normali": 2.19,
+    "iddaa_normali": 2.21,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
+   },
+   {
+    "kod": "E2Y",
+    "ad": "Bournemouth iki yarıda da gol atar",
+    "olasilik": 0.31,
+    "lig_ortalamasi": 0.31,
+    "iddaa_normali": 2.7,
     "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    }
   ],
@@ -4697,9 +4689,9 @@
   "id": "e19-chelsea-newcastle",
   "mac": "Chelsea - Newcastle",
   "saat_tr": "2027-01-03 17:00",
-  "hakem": null,
-  "yorum_var": false,
-  "oran_var": false,
+  "hakem": "Chris Kavanagh",
+  "yorum_var": true,
+  "oran_var": true,
   "takim_korneri_cizgisi": [
    5.5,
    3.5
@@ -4710,12 +4702,12 @@
     1.19
    ],
    "korner": [
-    6.0,
+    6.1,
     4.1
    ],
    "kart": [
-    2.2,
-    3.0
+    2.4,
+    3.2
    ]
   },
   "motor_onerisi": {
@@ -4725,20 +4717,20 @@
   },
   "ana_ve_yedek_adaylari": [
    {
+    "kod": "CU3.5",
+    "ad": "3,5 kart üstü",
+    "olasilik": 0.76,
+    "lig_ortalamasi": 0.6,
+    "iddaa_normali": 1.08,
+    "ev_ve_deplasman_tekrari": "8/8 ev, 4/8 deplasman"
+   },
+   {
     "kod": "IYU0.5",
     "ad": "İlk yarı 0,5 gol üstü",
     "olasilik": 0.76,
     "lig_ortalamasi": 0.74,
     "iddaa_normali": 1.17,
     "ev_ve_deplasman_tekrari": "5/8 ev, 5/8 deplasman"
-   },
-   {
-    "kod": "CU3.5",
-    "ad": "3,5 kart üstü",
-    "olasilik": 0.72,
-    "lig_ortalamasi": 0.6,
-    "iddaa_normali": 1.14,
-    "ev_ve_deplasman_tekrari": "8/8 ev, 4/8 deplasman"
    },
    {
     "kod": "EYK",
@@ -4749,6 +4741,14 @@
     "ev_ve_deplasman_tekrari": "5/8 ev, 2/8 deplasman"
    },
    {
+    "kod": "K1",
+    "ad": "En çok korner: Chelsea",
+    "olasilik": 0.64,
+    "lig_ortalamasi": 0.54,
+    "iddaa_normali": 1.29,
+    "ev_ve_deplasman_tekrari": "6/8 ev, 3/8 deplasman"
+   },
+   {
     "kod": "DA1.5",
     "ad": "Newcastle 1,5 gol altı",
     "olasilik": 0.65,
@@ -4757,12 +4757,12 @@
     "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
    },
    {
-    "kod": "K1",
-    "ad": "En çok korner: Chelsea",
-    "olasilik": 0.63,
-    "lig_ortalamasi": 0.54,
-    "iddaa_normali": 1.32,
-    "ev_ve_deplasman_tekrari": "6/8 ev, 3/8 deplasman"
+    "kod": "CU4.5",
+    "ad": "4,5 kart üstü",
+    "olasilik": 0.58,
+    "lig_ortalamasi": 0.41,
+    "iddaa_normali": 1.41,
+    "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
    },
    {
     "kod": "U2.5",
@@ -4799,19 +4799,27 @@
    {
     "kod": "C2",
     "ad": "En çok kart: Newcastle",
-    "olasilik": 0.56,
+    "olasilik": 0.58,
     "lig_ortalamasi": 0.47,
-    "iddaa_normali": 1.46,
+    "iddaa_normali": 1.42,
     "ev_ve_deplasman_tekrari": "6/8 ev, 5/8 deplasman"
+   },
+   {
+    "kod": "KEU5.5",
+    "ad": "Chelsea 5,5 korner üstü",
+    "olasilik": 0.55,
+    "lig_ortalamasi": 0.47,
+    "iddaa_normali": 1.5,
+    "ev_ve_deplasman_tekrari": "5/8 ev, 2/8 deplasman"
    }
   ],
   "surpriz_adaylari": [
    {
     "kod": "CU5.5",
     "ad": "5,5 kart üstü",
-    "olasilik": 0.36,
+    "olasilik": 0.41,
     "lig_ortalamasi": 0.24,
-    "iddaa_normali": 2.3,
+    "iddaa_normali": 2.01,
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
    },
    {
@@ -5274,33 +5282,41 @@
   "id": "e19-manchester-city-tottenham",
   "mac": "Manchester City - Tottenham",
   "saat_tr": "2027-01-03 19:30",
-  "hakem": null,
-  "yorum_var": false,
-  "oran_var": false,
+  "hakem": "Andy Madley",
+  "yorum_var": true,
+  "oran_var": true,
   "takim_korneri_cizgisi": [
    6.5,
    3.5
   ],
   "beklenen": {
    "gol": [
-    2.01,
-    1.13
+    2.02,
+    1.11
    ],
    "korner": [
-    6.3,
+    6.5,
     3.7
    ],
    "kart": [
-    1.7,
-    2.8
+    1.8,
+    2.9
    ]
   },
   "motor_onerisi": {
-   "ana": "IYU0.5",
+   "ana": "EYK",
    "yed": "K1",
    "sur": "EU2.5"
   },
   "ana_ve_yedek_adaylari": [
+   {
+    "kod": "EYK",
+    "ad": "Manchester City en az bir yarıyı kazanır",
+    "olasilik": 0.74,
+    "lig_ortalamasi": 0.59,
+    "iddaa_normali": 1.15,
+    "ev_ve_deplasman_tekrari": "7/8 ev, 4/8 deplasman"
+   },
    {
     "kod": "IYU0.5",
     "ad": "İlk yarı 0,5 gol üstü",
@@ -5310,52 +5326,44 @@
     "ev_ve_deplasman_tekrari": "8/8 ev, 4/8 deplasman"
    },
    {
-    "kod": "EYK",
-    "ad": "Manchester City en az bir yarıyı kazanır",
-    "olasilik": 0.74,
-    "lig_ortalamasi": 0.59,
-    "iddaa_normali": 1.16,
-    "ev_ve_deplasman_tekrari": "7/8 ev, 4/8 deplasman"
-   },
-   {
     "kod": "K1",
     "ad": "En çok korner: Manchester City",
-    "olasilik": 0.68,
+    "olasilik": 0.71,
     "lig_ortalamasi": 0.54,
-    "iddaa_normali": 1.22,
+    "iddaa_normali": 1.17,
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
    },
    {
     "kod": "DA1.5",
     "ad": "Tottenham 1,5 gol altı",
-    "olasilik": 0.68,
+    "olasilik": 0.69,
     "lig_ortalamasi": 0.61,
-    "iddaa_normali": 1.25,
+    "iddaa_normali": 1.24,
     "ev_ve_deplasman_tekrari": "5/8 ev, 6/8 deplasman"
    },
    {
     "kod": "C2",
     "ad": "En çok kart: Tottenham",
-    "olasilik": 0.63,
+    "olasilik": 0.65,
     "lig_ortalamasi": 0.47,
-    "iddaa_normali": 1.3,
+    "iddaa_normali": 1.26,
     "ev_ve_deplasman_tekrari": "7/8 ev, 1/8 deplasman"
+   },
+   {
+    "kod": "CU3.5",
+    "ad": "3,5 kart üstü",
+    "olasilik": 0.66,
+    "lig_ortalamasi": 0.6,
+    "iddaa_normali": 1.24,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 7/8 deplasman"
    },
    {
     "kod": "EU1.5",
     "ad": "Manchester City 1,5 gol üstü",
     "olasilik": 0.63,
     "lig_ortalamasi": 0.49,
-    "iddaa_normali": 1.36,
+    "iddaa_normali": 1.35,
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
-   },
-   {
-    "kod": "CU3.5",
-    "ad": "3,5 kart üstü",
-    "olasilik": 0.64,
-    "lig_ortalamasi": 0.6,
-    "iddaa_normali": 1.28,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 7/8 deplasman"
    },
    {
     "kod": "IYEU",
@@ -5366,28 +5374,20 @@
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
    },
    {
+    "kod": "IYDY",
+    "ad": "Tottenham ilk yarıda gol atamaz",
+    "olasilik": 0.62,
+    "lig_ortalamasi": 0.58,
+    "iddaa_normali": 1.37,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 7/8 deplasman"
+   },
+   {
     "kod": "U2.5",
     "ad": "2,5 gol üstü",
     "olasilik": 0.62,
     "lig_ortalamasi": 0.58,
     "iddaa_normali": 1.41,
     "ev_ve_deplasman_tekrari": "4/8 ev, 2/8 deplasman"
-   },
-   {
-    "kod": "IYDY",
-    "ad": "Tottenham ilk yarıda gol atamaz",
-    "olasilik": 0.62,
-    "lig_ortalamasi": 0.58,
-    "iddaa_normali": 1.38,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 7/8 deplasman"
-   },
-   {
-    "kod": "KA10.5",
-    "ad": "10,5 korner altı",
-    "olasilik": 0.56,
-    "lig_ortalamasi": 0.53,
-    "iddaa_normali": 1.48,
-    "ev_ve_deplasman_tekrari": "5/8 ev, 5/8 deplasman"
    }
   ],
   "surpriz_adaylari": [
@@ -5396,7 +5396,7 @@
     "ad": "Manchester City 2,5 gol üstü",
     "olasilik": 0.33,
     "lig_ortalamasi": 0.23,
-    "iddaa_normali": 2.59,
+    "iddaa_normali": 2.56,
     "ev_ve_deplasman_tekrari": "3/8 ev, 1/8 deplasman"
    },
    {
@@ -5404,15 +5404,15 @@
     "ad": "Manchester City kazanır, karşılıklı gol",
     "olasilik": 0.33,
     "lig_ortalamasi": 0.23,
-    "iddaa_normali": 2.5,
+    "iddaa_normali": 2.48,
     "ev_ve_deplasman_tekrari": "3/8 ev, 1/8 deplasman"
    },
    {
     "kod": "IM11",
     "ad": "İY/MS 1/1",
-    "olasilik": 0.37,
+    "olasilik": 0.38,
     "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.3,
+    "iddaa_normali": 2.28,
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
    },
    {
@@ -5420,7 +5420,7 @@
     "ad": "Manchester City iki yarıda da gol atar",
     "olasilik": 0.41,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.09,
+    "iddaa_normali": 2.08,
     "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
@@ -5428,7 +5428,7 @@
     "ad": "Manchester City kazanır, 3,5 gol altı",
     "olasilik": 0.34,
     "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.45,
+    "iddaa_normali": 2.43,
     "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
    },
    {
@@ -5436,8 +5436,16 @@
     "ad": "Tottenham gol atamaz",
     "olasilik": 0.31,
     "lig_ortalamasi": 0.25,
-    "iddaa_normali": 2.74,
+    "iddaa_normali": 2.71,
     "ev_ve_deplasman_tekrari": "2/8 ev, 4/8 deplasman"
+   },
+   {
+    "kod": "CU5.5",
+    "ad": "5,5 kart üstü",
+    "olasilik": 0.3,
+    "lig_ortalamasi": 0.24,
+    "iddaa_normali": 2.75,
+    "ev_ve_deplasman_tekrari": "1/8 ev, 4/8 deplasman"
    },
    {
     "kod": "U3.5",
@@ -5454,14 +5462,6 @@
     "lig_ortalamasi": 0.37,
     "iddaa_normali": 2.1,
     "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
-   },
-   {
-    "kod": "KA8.5",
-    "ad": "8,5 korner altı",
-    "olasilik": 0.33,
-    "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.51,
-    "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
    },
    {
     "kod": "YG1",
@@ -5863,8 +5863,8 @@
   "id": "e20-arsenal-brentford",
   "mac": "Arsenal - Brentford",
   "saat_tr": "2027-01-05 22:30",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Peter Bankes",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    6.5,
@@ -5872,16 +5872,16 @@
   ],
   "beklenen": {
    "gol": [
-    2.15,
-    0.96
+    2.13,
+    0.97
    ],
    "korner": [
     6.3,
-    3.3
+    3.4
    ],
    "kart": [
-    1.6,
-    2.5
+    1.8,
+    2.8
    ]
   },
   "motor_onerisi": {
@@ -5895,7 +5895,7 @@
     "ad": "Arsenal en az bir yarıyı kazanır",
     "olasilik": 0.77,
     "lig_ortalamasi": 0.59,
-    "iddaa_normali": 1.1,
+    "iddaa_normali": 1.11,
     "ev_ve_deplasman_tekrari": "7/8 ev, 2/8 deplasman"
    },
    {
@@ -5903,23 +5903,23 @@
     "ad": "İlk yarı 0,5 gol üstü",
     "olasilik": 0.77,
     "lig_ortalamasi": 0.74,
-    "iddaa_normali": 1.18,
+    "iddaa_normali": 1.17,
     "ev_ve_deplasman_tekrari": "6/8 ev, 7/8 deplasman"
    },
    {
     "kod": "K1",
     "ad": "En çok korner: Arsenal",
-    "olasilik": 0.72,
+    "olasilik": 0.71,
     "lig_ortalamasi": 0.54,
-    "iddaa_normali": 1.15,
+    "iddaa_normali": 1.16,
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
    },
    {
     "kod": "DA1.5",
     "ad": "Brentford 1,5 gol altı",
-    "olasilik": 0.73,
+    "olasilik": 0.72,
     "lig_ortalamasi": 0.61,
-    "iddaa_normali": 1.17,
+    "iddaa_normali": 1.18,
     "ev_ve_deplasman_tekrari": "6/8 ev, 3/8 deplasman"
    },
    {
@@ -5935,7 +5935,7 @@
     "ad": "Arsenal 1,5 gol üstü",
     "olasilik": 0.65,
     "lig_ortalamasi": 0.49,
-    "iddaa_normali": 1.31,
+    "iddaa_normali": 1.32,
     "ev_ve_deplasman_tekrari": "7/8 ev, 3/8 deplasman"
    },
    {
@@ -5955,19 +5955,27 @@
     "ev_ve_deplasman_tekrari": "6/8 ev, 5/8 deplasman"
    },
    {
+    "kod": "CU3.5",
+    "ad": "3,5 kart üstü",
+    "olasilik": 0.65,
+    "lig_ortalamasi": 0.6,
+    "iddaa_normali": 1.26,
+    "ev_ve_deplasman_tekrari": "6/8 ev, 5/8 deplasman"
+   },
+   {
     "kod": "C2",
     "ad": "En çok kart: Brentford",
-    "olasilik": 0.6,
+    "olasilik": 0.62,
     "lig_ortalamasi": 0.47,
-    "iddaa_normali": 1.37,
+    "iddaa_normali": 1.33,
     "ev_ve_deplasman_tekrari": "6/8 ev, 2/8 deplasman"
    },
    {
     "kod": "KDA3.5",
     "ad": "Brentford 3,5 korner altı",
-    "olasilik": 0.57,
+    "olasilik": 0.56,
     "lig_ortalamasi": 0.38,
-    "iddaa_normali": 1.46,
+    "iddaa_normali": 1.48,
     "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    },
    {
@@ -5981,17 +5989,17 @@
    {
     "kod": "1&U1.5",
     "ad": "Arsenal kazanır, 1,5 gol üstü",
-    "olasilik": 0.56,
+    "olasilik": 0.55,
     "lig_ortalamasi": 0.37,
-    "iddaa_normali": 1.48,
+    "iddaa_normali": 1.5,
     "ev_ve_deplasman_tekrari": "6/8 ev, 1/8 deplasman"
    },
    {
     "kod": "KA10.5",
     "ad": "10,5 korner altı",
-    "olasilik": 0.59,
+    "olasilik": 0.58,
     "lig_ortalamasi": 0.53,
-    "iddaa_normali": 1.41,
+    "iddaa_normali": 1.42,
     "ev_ve_deplasman_tekrari": "5/8 ev, 6/8 deplasman"
    }
   ],
@@ -6001,7 +6009,7 @@
     "ad": "İY/MS 1/1",
     "olasilik": 0.41,
     "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.14,
+    "iddaa_normali": 2.09,
     "ev_ve_deplasman_tekrari": "3/8 ev, 1/8 deplasman"
    },
    {
@@ -6009,7 +6017,7 @@
     "ad": "Arsenal 2,5 gol üstü",
     "olasilik": 0.35,
     "lig_ortalamasi": 0.23,
-    "iddaa_normali": 2.41,
+    "iddaa_normali": 2.43,
     "ev_ve_deplasman_tekrari": "3/8 ev, 0/8 deplasman"
    },
    {
@@ -6025,7 +6033,7 @@
     "ad": "Brentford gol atamaz",
     "olasilik": 0.35,
     "lig_ortalamasi": 0.25,
-    "iddaa_normali": 2.41,
+    "iddaa_normali": 2.44,
     "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
@@ -6033,15 +6041,23 @@
     "ad": "Arsenal kazanır, 3,5 gol altı",
     "olasilik": 0.37,
     "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.23,
+    "iddaa_normali": 2.24,
     "ev_ve_deplasman_tekrari": "5/8 ev, 1/8 deplasman"
+   },
+   {
+    "kod": "CU5.5",
+    "ad": "5,5 kart üstü",
+    "olasilik": 0.29,
+    "lig_ortalamasi": 0.24,
+    "iddaa_normali": 2.86,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    },
    {
     "kod": "KA8.5",
     "ad": "8,5 korner altı",
-    "olasilik": 0.36,
+    "olasilik": 0.35,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.31,
+    "iddaa_normali": 2.34,
     "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
    },
    {
@@ -6067,14 +6083,6 @@
     "lig_ortalamasi": 0.28,
     "iddaa_normali": 2.8,
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
-   },
-   {
-    "kod": "CA3.5",
-    "ad": "3,5 kart altı",
-    "olasilik": 0.41,
-    "lig_ortalamasi": 0.4,
-    "iddaa_normali": 1.98,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
    }
   ],
   "ev": {
@@ -6465,8 +6473,8 @@
   "id": "e20-brighton-bournemouth",
   "mac": "Brighton - Bournemouth",
   "saat_tr": "2027-01-05 22:30",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "James Bell",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    5.5,
@@ -6505,7 +6513,7 @@
     "ad": "3,5 kart üstü",
     "olasilik": 0.69,
     "lig_ortalamasi": 0.6,
-    "iddaa_normali": 1.19,
+    "iddaa_normali": 1.18,
     "ev_ve_deplasman_tekrari": "6/8 ev, 7/8 deplasman"
    },
    {
@@ -6571,7 +6579,7 @@
     "ad": "5,5 kart üstü",
     "olasilik": 0.33,
     "lig_ortalamasi": 0.24,
-    "iddaa_normali": 2.52,
+    "iddaa_normali": 2.47,
     "ev_ve_deplasman_tekrari": "4/8 ev, 2/8 deplasman"
    },
    {
@@ -7037,8 +7045,8 @@
   "id": "e20-everton-aston-villa",
   "mac": "Everton - Aston Villa",
   "saat_tr": "2027-01-05 22:30",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Stuart Attwell",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    4.5,
@@ -7054,13 +7062,13 @@
     5.1
    ],
    "kart": [
-    2.2,
-    2.2
+    2.5,
+    2.5
    ]
   },
   "motor_onerisi": {
-   "ana": "EA1.5",
-   "yed": "CU3.5",
+   "ana": "CU3.5",
+   "yed": "EA1.5",
    "sur": "2&U1.5"
   },
   "ana_ve_yedek_adaylari": [
@@ -7075,9 +7083,9 @@
    {
     "kod": "CU3.5",
     "ad": "3,5 kart üstü",
-    "olasilik": 0.63,
+    "olasilik": 0.69,
     "lig_ortalamasi": 0.6,
-    "iddaa_normali": 1.31,
+    "iddaa_normali": 1.19,
     "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    },
    {
@@ -7099,11 +7107,19 @@
   ],
   "surpriz_adaylari": [
    {
+    "kod": "CU5.5",
+    "ad": "5,5 kart üstü",
+    "olasilik": 0.33,
+    "lig_ortalamasi": 0.24,
+    "iddaa_normali": 2.5,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 4/8 deplasman"
+   },
+   {
     "kod": "C1",
     "ad": "En çok kart: Everton",
     "olasilik": 0.36,
     "lig_ortalamasi": 0.29,
-    "iddaa_normali": 2.31,
+    "iddaa_normali": 2.27,
     "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
    },
    {
@@ -7169,14 +7185,6 @@
     "lig_ortalamasi": 0.31,
     "iddaa_normali": 2.6,
     "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
-   },
-   {
-    "kod": "Y2KG",
-    "ad": "İkinci yarı karşılıklı gol var",
-    "olasilik": 0.29,
-    "lig_ortalamasi": 0.29,
-    "iddaa_normali": 2.72,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    }
   ],
   "ev": {
@@ -7568,8 +7576,8 @@
   "id": "e20-nottingham-forest-hull",
   "mac": "Nottingham Forest - Hull",
   "saat_tr": "2027-01-05 22:30",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Rob Jones",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    6.5,
@@ -7585,8 +7593,8 @@
     3.6
    ],
    "kart": [
-    1.5,
-    2.3
+    1.4,
+    2.2
    ]
   },
   "motor_onerisi": {
@@ -7624,7 +7632,7 @@
     "ad": "3,5 gol altı",
     "olasilik": 0.7,
     "lig_ortalamasi": 0.65,
-    "iddaa_normali": 1.25,
+    "iddaa_normali": 1.24,
     "ev_ve_deplasman_tekrari": "6/8 ev, 6/8 deplasman"
    },
    {
@@ -7638,9 +7646,9 @@
    {
     "kod": "CA4.5",
     "ad": "4,5 kart altı",
-    "olasilik": 0.65,
+    "olasilik": 0.67,
     "lig_ortalamasi": 0.59,
-    "iddaa_normali": 1.26,
+    "iddaa_normali": 1.22,
     "ev_ve_deplasman_tekrari": "6/8 ev, 1/8 deplasman"
    },
    {
@@ -7672,7 +7680,7 @@
     "ad": "En çok kart: Hull",
     "olasilik": 0.57,
     "lig_ortalamasi": 0.47,
-    "iddaa_normali": 1.44,
+    "iddaa_normali": 1.45,
     "ev_ve_deplasman_tekrari": "3/8 ev, 7/8 deplasman"
    },
    {
@@ -7718,6 +7726,14 @@
     "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
+    "kod": "CA2.5",
+    "ad": "2,5 kart altı",
+    "olasilik": 0.3,
+    "lig_ortalamasi": 0.23,
+    "iddaa_normali": 2.76,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 0/8 deplasman"
+   },
+   {
     "kod": "EU2.5",
     "ad": "Nottingham Forest 2,5 gol üstü",
     "olasilik": 0.28,
@@ -7756,14 +7772,6 @@
     "lig_ortalamasi": 0.31,
     "iddaa_normali": 2.5,
     "ev_ve_deplasman_tekrari": "4/8 ev, 1/8 deplasman"
-   },
-   {
-    "kod": "YG1",
-    "ad": "İlk yarıda daha çok gol",
-    "olasilik": 0.3,
-    "lig_ortalamasi": 0.28,
-    "iddaa_normali": 2.83,
-    "ev_ve_deplasman_tekrari": "0/8 ev, 3/8 deplasman"
    }
   ],
   "ev": {
@@ -8157,8 +8165,8 @@
   "id": "e20-sunderland-liverpool",
   "mac": "Sunderland - Liverpool",
   "saat_tr": "2027-01-05 23:15",
-  "hakem": null,
-  "yorum_var": false,
+  "hakem": "Craig Pawson",
+  "yorum_var": true,
   "oran_var": false,
   "takim_korneri_cizgisi": [
    4.5,
@@ -8166,16 +8174,16 @@
   ],
   "beklenen": {
    "gol": [
-    1.0,
-    1.91
+    0.99,
+    1.93
    ],
    "korner": [
     4.2,
     5.9
    ],
    "kart": [
-    2.1,
-    2.4
+    1.9,
+    2.2
    ]
   },
   "motor_onerisi": {
@@ -8189,7 +8197,7 @@
     "ad": "Sunderland 1,5 gol altı",
     "olasilik": 0.72,
     "lig_ortalamasi": 0.51,
-    "iddaa_normali": 1.19,
+    "iddaa_normali": 1.18,
     "ev_ve_deplasman_tekrari": "6/8 ev, 6/8 deplasman"
    },
    {
@@ -8197,39 +8205,31 @@
     "ad": "Liverpool en az bir yarıyı kazanır",
     "olasilik": 0.68,
     "lig_ortalamasi": 0.49,
-    "iddaa_normali": 1.26,
+    "iddaa_normali": 1.25,
     "ev_ve_deplasman_tekrari": "4/8 ev, 6/8 deplasman"
    },
    {
     "kod": "IYEY",
     "ad": "Sunderland ilk yarıda gol atamaz",
-    "olasilik": 0.62,
+    "olasilik": 0.63,
     "lig_ortalamasi": 0.48,
-    "iddaa_normali": 1.37,
+    "iddaa_normali": 1.36,
     "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
-   },
-   {
-    "kod": "CU3.5",
-    "ad": "3,5 kart üstü",
-    "olasilik": 0.64,
-    "lig_ortalamasi": 0.6,
-    "iddaa_normali": 1.29,
-    "ev_ve_deplasman_tekrari": "5/8 ev, 6/8 deplasman"
    },
    {
     "kod": "K2",
     "ad": "En çok korner: Liverpool",
     "olasilik": 0.56,
     "lig_ortalamasi": 0.36,
-    "iddaa_normali": 1.48,
+    "iddaa_normali": 1.47,
     "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
    },
    {
     "kod": "KEA4.5",
     "ad": "Sunderland 4,5 korner altı",
-    "olasilik": 0.56,
+    "olasilik": 0.57,
     "lig_ortalamasi": 0.41,
-    "iddaa_normali": 1.47,
+    "iddaa_normali": 1.46,
     "ev_ve_deplasman_tekrari": "6/8 ev, 5/8 deplasman"
    }
   ],
@@ -8237,7 +8237,7 @@
    {
     "kod": "IM22",
     "ad": "İY/MS 2/2",
-    "olasilik": 0.33,
+    "olasilik": 0.34,
     "lig_ortalamasi": 0.17,
     "iddaa_normali": 2.32,
     "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
@@ -8247,7 +8247,7 @@
     "ad": "Liverpool kazanır, 2,5 gol üstü",
     "olasilik": 0.35,
     "lig_ortalamasi": 0.19,
-    "iddaa_normali": 2.38,
+    "iddaa_normali": 2.35,
     "ev_ve_deplasman_tekrari": "0/8 ev, 3/8 deplasman"
    },
    {
@@ -8255,15 +8255,15 @@
     "ad": "Sunderland gol atamaz",
     "olasilik": 0.37,
     "lig_ortalamasi": 0.22,
-    "iddaa_normali": 2.32,
+    "iddaa_normali": 2.29,
     "ev_ve_deplasman_tekrari": "4/8 ev, 2/8 deplasman"
    },
    {
     "kod": "2&A3.5",
     "ad": "Liverpool kazanır, 3,5 gol altı",
-    "olasilik": 0.35,
+    "olasilik": 0.36,
     "lig_ortalamasi": 0.22,
-    "iddaa_normali": 2.32,
+    "iddaa_normali": 2.3,
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    },
    {
@@ -8277,9 +8277,9 @@
    {
     "kod": "D2Y",
     "ad": "Liverpool iki yarıda da gol atar",
-    "olasilik": 0.35,
+    "olasilik": 0.36,
     "lig_ortalamasi": 0.23,
-    "iddaa_normali": 2.4,
+    "iddaa_normali": 2.38,
     "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
    },
    {
@@ -8293,18 +8293,18 @@
    {
     "kod": "C1",
     "ad": "En çok kart: Sunderland",
-    "olasilik": 0.31,
+    "olasilik": 0.3,
     "lig_ortalamasi": 0.29,
-    "iddaa_normali": 2.69,
+    "iddaa_normali": 2.71,
     "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
    },
    {
-    "kod": "YG1",
-    "ad": "İlk yarıda daha çok gol",
-    "olasilik": 0.3,
-    "lig_ortalamasi": 0.28,
-    "iddaa_normali": 2.86,
-    "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
+    "kod": "CA3.5",
+    "ad": "3,5 kart altı",
+    "olasilik": 0.42,
+    "lig_ortalamasi": 0.4,
+    "iddaa_normali": 1.96,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
     "kod": "KA8.5",
@@ -8753,7 +8753,7 @@
     "ad": "En çok korner: Chelsea",
     "olasilik": 0.61,
     "lig_ortalamasi": 0.36,
-    "iddaa_normali": 1.36,
+    "iddaa_normali": 1.35,
     "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
    },
    {
@@ -8769,9 +8769,9 @@
    {
     "kod": "KDU6.5",
     "ad": "Chelsea 6,5 korner üstü",
-    "olasilik": 0.38,
+    "olasilik": 0.39,
     "lig_ortalamasi": 0.21,
-    "iddaa_normali": 2.15,
+    "iddaa_normali": 2.14,
     "ev_ve_deplasman_tekrari": "5/8 ev, 3/8 deplasman"
    },
    {
@@ -8779,7 +8779,7 @@
     "ad": "İY/MS 2/2",
     "olasilik": 0.32,
     "lig_ortalamasi": 0.17,
-    "iddaa_normali": 2.51,
+    "iddaa_normali": 2.55,
     "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
@@ -9241,8 +9241,8 @@
   ],
   "beklenen": {
    "gol": [
-    1.2,
-    1.62
+    1.19,
+    1.64
    ],
    "korner": [
     4.6,
@@ -9264,7 +9264,7 @@
     "ad": "Tottenham gol atar",
     "olasilik": 0.79,
     "lig_ortalamasi": 0.75,
-    "iddaa_normali": 1.08,
+    "iddaa_normali": 1.07,
     "ev_ve_deplasman_tekrari": "7/8 ev, 4/8 deplasman"
    },
    {
@@ -9272,7 +9272,7 @@
     "ad": "3,5 gol altı",
     "olasilik": 0.69,
     "lig_ortalamasi": 0.65,
-    "iddaa_normali": 1.28,
+    "iddaa_normali": 1.25,
     "ev_ve_deplasman_tekrari": "6/8 ev, 8/8 deplasman"
    },
    {
@@ -9280,23 +9280,23 @@
     "ad": "Fulham 1,5 gol altı",
     "olasilik": 0.64,
     "lig_ortalamasi": 0.51,
-    "iddaa_normali": 1.33,
+    "iddaa_normali": 1.32,
     "ev_ve_deplasman_tekrari": "7/8 ev, 5/8 deplasman"
    },
    {
     "kod": "DYK",
     "ad": "Tottenham en az bir yarıyı kazanır",
-    "olasilik": 0.58,
+    "olasilik": 0.59,
     "lig_ortalamasi": 0.49,
-    "iddaa_normali": 1.46,
+    "iddaa_normali": 1.45,
     "ev_ve_deplasman_tekrari": "5/8 ev, 2/8 deplasman"
    },
    {
     "kod": "IYEY",
     "ad": "Fulham ilk yarıda gol atamaz",
-    "olasilik": 0.56,
+    "olasilik": 0.57,
     "lig_ortalamasi": 0.48,
-    "iddaa_normali": 1.51,
+    "iddaa_normali": 1.5,
     "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    },
    {
@@ -9312,33 +9312,33 @@
    {
     "kod": "2&U1.5",
     "ad": "Tottenham kazanır, 1,5 gol üstü",
-    "olasilik": 0.33,
+    "olasilik": 0.34,
     "lig_ortalamasi": 0.25,
-    "iddaa_normali": 2.48,
+    "iddaa_normali": 2.45,
     "ev_ve_deplasman_tekrari": "5/8 ev, 2/8 deplasman"
    },
    {
     "kod": "2&A3.5",
     "ad": "Tottenham kazanır, 3,5 gol altı",
-    "olasilik": 0.29,
+    "olasilik": 0.3,
     "lig_ortalamasi": 0.22,
-    "iddaa_normali": 2.81,
+    "iddaa_normali": 2.78,
     "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
     "kod": "EA0.5",
     "ad": "Fulham gol atamaz",
-    "olasilik": 0.29,
+    "olasilik": 0.3,
     "lig_ortalamasi": 0.22,
-    "iddaa_normali": 2.91,
+    "iddaa_normali": 2.87,
     "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
    },
    {
     "kod": "IY2",
     "ad": "İlk yarı sonucu 2",
-    "olasilik": 0.32,
+    "olasilik": 0.33,
     "lig_ortalamasi": 0.26,
-    "iddaa_normali": 2.42,
+    "iddaa_normali": 2.44,
     "ev_ve_deplasman_tekrari": "3/8 ev, 1/8 deplasman"
    },
    {
@@ -9346,7 +9346,7 @@
     "ad": "İkinci yarı sonucu 2",
     "olasilik": 0.38,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.22,
+    "iddaa_normali": 2.23,
     "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
@@ -9354,7 +9354,7 @@
     "ad": "Tottenham iki yarıda da gol atar",
     "olasilik": 0.28,
     "lig_ortalamasi": 0.23,
-    "iddaa_normali": 3.02,
+    "iddaa_normali": 2.99,
     "ev_ve_deplasman_tekrari": "3/8 ev, 1/8 deplasman"
    },
    {
@@ -9370,7 +9370,7 @@
     "ad": "İlk yarı sonucu X",
     "olasilik": 0.41,
     "lig_ortalamasi": 0.38,
-    "iddaa_normali": 2.1,
+    "iddaa_normali": 2.05,
     "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
    },
    {
@@ -9378,16 +9378,16 @@
     "ad": "İlk yarı 0,5 gol altı",
     "olasilik": 0.28,
     "lig_ortalamasi": 0.26,
-    "iddaa_normali": 3.03,
+    "iddaa_normali": 2.98,
     "ev_ve_deplasman_tekrari": "2/8 ev, 4/8 deplasman"
    },
    {
-    "kod": "Y2X",
-    "ad": "İkinci yarı sonucu X",
-    "olasilik": 0.35,
-    "lig_ortalamasi": 0.33,
-    "iddaa_normali": 2.4,
-    "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
+    "kod": "C1",
+    "ad": "En çok kart: Fulham",
+    "olasilik": 0.31,
+    "lig_ortalamasi": 0.29,
+    "iddaa_normali": 2.66,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    }
   ],
   "ev": {
@@ -9790,8 +9790,8 @@
   ],
   "beklenen": {
    "gol": [
-    1.62,
-    1.27
+    1.59,
+    1.23
    ],
    "korner": [
     5.1,
@@ -9809,17 +9809,9 @@
   },
   "ana_ve_yedek_adaylari": [
    {
-    "kod": "EU0.5",
-    "ad": "Ipswich gol atar",
-    "olasilik": 0.8,
-    "lig_ortalamasi": 0.78,
-    "iddaa_normali": 1.06,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 7/8 deplasman"
-   },
-   {
     "kod": "EA2.5",
     "ad": "Ipswich 2,5 gol altı",
-    "olasilik": 0.79,
+    "olasilik": 0.8,
     "lig_ortalamasi": 0.77,
     "iddaa_normali": 1.07,
     "ev_ve_deplasman_tekrari": "8/8 ev, 3/8 deplasman"
@@ -9829,15 +9821,15 @@
     "ad": "11,5 korner altı",
     "olasilik": 0.72,
     "lig_ortalamasi": 0.66,
-    "iddaa_normali": 1.16,
+    "iddaa_normali": 1.15,
     "ev_ve_deplasman_tekrari": "8/8 ev, 6/8 deplasman"
    },
    {
     "kod": "A3.5",
     "ad": "3,5 gol altı",
-    "olasilik": 0.67,
+    "olasilik": 0.68,
     "lig_ortalamasi": 0.65,
-    "iddaa_normali": 1.28,
+    "iddaa_normali": 1.27,
     "ev_ve_deplasman_tekrari": "6/8 ev, 5/8 deplasman"
    },
    {
@@ -9847,6 +9839,14 @@
     "lig_ortalamasi": 0.59,
     "iddaa_normali": 1.28,
     "ev_ve_deplasman_tekrari": "4/8 ev, 8/8 deplasman"
+   },
+   {
+    "kod": "DA1.5",
+    "ad": "Coventry 1,5 gol altı",
+    "olasilik": 0.64,
+    "lig_ortalamasi": 0.61,
+    "iddaa_normali": 1.34,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 8/8 deplasman"
    },
    {
     "kod": "KA10.5",
@@ -9861,7 +9861,7 @@
    {
     "kod": "KA8.5",
     "ad": "8,5 korner altı",
-    "olasilik": 0.36,
+    "olasilik": 0.37,
     "lig_ortalamasi": 0.31,
     "iddaa_normali": 2.27,
     "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
@@ -9877,23 +9877,23 @@
    {
     "kod": "I2A",
     "ad": "İki yarıda da 1,5 gol altı",
-    "olasilik": 0.33,
+    "olasilik": 0.34,
     "lig_ortalamasi": 0.3,
-    "iddaa_normali": 2.58,
+    "iddaa_normali": 2.5,
     "ev_ve_deplasman_tekrari": "1/8 ev, 3/8 deplasman"
    },
    {
     "kod": "1&A3.5",
     "ad": "Ipswich kazanır, 3,5 gol altı",
-    "olasilik": 0.29,
+    "olasilik": 0.3,
     "lig_ortalamasi": 0.27,
-    "iddaa_normali": 2.82,
+    "iddaa_normali": 2.77,
     "ev_ve_deplasman_tekrari": "1/8 ev, 3/8 deplasman"
    },
    {
     "kod": "IYX",
     "ad": "İlk yarı sonucu X",
-    "olasilik": 0.4,
+    "olasilik": 0.41,
     "lig_ortalamasi": 0.38,
     "iddaa_normali": 2.1,
     "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
@@ -9903,16 +9903,8 @@
     "ad": "İkinci yarı sonucu X",
     "olasilik": 0.35,
     "lig_ortalamasi": 0.33,
-    "iddaa_normali": 2.4,
+    "iddaa_normali": 2.42,
     "ev_ve_deplasman_tekrari": "5/8 ev, 1/8 deplasman"
-   },
-   {
-    "kod": "YG1",
-    "ad": "İlk yarıda daha çok gol",
-    "olasilik": 0.3,
-    "lig_ortalamasi": 0.28,
-    "iddaa_normali": 2.85,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
    },
    {
     "kod": "K2",
@@ -9923,6 +9915,14 @@
     "ev_ve_deplasman_tekrari": "6/8 ev, 2/8 deplasman"
    },
    {
+    "kod": "YG1",
+    "ad": "İlk yarıda daha çok gol",
+    "olasilik": 0.3,
+    "lig_ortalamasi": 0.28,
+    "iddaa_normali": 2.85,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
+   },
+   {
     "kod": "Y21",
     "ad": "İkinci yarı sonucu 1",
     "olasilik": 0.36,
@@ -9931,12 +9931,12 @@
     "ev_ve_deplasman_tekrari": "2/8 ev, 4/8 deplasman"
    },
    {
-    "kod": "Y2KG",
-    "ad": "İkinci yarı karşılıklı gol var",
-    "olasilik": 0.29,
-    "lig_ortalamasi": 0.29,
-    "iddaa_normali": 2.75,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
+    "kod": "IYDU",
+    "ad": "Coventry ilk yarıda gol atar",
+    "olasilik": 0.42,
+    "lig_ortalamasi": 0.42,
+    "iddaa_normali": 2.04,
+    "ev_ve_deplasman_tekrari": "6/8 ev, 0/8 deplasman"
    }
   ],
   "ev": {
@@ -10337,8 +10337,8 @@
   ],
   "beklenen": {
    "gol": [
-    1.23,
-    1.65
+    1.2,
+    1.68
    ],
    "korner": [
     4.3,
@@ -10374,9 +10374,9 @@
    {
     "kod": "EA1.5",
     "ad": "Leeds 1,5 gol altı",
-    "olasilik": 0.64,
+    "olasilik": 0.65,
     "lig_ortalamasi": 0.51,
-    "iddaa_normali": 1.33,
+    "iddaa_normali": 1.31,
     "ev_ve_deplasman_tekrari": "4/8 ev, 5/8 deplasman"
    },
    {
@@ -10398,9 +10398,9 @@
    {
     "kod": "DYK",
     "ad": "Manchester City en az bir yarıyı kazanır",
-    "olasilik": 0.6,
+    "olasilik": 0.61,
     "lig_ortalamasi": 0.49,
-    "iddaa_normali": 1.41,
+    "iddaa_normali": 1.39,
     "ev_ve_deplasman_tekrari": "2/8 ev, 4/8 deplasman"
    },
    {
@@ -10408,7 +10408,7 @@
     "ad": "Leeds ilk yarıda gol atamaz",
     "olasilik": 0.57,
     "lig_ortalamasi": 0.48,
-    "iddaa_normali": 1.51,
+    "iddaa_normali": 1.49,
     "ev_ve_deplasman_tekrari": "5/8 ev, 4/8 deplasman"
    }
   ],
@@ -10416,25 +10416,41 @@
    {
     "kod": "2&U1.5",
     "ad": "Manchester City kazanır, 1,5 gol üstü",
-    "olasilik": 0.36,
+    "olasilik": 0.37,
     "lig_ortalamasi": 0.25,
-    "iddaa_normali": 2.31,
+    "iddaa_normali": 2.25,
+    "ev_ve_deplasman_tekrari": "0/8 ev, 2/8 deplasman"
+   },
+   {
+    "kod": "2&U2.5",
+    "ad": "Manchester City kazanır, 2,5 gol üstü",
+    "olasilik": 0.29,
+    "lig_ortalamasi": 0.19,
+    "iddaa_normali": 2.88,
     "ev_ve_deplasman_tekrari": "0/8 ev, 2/8 deplasman"
    },
    {
     "kod": "2&A3.5",
     "ad": "Manchester City kazanır, 3,5 gol altı",
+    "olasilik": 0.31,
+    "lig_ortalamasi": 0.22,
+    "iddaa_normali": 2.69,
+    "ev_ve_deplasman_tekrari": "0/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "EA0.5",
+    "ad": "Leeds gol atamaz",
     "olasilik": 0.3,
     "lig_ortalamasi": 0.22,
-    "iddaa_normali": 2.75,
-    "ev_ve_deplasman_tekrari": "0/8 ev, 3/8 deplasman"
+    "iddaa_normali": 2.81,
+    "ev_ve_deplasman_tekrari": "1/8 ev, 3/8 deplasman"
    },
    {
     "kod": "IY2",
     "ad": "İlk yarı sonucu 2",
-    "olasilik": 0.34,
+    "olasilik": 0.35,
     "lig_ortalamasi": 0.26,
-    "iddaa_normali": 2.42,
+    "iddaa_normali": 2.38,
     "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
    },
    {
@@ -10442,56 +10458,40 @@
     "ad": "8,5 korner altı",
     "olasilik": 0.4,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.08,
+    "iddaa_normali": 2.07,
     "ev_ve_deplasman_tekrari": "4/8 ev, 1/8 deplasman"
-   },
-   {
-    "kod": "EA0.5",
-    "ad": "Leeds gol atamaz",
-    "olasilik": 0.29,
-    "lig_ortalamasi": 0.22,
-    "iddaa_normali": 2.89,
-    "ev_ve_deplasman_tekrari": "1/8 ev, 3/8 deplasman"
    },
    {
     "kod": "KA7.5",
     "ad": "7,5 korner altı",
-    "olasilik": 0.29,
-    "lig_ortalamasi": 0.22,
-    "iddaa_normali": 2.81,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 0/8 deplasman"
-   },
-   {
-    "kod": "D2Y",
-    "ad": "Manchester City iki yarıda da gol atar",
     "olasilik": 0.3,
-    "lig_ortalamasi": 0.23,
-    "iddaa_normali": 2.81,
-    "ev_ve_deplasman_tekrari": "0/8 ev, 1/8 deplasman"
+    "lig_ortalamasi": 0.22,
+    "iddaa_normali": 2.8,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 0/8 deplasman"
    },
    {
     "kod": "Y22",
     "ad": "İkinci yarı sonucu 2",
-    "olasilik": 0.39,
+    "olasilik": 0.4,
     "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.24,
+    "iddaa_normali": 2.19,
     "ev_ve_deplasman_tekrari": "0/8 ev, 2/8 deplasman"
+   },
+   {
+    "kod": "D2Y",
+    "ad": "Manchester City iki yarıda da gol atar",
+    "olasilik": 0.31,
+    "lig_ortalamasi": 0.23,
+    "iddaa_normali": 2.76,
+    "ev_ve_deplasman_tekrari": "0/8 ev, 1/8 deplasman"
    },
    {
     "kod": "C1",
     "ad": "En çok kart: Leeds",
     "olasilik": 0.36,
     "lig_ortalamasi": 0.29,
-    "iddaa_normali": 2.25,
+    "iddaa_normali": 2.26,
     "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
-   },
-   {
-    "kod": "I2A",
-    "ad": "İki yarıda da 1,5 gol altı",
-    "olasilik": 0.33,
-    "lig_ortalamasi": 0.3,
-    "iddaa_normali": 2.59,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
    }
   ],
   "ev": {
@@ -10891,8 +10891,8 @@
   ],
   "beklenen": {
    "gol": [
-    1.78,
-    1.45
+    1.84,
+    1.39
    ],
    "korner": [
     5.6,
@@ -10905,8 +10905,8 @@
   },
   "motor_onerisi": {
    "ana": "IYU0.5",
-   "yed": "DU0.5",
-   "sur": "E2Y"
+   "yed": "CU3.5",
+   "sur": "1&KG"
   },
   "ana_ve_yedek_adaylari": [
    {
@@ -10914,31 +10914,31 @@
     "ad": "İlk yarı 0,5 gol üstü",
     "olasilik": 0.77,
     "lig_ortalamasi": 0.74,
-    "iddaa_normali": 1.15,
+    "iddaa_normali": 1.17,
     "ev_ve_deplasman_tekrari": "5/8 ev, 5/8 deplasman"
-   },
-   {
-    "kod": "DU0.5",
-    "ad": "Newcastle gol atar",
-    "olasilik": 0.77,
-    "lig_ortalamasi": 0.75,
-    "iddaa_normali": 1.11,
-    "ev_ve_deplasman_tekrari": "6/8 ev, 8/8 deplasman"
    },
    {
     "kod": "CU3.5",
     "ad": "3,5 kart üstü",
-    "olasilik": 0.7,
+    "olasilik": 0.69,
     "lig_ortalamasi": 0.6,
     "iddaa_normali": 1.18,
     "ev_ve_deplasman_tekrari": "6/8 ev, 4/8 deplasman"
+   },
+   {
+    "kod": "EYK",
+    "ad": "Manchester United en az bir yarıyı kazanır",
+    "olasilik": 0.64,
+    "lig_ortalamasi": 0.59,
+    "iddaa_normali": 1.33,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
     "kod": "KGV",
     "ad": "Karşılıklı gol var",
     "olasilik": 0.63,
     "lig_ortalamasi": 0.58,
-    "iddaa_normali": 1.28,
+    "iddaa_normali": 1.32,
     "ev_ve_deplasman_tekrari": "3/8 ev, 4/8 deplasman"
    },
    {
@@ -10946,24 +10946,24 @@
     "ad": "2,5 gol üstü",
     "olasilik": 0.62,
     "lig_ortalamasi": 0.58,
-    "iddaa_normali": 1.35,
-    "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
-   },
-   {
-    "kod": "EYK",
-    "ad": "Manchester United en az bir yarıyı kazanır",
-    "olasilik": 0.62,
-    "lig_ortalamasi": 0.59,
     "iddaa_normali": 1.37,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
+    "ev_ve_deplasman_tekrari": "4/8 ev, 4/8 deplasman"
    },
    {
     "kod": "IYEU",
     "ad": "Manchester United ilk yarıda gol atar",
-    "olasilik": 0.56,
+    "olasilik": 0.57,
     "lig_ortalamasi": 0.52,
-    "iddaa_normali": 1.52,
+    "iddaa_normali": 1.5,
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "EU1.5",
+    "ad": "Manchester United 1,5 gol üstü",
+    "olasilik": 0.55,
+    "lig_ortalamasi": 0.49,
+    "iddaa_normali": 1.54,
+    "ev_ve_deplasman_tekrari": "4/8 ev, 2/8 deplasman"
    }
   ],
   "surpriz_adaylari": [
@@ -10972,8 +10972,16 @@
     "ad": "5,5 kart üstü",
     "olasilik": 0.33,
     "lig_ortalamasi": 0.24,
-    "iddaa_normali": 2.45,
+    "iddaa_normali": 2.46,
     "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
+   },
+   {
+    "kod": "1&KG",
+    "ad": "Manchester United kazanır, karşılıklı gol",
+    "olasilik": 0.28,
+    "lig_ortalamasi": 0.23,
+    "iddaa_normali": 2.94,
+    "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
    },
    {
     "kod": "U3.5",
@@ -10984,6 +10992,14 @@
     "ev_ve_deplasman_tekrari": "3/8 ev, 3/8 deplasman"
    },
    {
+    "kod": "E2Y",
+    "ad": "Manchester United iki yarıda da gol atar",
+    "olasilik": 0.35,
+    "lig_ortalamasi": 0.31,
+    "iddaa_normali": 2.43,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
+   },
+   {
     "kod": "IYU1.5",
     "ad": "İlk yarı 1,5 gol üstü",
     "olasilik": 0.41,
@@ -10992,60 +11008,44 @@
     "ev_ve_deplasman_tekrari": "4/8 ev, 3/8 deplasman"
    },
    {
+    "kod": "1&U2.5",
+    "ad": "Manchester United kazanır, 2,5 gol üstü",
+    "olasilik": 0.34,
+    "lig_ortalamasi": 0.3,
+    "iddaa_normali": 2.45,
+    "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
+   },
+   {
     "kod": "Y2KG",
     "ad": "İkinci yarı karşılıklı gol var",
     "olasilik": 0.33,
     "lig_ortalamasi": 0.29,
-    "iddaa_normali": 2.33,
+    "iddaa_normali": 2.42,
     "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
    },
    {
-    "kod": "E2Y",
-    "ad": "Manchester United iki yarıda da gol atar",
-    "olasilik": 0.34,
-    "lig_ortalamasi": 0.31,
-    "iddaa_normali": 2.5,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 2/8 deplasman"
+    "kod": "1&U1.5",
+    "ad": "Manchester United kazanır, 1,5 gol üstü",
+    "olasilik": 0.4,
+    "lig_ortalamasi": 0.37,
+    "iddaa_normali": 2.05,
+    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
    },
    {
-    "kod": "1&U2.5",
-    "ad": "Manchester United kazanır, 2,5 gol üstü",
-    "olasilik": 0.32,
-    "lig_ortalamasi": 0.3,
-    "iddaa_normali": 2.57,
-    "ev_ve_deplasman_tekrari": "1/8 ev, 2/8 deplasman"
+    "kod": "Y21",
+    "ad": "İkinci yarı sonucu 1",
+    "olasilik": 0.39,
+    "lig_ortalamasi": 0.36,
+    "iddaa_normali": 2.14,
+    "ev_ve_deplasman_tekrari": "2/8 ev, 1/8 deplasman"
    },
    {
     "kod": "YG1",
     "ad": "İlk yarıda daha çok gol",
     "olasilik": 0.3,
     "lig_ortalamasi": 0.28,
-    "iddaa_normali": 2.83,
+    "iddaa_normali": 2.82,
     "ev_ve_deplasman_tekrari": "2/8 ev, 3/8 deplasman"
-   },
-   {
-    "kod": "Y21",
-    "ad": "İkinci yarı sonucu 1",
-    "olasilik": 0.37,
-    "lig_ortalamasi": 0.36,
-    "iddaa_normali": 2.28,
-    "ev_ve_deplasman_tekrari": "2/8 ev, 1/8 deplasman"
-   },
-   {
-    "kod": "1&U1.5",
-    "ad": "Manchester United kazanır, 1,5 gol üstü",
-    "olasilik": 0.38,
-    "lig_ortalamasi": 0.37,
-    "iddaa_normali": 2.16,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 2/8 deplasman"
-   },
-   {
-    "kod": "C1",
-    "ad": "En çok kart: Manchester United",
-    "olasilik": 0.29,
-    "lig_ortalamasi": 0.29,
-    "iddaa_normali": 2.8,
-    "ev_ve_deplasman_tekrari": "3/8 ev, 1/8 deplasman"
    }
   ],
   "ev": {
